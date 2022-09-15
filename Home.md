@@ -10,7 +10,7 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 * * Voltage: 5v (+/- 0.5v)
 * * Current: 500mA (or higher) 
 *  Payload: Keystroke Injection transmitted via the active end of the cable/adapter.
-*  Payload Syntax: DuckyScript, with additions to support extra capabilities.
+*  Payload Syntax: DuckyScript, with enhancements to support extra O.MG capabilities.
 *  Passthrough data speed (for Cables & Adapter): USB 2.0 (480mhz)
 *  Passthrough charging (for Cables & Adapter): 
 * * All devices are compatible only with 5v USB power sources. 
@@ -75,7 +75,7 @@ For further detail, see the Wiki Article: [Elite Early Access](https://github.co
 
 ## Payloads
 #### Keystroke Injection
-The O.MG Devices have a slightly modified version of DuckyScript, and we have also added some extra features that are specific to O.MG. You can find a full list of script syntax inside the Web UI under the Help menu. If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown [here](https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection). 
+The O.MG Devices have an enhanced version of DuckyScript. Most existing ducky payloads work, plus we have added extra features that are made possible by O.MG hardware. You can find a full list of script syntax inside the Web UI under the Help menu. If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown [here](https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection). 
 
 #### Example Payloads
 We have included some basic Example Payloads in the Web UI, which are meant to give you a general idea on how to structure your own payloads. The example payloads can be found under the Help menu. There is also a public repository for OMG payloads here: [https://github.com/hak5/omg-payloads](https://github.com/hak5/omg-payloads). In the Hak5 / O.MG Discord Community, we also have channels for members to share tips and tricks around developing their own payloads. 

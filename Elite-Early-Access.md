@@ -36,7 +36,7 @@ Assuming the O.MG Device and Catcher Server have IP Connectivity between one ano
 
 Finally, you will want to run the Stage1 payload for your Target OS.
 
-On Windows, use the PowerShell version: [stage1.ps1](https://github.com/O-MG/O.MG-Firmwaretree/beta/tools//HIDX/Client%20-%20PowerShell/stage1.ps1)
+On Windows, use the PowerShell version: [stage1.ps1](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX/Client%20-%20PowerShell/stage1.ps1)
 On macOS or Linux, use the Python version: [usbtest.py](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX/Client%20-%20Python/usbtest.py)
 
 Run the applicable script on the Target OS, and now the Target will be able to communicate with the HIDX socket.

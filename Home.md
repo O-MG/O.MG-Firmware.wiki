@@ -10,7 +10,7 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 * * Voltage: 5v (+/- 0.5v)
 * * Current: 500mA (or higher) 
 *  Payload: Keystroke Injection transmitted via the active end of the cable/adapter.
-*  Payload Syntax: DuckyScript, with modifications to support extra features.
+*  Payload Syntax: DuckyScript, with additions to support extra capabilities.
 *  Passthrough data speed (for Cables & Adapter): USB 2.0 (480mhz)
 *  Passthrough charging (for Cables & Adapter): 
 * * All devices are compatible only with 5v USB power sources. 

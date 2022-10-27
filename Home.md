@@ -16,7 +16,7 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 * * All devices are compatible only with 5v USB power sources. 
 * * Additionally, USB PD sources are supported by O.MG devices with active ends that are Type C. The active end needs to be connected to the charge source, and 5v will be automatically negotiated by the O.MG device. 
 * * The active end must be connected to the charge source for passthrough charging to work.
-* * By design, USB hosts are intended to be the charge source. But you can utilize battery/wall charge sources if the above requirements are met. 
+* * By design, USB hosts are intended to be the charge source. However, you can utilize battery/wall charge sources if all the above requirements are met. Failure to follow the above will risk damage to the O.MG Cable.
 *  Capacity: ~650,000 keystrokes of storage (for models with Keylogger)
 *  Keyboard Support: USB Full Speed keyboards. (Full Speed USB = 12 Mbps) Details & tested keyboards are listed [here](https://github.com/O-MG/O.MG-Firmware/wiki#keylogger)
 
@@ -97,7 +97,7 @@ If your O.MG Device includes USB-C Smartphone & Tablet Keystroke Injection (O.MG
 ## Directional Cable
 The Directional O.MG Cable is different than the other O.MG Cables. Instead of being built for covert field deployments, the Directional O.MG Cable is designed for demos, training, and attacker deployed scenarios. Officially, there are 8 types of USB-C to USB-C cables a consumer can have. The O.MG C to C Directional cable is none of them! We exploit the Type C design specifications in a way that allows the cable's behavior to change depending on what direction you plug it in. 
 
-As with all O.MG Cables: the active end deploys payloads and the active end must be connected to a USB Host for charging to work. If your demo uses a non-USB Host charge source (ex: wall charger or battery charge source), you MUST ensure it ONLY outputs 5v or is a USB-PD compliant charger. Failure to obey this will likely damage the O.MG Cable AND the device you plug in. 
+As with all O.MG Cables: the active end deploys payloads and the active end must be connected to a USB Host for charging to work. If your demo uses a non-USB Host charge source (ex: wall charger or battery charge source), you MUST ensure it ONLY outputs 5v. Failure to obey this will likely damage the O.MG Cable AND the device you plug in. 
 
 ***
 ***

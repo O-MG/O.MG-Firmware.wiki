@@ -69,9 +69,9 @@ Then connect your controlling device to the wireless network, and browse to the 
 # Modes & Features
 
 ## Elite Features
-The new Elite features are currently in development as part of the Early Access availability. If you have an Elite model, when flashing your cable with the Web Flasher, choose the beta firmware branch to get the latest version of these features. You can also use the stable firmware branch if you want, but it will not have the newest features. Discussion, testing, and latest info around these features will happen inside the #beta-firmware-testing channel on our [discord](https://hak5.org/discord). A summary of the current state of features is available here: [https://o.mg.lol/elite/](https://o.mg.lol/elite/)
+The new Elite features are currently in development as part of the Early Access availability. If you have an Elite model, when flashing your cable with the Web Flasher, choose the beta firmware branch to get the latest version of these features. You can also use the stable firmware branch if you want, but it will not have the newest features. Discussion, testing, and latest info around these features will happen inside the #beta-firmware-testing channel on our [discord](https://hak5.org/discord). 
 
-For further detail, see the Wiki Article: [Elite Early Access](https://github.com/O-MG/O.MG-Firmware/wiki/Elite-Early-Access)
+For further detail on using currently available v3 beta features, see the Wiki Article: [Elite Early Access](https://github.com/O-MG/O.MG-Firmware/wiki/Elite-Early-Access)
 
 ## Payloads
 #### Keystroke Injection

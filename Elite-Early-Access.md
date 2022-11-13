@@ -44,3 +44,10 @@ Run the applicable script on the Target OS, and now the Target will be able to c
 In either script, you can call the "send" command to transfer data to the Catcher server.
 Data is transferred in 64 Byte binary packets.a
 On receipt, the Catcher server will print the output to the console.
+
+## Command & Control - C2 (Early Access - Coming soon!) ##
+Control your O.MG Devices from anywhere. Control a fleet of them if you need!
+
+The latest Web UI on O.MG Devices have proven to be extremely powerful while also being very easy to use. But it requires that you connect your controlling device to the O.MG Device’s webserver. (either over an Access Point created by the O.MG Device, or on an existing wifi network where the O.MG Device is connected to). With C2, the O.MG Device can be configured to connect out to a C2 server. Your controlling device will then communicate directly with the C2 server, allowing you to control your O.MG Device from anywhere.
+
+_Status: An initial proof of concept has been created for development. We will continue work on this after finishing our current dev cycle on the covert exfil feature. Once complete, we will have this integrated into Hak5 Cloud C² as well._

@@ -39,6 +39,11 @@ The process is simple:
 
 
 # Flash the O.MG Device
+## Prerequisites 
+You must ensure your system can recognize the OMG Device Programmer. You will need to ensure your operating system has drivers. On Windows you need to download the driver from the SILabs official [driver page](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers). 
+
+![Windows Install Instructions](https://i.imgur.com/CZCRoWS.gif)
+
 ## Flashing - Easy Way
 1. Just go to the [O.MG Web Flasher](https://o-mg.github.io/WebFlasher/) and follow the directions. 
 

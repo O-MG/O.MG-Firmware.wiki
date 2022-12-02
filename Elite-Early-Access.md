@@ -65,7 +65,8 @@ To launch you need python3, no other dependencies are required at this time. Run
 ```bash
 python3 hidhostpoc.py /dev/hidraw3
 ```
-You should see the following aoutput if successful:
+When running `hidhostpoc.py` without any endpoint defined, it tries to use the correct one automatically.
+You should see the following a output if successful:
 ```
 Ready
 In Listener
@@ -81,7 +82,7 @@ Wait for the OMG Device to connect you will see:
 ```
 Connection received on 0 34132
 ```
-Where `34132` is a random ephimeral port.  Once the OMG Device is connected you can run commands, you may need to hit enter twice to ensure command is sent. 
+Where `34132` is a random ephimeral port. Once the OMG Device is connected you can run commands, you may need to hit enter twice to ensure command is sent. 
 
 ## C2 (Early Access) ##
 Control your O.MG Devices from anywhere. Control a fleet of them if you need!

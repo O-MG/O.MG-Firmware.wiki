@@ -44,7 +44,7 @@ nc -kvl 0.0.0.0 1234
 ```
 (Note, `ncat` provides additional features such as showing source IP connection)
 
-More advanced connections can be possible utilizing custom tooling in the language of your choice and you can even design a custom (ascii) protocol for target and destination to communicate over. More advanced examples may be available in the `tools/HIDX` folder of the GitHub Firmware Repository.
+More advanced connections can be possible utilizing custom tooling in the language of your choice and you can even design a custom (ascii) protocol for target and destination to communicate over. More advanced examples may be available in the [`tools/HIDX`](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX) folder of the GitHub Firmware Repository.
 
 ### Directional Access ### 
 
@@ -58,7 +58,7 @@ Will send the contents of `/etc/passwd` over the device to your configured desti
 
 ### Biirectional Access ### 
 
-A proof of concept is provided in the `tools/HIDX` folder which provides an example of how to connect Using the example code `hidhostpoc.py` you can create a reverse shell allowing full access into a host not connected to the same network as yourself. 
+A proof of concept is provided in the [`tools/HIDX`](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX) folder which provides an example of how to connect Using the example code `hidhostpoc.py` you can create a reverse shell allowing full access into a host not connected to the same network as yourself. 
 
 To launch you need python3, no other dependencies are required at this time. Run the following command with the appropriate hid endpoint.  
 

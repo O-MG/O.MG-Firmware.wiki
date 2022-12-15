@@ -107,7 +107,9 @@ If your O.MG Device includes USB-C Smartphone & Tablet Keystroke Injection (O.MG
 ## Directional Cable
 The Directional O.MG Cable is different than the other O.MG Cables. Instead of being built for covert field deployments, the Directional O.MG Cable is designed for demos, training, and attacker deployed scenarios. Officially, there are 8 types of USB-C to USB-C cables a consumer can have. The O.MG C to C Directional cable is none of them! We exploit the Type C design specifications in a way that allows the cable's behavior to change depending on what direction you plug it in. 
 
-As with all O.MG Cables: The active end deploys payloads to the device it is plugged into. The active end also "pulls" a charge that is passed to whatever device is attached to the passthrough end. If your demo uses a non-USB Host charge source (ex: wall charger or battery charge source), you MUST ensure it ONLY outputs 5v. Failure to obey this will likely damage the O.MG Cable AND the device you plug in. 
+Example: Connect the active end to a host computer and the passive end to phone. Payloads will deliver to the host computer while the phone has a charge and data connection to the host. Now, unplug the O.MG Cable and plug just the active end into the phone, and you can [attack the phone](https://github.com/O-MG/O.MG-Firmware/wiki/#mobile-payloads) instead. 
+
+As with all O.MG Cables, please follow the [guidelines and requirements for how to use the active end, power passthrough, and data passthrough.](https://github.com/O-MG/O.MG-Firmware/wiki#active-end-vs-passthrough-end)
 
 ***
 ***

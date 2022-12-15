@@ -3,7 +3,7 @@ All versions of the O.MG Cable, O.MG Adapter, and the O.MG Plug are now supporte
 
 O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 
-**Specs:**
+# Specs:
 *  Interface: USB
 *  Radio: 802.11b/g/n (2.4GHz) 
 *  Power:
@@ -74,6 +74,16 @@ The new Elite features are currently in development as part of the Early Access 
 
 For further detail on using currently available v3 beta features, see the Wiki Article: [Elite Early Access](https://github.com/O-MG/O.MG-Firmware/wiki/Elite-Early-Access)
 
+## Active End vs Passthrough End
+The active end transmits payloads to the device it is plugged into. The active end is also the end you connect to the O.MG Programmer when flashing your O.MG Device.
+
+For USB-A to * cables, the active end is the USB-A connector. For USB-C to * cables the active end is the USB-C connector. The Directional C to C cable has the active end of the cable marked with a USB logo. For O.MG Adapter, the active side is the USB-C connector.
+
+Charging Passthrough: The active end is what "pulls" power from a power source and passes it to the passthrough end. By design, USB hosts are intended to be the power source. Advanced use-cases can utilize battery/wall charge sources ONLY if ALL [power requirements](https://github.com/O-MG/O.MG-Firmware/wiki/#specs) are satisfied. Failure to follow the above will risk damage to the O.MG Cable and devices that are attached.
+
+Data Passthrough: USB 2.0 (480mps) data transfer is active when payloads are not being transmitted. The active end should connect to the USB Host.
+
+
 ## Payloads
 #### Keystroke Injection
 The O.MG Devices have an enhanced version of DuckyScript. Most existing ducky payloads work, plus we have added extra features that are made possible by O.MG hardware. You can find a full list of script syntax inside the Web UI under the Help menu. If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown [here](https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection). 
@@ -82,15 +92,14 @@ The O.MG Devices have an enhanced version of DuckyScript. Most existing ducky pa
 We have included some basic Example Payloads in the Web UI, which are meant to give you a general idea on how to structure your own payloads. The example payloads can be found under the Help menu. There is also a public repository for OMG payloads here: [https://github.com/hak5/omg-payloads](https://github.com/hak5/omg-payloads). In the Hak5 / O.MG Discord Community, we also have channels for members to share tips and tricks around developing their own payloads. 
 
 #### Executing Payloads
-Payloads can be executed directly from the Web UI, just click run! You can also save and load payloads to the multiple slots inside the O.MG Device's flash storage. Additionally, the boot slot is a special payload slot that is executed every time the O.MG Device is powered on (which happens each time it is plugged into a USB port). 
-
-#### Knowing the Active End
-Payloads are transmitted out the active end of the O.MG Device. The active end is also the end you connect to the O.MG Programmer when flashing your O.MG Device. For * to USB A cables, the active end is the USB A connector. For * to USB C cables and the O.MG Adapter, the active end is the USB C connector. The Directional C to C cable has the active end of the cable marked with a USB logo.  
+Payloads can be executed directly from the Web UI, just click run! You can also save and load payloads to the multiple slots inside the O.MG Device's flash storage. Additionally, the boot slot is a special payload slot that is executed every time the O.MG Device is powered on (which happens each time it is plugged into a USB port). Payloads will always transmit to the device connected to the O.MG's active end.
 
 ## Keylogger
-If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, you need to physically connect the O.MG Device between the keyboard you want to log and the device the keyboard is attached to. Keylogging on O.MG Cable was designed specifically for keyboards with detachable cables. The O.MG Adapter is designed for keyboards with permanent or detachable cables. The active end of the O.MG Cable must connect to the USB host, while the other end is connected to the physical keyboard. 
+If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, you need to physically connect the O.MG Device between the keyboard you want to log and the device the keyboard is attached to. Host Device > O.MG Device > Keyboard.
 
-Most keyboards are Full Speed (12mbps) USB. We currently support capture of Full Speed USB keyboards. Keyboards that have been tested as working by the customer community include: Apple Magic Keyboard, Razer Blackwidow Lite (RZ03-0264), Microsoft Sculpt Ergo, Corsair K93 Wireless Entertainment Keyboard, Dierya DK63, Reddragon K588, Keychron K1, Keychron K6, E-YOOSA Super Scholar/Z-88, Fingerworks TouchStream MacNTouch, Drop CTRL Mechanical Keyboard, Brydge C-Type
+Keylogging on O.MG Cable was designed specifically for keyboards with detachable cables. The O.MG Adapter is designed for keyboards with permanent or detachable cables. The active end of the O.MG Cable must connect to the USB host, while the other end is connected to the physical keyboard. 
+
+Most keyboards are Full Speed (12mbps) USB. We support capture of Full Speed USB keyboards. Keyboards that have been tested as working by the customer community include: Apple Magic Keyboard, Razer Blackwidow Lite (RZ03-0264), Microsoft Sculpt Ergo, Corsair K93 Wireless Entertainment Keyboard, Dierya DK63, Reddragon K588, Keychron K1, Keychron K6, E-YOOSA Super Scholar/Z-88, Fingerworks TouchStream MacNTouch, Drop CTRL Mechanical Keyboard, Brydge C-Type
 
 ## Mobile Payloads
 If your O.MG Device includes USB-C Smartphone & Tablet Keystroke Injection (O.MG Devices with an active USB-C connector), then deploying payloads against a smartphone or tablet is easy. Plug only the active USB-C end into a smartphone or tablet. No other steps are needed, the payload delivery will automatically work just like with host attacks. Check out the [video and payload for Android Reverse Shell](https://hak5.org/blogs/payloads/android-meterpreter-apk-install) if you are looking for ideas on how to experiment with mobile payloads. 
@@ -98,7 +107,7 @@ If your O.MG Device includes USB-C Smartphone & Tablet Keystroke Injection (O.MG
 ## Directional Cable
 The Directional O.MG Cable is different than the other O.MG Cables. Instead of being built for covert field deployments, the Directional O.MG Cable is designed for demos, training, and attacker deployed scenarios. Officially, there are 8 types of USB-C to USB-C cables a consumer can have. The O.MG C to C Directional cable is none of them! We exploit the Type C design specifications in a way that allows the cable's behavior to change depending on what direction you plug it in. 
 
-As with all O.MG Cables: the active end deploys payloads and the active end must be connected to a USB Host for charging to work. If your demo uses a non-USB Host charge source (ex: wall charger or battery charge source), you MUST ensure it ONLY outputs 5v. Failure to obey this will likely damage the O.MG Cable AND the device you plug in. 
+As with all O.MG Cables: The active end deploys payloads to the device it is plugged into. The active end also "pulls" a charge that is passed to whatever device is attached to the passthrough end. If your demo uses a non-USB Host charge source (ex: wall charger or battery charge source), you MUST ensure it ONLY outputs 5v. Failure to obey this will likely damage the O.MG Cable AND the device you plug in. 
 
 ***
 ***

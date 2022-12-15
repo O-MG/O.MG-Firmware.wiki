@@ -116,7 +116,7 @@ As with all O.MG Cables, please follow the [guidelines and requirements for how 
 
 # Support
 
-If you have read all of the above and are still experiencing problems, please join the #omg-support channel in [Hak5 Discord](https://hak5.org/discord) to chat with the O.MG developers and customers who are familiar with the O.MG products. 
+If you have read all of the above and are still experiencing problems, please join the [Hak5 Discord](https://hak5.org/discord) to chat with the O.MG developers and customers who are familiar with the O.MG products. For initial setup and warranty related issues, use the #omg-support channel. For general usage needs, use the #omg-general-chat channel. 
 
 
 

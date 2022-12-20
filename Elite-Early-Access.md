@@ -35,7 +35,9 @@ For these examples, we will be using `/dev/hidraw3`.
 
 Any language or tool that supports a listening TCP socket can be used with the OMG Air Gap Comms. The easiest example is utilizing `nc` (netcat) to create a persistent listener to get and send traffic.
 
-To begin, from the OMG Device Web Interface and navigate to Settings->Net to configure the HIDX options. Enter a IPv4 address and port in the HIDX section of the interface, enable HIDX at Boot, and then hit apply. Please note you may need to restart the cable after applying. In our examples we will use port 1234. 
+To begin, from the OMG Device Web Interface and navigate to Settings->Net to configure the HIDX options. Enter a IPv4 address and port in the HIDX section of the interface, enable HIDX at Boot, and then hit apply. Please note you may need to restart the cable after applying. In our examples we will use port 1234.
+
+_Keep in mind: The address and port you defined for HIDX need to be reachable via your OMG device._
 
 On the destination host for a simple listener you can do the following
 

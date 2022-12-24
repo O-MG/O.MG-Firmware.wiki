@@ -1,5 +1,5 @@
 # Intro
-All versions of the O.MG Cable, O.MG Adapter, and the O.MG Plug are now supported by the universal v2 firmware installer. 
+All versions of the O.MG Cable, O.MG Adapter, and the O.MG Plug are supported with our new universal v2 firmware flasher. 
 
 O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 
@@ -28,8 +28,8 @@ O.MG Devices requires an initial firmware installation. After that, all controls
 
 The process is simple: 
 1. Use the O.MG Programmer to flash your O.MG Device with the latest firmware ([see detail instructions below](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device))
-1. Connect to the Web UI ([see detail instructions below](https://github.com/O-MG/O.MG-Firmware/wiki#connect-to-the-omg-web-ui))
-1. Once in the Web UI, the Help Menu contains a complete list of payload syntax. Also, see the example payloads (under the Load menu) for more ideas.
+1. Connect over WiFi to the Web UI using a web browser ([see detail instructions below](https://github.com/O-MG/O.MG-Firmware/wiki#connect-to-the-omg-web-ui))
+1. Once in the Web UI, the Help Menu contains a complete list of payload syntax and links to example payloads.
 1. Read the Troubleshooting & Support section below if you run into issues. 
 
 
@@ -41,13 +41,13 @@ The process is simple:
 # Flash the O.MG Device
 
 ## Flashing - Easy Way
-1. Just go to the [O.MG Web Flasher](https://o-mg.github.io/WebFlasher/) and follow the directions. 
+Just go to the [O.MG Web Flasher](https://o-mg.github.io/WebFlasher/) and follow the directions. 
 
 The final page will remind you that the default network is SSID: O.MG Pass: 12345678
 
-Note: This only works with browsers that [support web-serial](https://caniuse.com/web-serial) like Chrome, and you still need the [driver](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) for the programmer installed. 
+Note: The Web Flasher only works with browsers that [support web-serial](https://caniuse.com/web-serial), such as Chrome. You may need to install the [CP2102 driver](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) for the programmer on some Operating Systems.
 
-If the O.MG Web Flasher is not working for you, or you would like more control, please use the python flasher in the Advanced flashing section below. 
+If the O.MG Web Flasher is not working for you, or you would like more control, please use the [python flasher](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher).
 
 ## Flashing - Advanced
 If the Web Flasher does not work for your needs, or you would like more control than the Web Flasher allows, you can utilize our python flasher. This allows fully offline flashing of firmware, ability to customize the wifi settings while flashing, bulk flashing, creating backups, and factory resets.
@@ -58,11 +58,11 @@ If the Web Flasher does not work for your needs, or you would like more control 
 ***
 
 # Connect to the O.MG Web UI
-First, unplug the O.MG Device from the programmer and plug the active end into a USB port on a USB Host device. (Ex: For * to A devices, the active end is the Type A connector. For * to C devices, the active end is the Type C connector). 
+After flashing firmware, unplug the O.MG Device from the programmer and plug the active end into a USB port on a USB Host device. (Ex: For * to A devices, the active end is the Type A connector. For * to C devices, the active end is the Type C connector). 
 
-Then connect your controlling device to the wireless network, and browse to the O.MG's IP address as follows: 
-- **If in Access Point mode**, you can connect to the SSID (Default SSID: O.MG, PASS: 12345678) and then the O.MG Device will be accessible via http://192.168.4.1. Note: custom SSID/PASS can be set in the python flasher, or configured after flashing via the WebUI.
-- **If in Station mode**, the O.MG Device connects as a client and will be available via http://whatever-IP-your-network-assigns-the-device (ex http://192.168.1.123). To find the IP, will have to check the DHCP leases assigned on your network, or use other methods of enumerating new devices on your network. If your network supports it, you can also connect via http://OMG_LASTSIXOFMACID.local. (ex: http://OMG_D1361A.local) Note: Station Mode can only be configured via the python flasher, or configured after flashing via the WebUI. The network must support 2.4Ghz. 
+Then connect your controlling device (ex: your phone, or a laptop) to the O.MG's wireless network, and browse to the O.MG's IP address: http://192.168.4.1 (Default SSID: O.MG, PASS: 12345678)
+
+Note: You can change the SSID, Password, and toggle between AP Mode & Station Mode (AP vs WiFi Client) using the settings menu in the Web UI, and during flashing if you use the python flasher. 
 
 ***
 ***

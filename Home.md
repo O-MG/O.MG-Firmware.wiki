@@ -13,10 +13,10 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 *  Payload Syntax: DuckyScript, with enhancements to support extra O.MG capabilities.
 *  Passthrough data speed (for Cables & Adapter): USB 2.0 (480mhz)
 *  Passthrough charging (for Cables & Adapter): 
-* * The active end must be connected to the charge source for passthrough charging to work.
-* * All devices are compatible only with 5v USB power sources. 
+* * The active end must be connected to a 5v (max) charge source source for passthrough charging to work.
 * * Additionally, USB PD sources are supported by O.MG devices with active ends that are Type C. The active end needs to be connected to the charge source, and 5v will be automatically negotiated by the O.MG device. 
-* * By design, USB hosts are intended to be the charge source. However, you can utilize battery/wall charge sources if all the above requirements are met. Failure to follow the above will risk damage to the O.MG Cable.
+* * By design, USB hosts are intended to be the charge source. However, you can utilize battery/wall charge sources if all the above requirements are met.
+* * Failure to follow the above will risk damage to the O.MG Cable.
 *  Capacity: ~650,000 keystrokes of storage (for models with Keylogger)
 *  Keyboard Support: USB Full Speed keyboards. (Full Speed USB = 12 Mbps) Details & tested keyboards are listed [here](https://github.com/O-MG/O.MG-Firmware/wiki#keylogger)
 

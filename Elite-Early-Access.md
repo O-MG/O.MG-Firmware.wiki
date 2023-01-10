@@ -2,8 +2,8 @@
 This page contains status and instructions for the Elite features. All of these features require that you flash v3, which can be selected in the Web Flasher. Discussion, testing, and latest info around these features will happen inside the #beta-firmware-testing channel on our [discord](https://hak5.org/discord). 
 
 - Elite Features:
-  * [Partition Editor (increase payload slots)](#partition-editor--increase-payload-slots-)
-  * [Air Gap Host Comms (HIDX)](#air-gap-host-comms--hidx-)
+  * [Partition Editor (increase payload slots)](#partition-editor-increase-payload-slots)
+  * [Air Gap Host Comms (HIDX)](#air-gap-host-comms-hidx)
   * [C2](#c2)
 
 ## Partition Editor (increase payload slots)

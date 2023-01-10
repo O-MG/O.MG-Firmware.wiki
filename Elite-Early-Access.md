@@ -1,5 +1,5 @@
 # Elite Early Access #
-## Partition Editor ##
+## Partition Editor (increase payload slots)##
 The Partition Editor allows you to re-allocate flash storage space to whichever features you expect to use most, and is available on every Plus and Elite device.
 Note: the partition editor will erase and re-create any stored data on your device.
 
@@ -12,7 +12,7 @@ If you wish to save larger payloads, simply increase the Size.
 
 When you apply the change, your device will apply the new values and reboot.
 
-## Air Gap Host Comms (Early Access) ##
+## Air Gap Host Comms (HIDX) ##
 Air Gap Host Comms (HIDX) is a bi-directional data transfer pathway using a USB control channel as a raw socket.
 The O.MG Elite devices serve as a relay for said socket using its WiFi Radio to a "Catcher" server such as _netcat_. 
 Additional implementations that only rely on the WebUI are coming soon.
@@ -86,9 +86,9 @@ Connection received on 0 34132
 ```
 Where `34132` is a random ephimeral port. Once the OMG Device is connected you can run commands, you may need to hit enter twice to ensure command is sent. 
 
-## C2 (Early Access) ##
+## C2  ##
 Control your O.MG Devices from anywhere. Control a fleet of them if you need!
 
 The latest Web UI on O.MG Devices have proven to be extremely powerful while also being very easy to use. But it requires that you connect your controlling device to the O.MG Device’s webserver. (either over an Access Point created by the O.MG Device, or on an existing wifi network where the O.MG Device is connected to). With C2, the O.MG Device can be configured to connect out to a C2 server. Your controlling device will then communicate directly with the C2 server, allowing you to control your O.MG Device from anywhere.
 
->**⚠️Early Access**: An initial proof of concept has been created for development. We will continue work on this after finishing our current dev cycle on the covert exfil feature. Once complete, we will have this integrated into Hak5 Cloud C² as well.
+>**⚠️Early Access**: C2 will be the final feature we finish. This is because our goal is to support 100% of the features of our WebUI inside the C2 as well. So having all of them complete is a prerequisite. Once our implementation is finished, we will hand it over to Hak5 so they can integrate it into Hak5 Cloud C2 as well.

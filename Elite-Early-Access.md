@@ -1,5 +1,5 @@
 # Elite Early Access #
-## Partition Editor (increase payload slots)##
+## Partition Editor (increase payload slots)
 The Partition Editor allows you to re-allocate flash storage space to whichever features you expect to use most, and is available on every Plus and Elite device.
 Note: the partition editor will erase and re-create any stored data on your device.
 

@@ -2,7 +2,7 @@
 
 ## SYNTAX
 
-DuckyScript™ syntax is simple. Each command resides on a new line and may have options follow. Commands are written in `ALL CAPS`. Most commands invoke keystrokes, key-combos or strings of text, while some offer delays or pauses. Some are used to control actions of the OMG device. Below is a list of commands and their function, followed by some example usage.
+DuckyScript™ syntax is simple. Each command resides on a new line and may have options follow. Commands are written in `ALL CAPS`. Most commands invoke keystrokes, key-combos or strings of text, while some offer delays or pauses. Some are used to control actions of the OMG device. Below is a list of commands and their function, followed by some example usage. Find a list of all the available keys [here](https://github.com/O-MG/O.MG-Firmware/wiki/DuckyScript%E2%84%A2---Syntax-Guide#global-keys)
 
 ### REM
 
@@ -182,10 +182,6 @@ REPEAT 50 STRING Hello World!
 ---
 
 # Global Keys
-
-{% hint style="warning" %}
-Output or functionionality of keys might differ, depending on the device or language.&#x20;
-{% endhint %}
 
 ### NOKEY
 

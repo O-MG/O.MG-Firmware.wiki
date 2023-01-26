@@ -17,7 +17,7 @@ ENTER
 
 ### DUCKY\_LANG
 
-Specify Language Keymap used during payload execution.
+Specify Language Keymap used during payload execution. Defined per payload so you can have target-specific payloads ready to go.
 
 ```
 DUCKY_LANG US
@@ -25,8 +25,9 @@ REM setting the language to US english
 DUCKY_LANG FR
 REM setting the language to french
 
+REM all 191 keymaps available:
 AR_101, AR_102, AR_FR, AR_SY_P, AR_SY_S, AR_US, AS, AZ, AZ_C, AZ_L, BA, BE, BG, BG_P, BG_PT, BG_T, BN, BN_I, BN_IL, BO, BO_U, BR, BS, BUG, BY, CA, CA_FR, CA_N, CHR, CS, CS_101, CS_P, DA, DE, DE_CH, DV_P, DV_T, DVORAK, DVORAK_L, DVORAK_R, DZ, EL, EL_220, EL_220L, EL_319, EL_319L, EL_L, EL_P, ES, ES_A, ET, FA, FA_S, FI, FI_S, FO, FR, FR_CH, FTHRK, GD, GL, GN, GOTHIC, GU, HAWAII, HE, HE_S, HI, HR, HU, HU_101, HY, HY_P, HY_T, HY_W, IE, IN_EN, IN_SD, IR, IS, IT, IT_142, JP, JP_101, JP_102, JP_106, JP_AX2, JV, KA, KA_E, KA_MES, KA_O, KA_Q, KH, KK, KM, KN, KO, KO_103, KY, LA, LISU, LISU_B, LK411_AJ, LK411_JJ, LO, LT, LT_S, LT_T, LV, LV_Q, LV_S, MAORI, MK, MK_S, ML, MM, MN, MN_M, MN_S, MR, MT_47, MT_48, NE, NG, NI, NKO, NL, NO, NO_S, NO_SE, NSO, NTL, OGHAM, OLCHIKI, OR, PA, PHAGS, PL, PL_P, PS, PT, RO, RO_P, RO_S, RU, RU_M, RU_SAKHA, RU_T, SB, SB_E, SB_L, SI, SK, SK_Q, SORA, SQ, SR_C, SR_L, SV_FI, SV_SE, TA, TA_99, TAILE, TE, TFNG_B, TFNG_E, TG, TH_K, TH_KN, TH_P, TH_PN, TK, TR_F, TR_Q, TT, TT_102, TZM, UG, UG_L, UK, UK_E, UKR, UKR_E, UR, US, US_M, UZ, VI, WOLOF, YO
-REM all keymaps available
+
 ```
 
 ### DELAY
@@ -111,7 +112,7 @@ REM click the left mouse button
 
 ### USB
 
-Turn USB on/off (enumerate the implant as a USB device to the host)
+Turn USB on/off (enumerate the implant as a USB device to the host). This is automatically done when you run a payload but sometimes for debugging you want to enumerate the implant to the USB Host without pressing any keystrokes. 
 
 ```
 USB ON
@@ -129,7 +130,7 @@ JIGGLER OFF
 
 ### REBOOT
 
-Reboot backend cable firmware.
+Reboot backend cable firmware. Note: this will run the boot slot again if you have it enabled. 
 
 ```
 REBOOT
@@ -137,7 +138,7 @@ REBOOT
 
 ### DEFAULT\_DELAY
 
-Add an automatic `DELAY` preceeding each command for a number of milliseconds.
+Add an automatic `DELAY` preceding each command for a number of milliseconds.
 
 ```
 DEFAULT_DELAY 500

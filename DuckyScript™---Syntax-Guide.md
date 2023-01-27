@@ -176,6 +176,45 @@ Repeat the proceeding value a certain number of times.
 REM Injects the string "Hello World!" for 50 times.
 REPEAT 50 STRING Hello World!
 ```
+### VID
+
+Set Vendor ID.
+
+```
+VID 1234
+```
+
+### PID
+
+Set Product ID.
+
+```
+PID ABCD
+```
+
+### MAN
+
+Set iManufacturer descriptor (max. length 40).
+
+```
+MAN O.MG
+```
+
+### PRO
+
+Set iProduct descriptor (max. length 40).
+
+```
+PRO O.MG-CABLE
+```
+
+### SER
+
+Set iSerial descriptor (max. length 40).
+
+```
+SER 0123456789
+```
 # Geofencing
 
 With geofencing features, you can prevent payload execution when the OMG device leaves your scope. The O.MG Cable can behave like a normal cable until it walks in the front door of your target scope. And you can use self destruct to clear your payloads and loot.
@@ -222,6 +261,50 @@ WAIT_FOR_NOTPRESENT BSSID="AA:BB:CC:DD:EE:FF"
 WAIT_FOR_NOTPRESENT SSID="MySSID" MINUTES="2" INTERVAL="90"
 
 WAIT_FOR_NOTPRESENT BSSID="AA:BB:CC:DD:EE:FF" MINUTES="2" INTERVAL="90"
+```
+
+# Self-Destruction
+OMG devices support self-destruction to avoid leaving forensic evidence,
+  disclosing confidential data and to stay hidden.
+
+>**⚠️**The OMG Plug does not support self-destruction!
+
+`Self-Destruction` allows the attacker to disarm the cable and erase sensitive data. Full functionality can only be restored once the cable is physically reclaimed and the firmware is re-flashed. Until then, the cable stays neutralized. You even have the option to disconnect the cable’s data lines to make it appear “broken”, which encourages the target to dispose of the cable.
+
+### SELF-DESTRUCT 1
+Completely erase all data and disconnect data lines to make cable behave "broken". You will need to reflash the firmware to recover.
+
+>**⚠️**ALL SAVED CONFIGURATIONS AND PAYLOADS WILL BE ERASED!
+
+```
+SELF-DESTRUCT 1
+```
+
+### SELF-DESTRUCT 2
+Erase all data, but leave data lines connected so it behaves like a normal cable. You will need to reflash the firmware to recover.
+
+>**⚠️**ALL SAVED CONFIGURATIONS AND PAYLOADS WILL BE ERASED!
+
+
+```
+SELF-DESTRUCT 2
+```
+
+### Example Usage
+
+A small example payload which opens `notepad.exe`, writing _"Watch me self destruct!"_ and executing the first version of self-destruction, which completely erases all data and disconnects data lines to make cable behave "broken"
+
+```
+DELAY 2000
+GUI r
+DELAY 250
+STRING notepad.exe
+ENTER
+DELAY 250
+STRING Watch me self destruct!
+DELAY 1500
+REM I will now destroy myself!
+SELF-DESTRUCT 1
 ```
 # Global Keys
   The OMG version of DuckyScript™ supports a wide variety of keys, these are all

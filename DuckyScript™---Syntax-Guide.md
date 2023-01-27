@@ -215,6 +215,23 @@ Set iSerial descriptor (max. length 40).
 ```
 SER 0123456789
 ```
+### KEYLOGGER
+
+Turn keylogger on or off. By default, the keylogging mode is `keystrokes`. But you may want to use the HID mode to get the raw values of the intercepted keystrokes.
+
+```
+KEYLOGGER ON
+REM turn on keylogging
+
+KEYLOGGER ON KEY
+REM turn on keylogging for keystrokes specifically
+
+KEYLOGGER ON HID
+REM turn on keylogging for raw HID values
+
+KEYLOGGER OFF
+REM turn off keylogging
+```
 # Geofencing
 
 With geofencing features, you can prevent payload execution when the OMG device leaves your scope. The O.MG Cable can behave like a normal cable until it walks in the front door of your target scope. And you can use self destruct to clear your payloads and loot.

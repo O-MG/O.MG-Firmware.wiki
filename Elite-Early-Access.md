@@ -65,7 +65,7 @@ cat /etc/passwd > /dev/hidraw3
 ```
 Will send the contents of `/etc/passwd` over the device to your configured destination.
 
-### Biirectional Access ### 
+### Bidrectional Access ### 
 
 A proof of concept is provided in the [`tools/HIDX`](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX) folder which provides an example of how to connect Using the example code `hidhostpoc.py` you can create a reverse shell allowing full access into a host not connected to the same network as yourself. 
 

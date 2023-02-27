@@ -39,6 +39,17 @@ DELAY 500
 REM will wait 500ms before continuing to the next command.
 ```
 
+### DEFINE
+
+The `DEFINE` command is used to define a constant. One may consider the use of a `DEFINE` within a payload like a find-and-replace.
+
+```
+DEFINE #DELAY 2000
+DEFINE #DEVICE OMG
+DELAY #DELAY
+STRING #DEVICE
+```
+
 ### STRING
 
 `STRING` processes the text following taking special care to auto-shift. `STRING` can accept a single or multiple characters. ``STRING | a…z A…Z 0…9 !)`~+=_-“‘;:<,>.?[{]}/|!@#$%^&*()``
@@ -215,7 +226,36 @@ Set iSerial descriptor (max. length 40).
 ```
 SER 0123456789
 ```
-### KEYLOGGER
+
+# Randomization
+
+OMG's version of DuckyScript includes various randomization features for random keystroke injection. This enables everything from payload obfuscation to unique values for device mass-enrollment, and even games!
+
+<html>
+<body>
+<!--StartFragment--><div data-slate-void="true" data-key="da716d193f1c4706ab1fed01f1c3ab18"><div><div data-rnwrdesktop-1q6rxnj="true" data-rnwr1490-1777fci="true" data-rnwr700-i023vh-1777fci="true" class="css-175oi2r r-1ro0kt6 r-16y2uox r-1wbh5a2 r-18u37iz r-1777fci"><div class="css-175oi2r r-1ro0kt6 r-16y2uox r-1wbh5a2 r-ecifi"><div data-rnwrdesktop-13lvk87="true" data-rnwr700-1ow6zhx-="true" class="css-175oi2r"><div class="css-175oi2r"><div data-key="da716d193f1c4706ab1fed01f1c3ab18" class="r-1oszu61 r-1xc7w19 r-1phboty r-1yadl64 r-deolkf r-6koalj r-1mlwlqe r-eqz5dr r-1q142lx r-crgep1 r-ifefl9 r-bcqeeo r-t60dpp r-bnwqim r-417010 r-1yzf0co r-95jzfe r-1l7z4oj"><div data-block-content="da716d193f1c4706ab1fed01f1c3ab18" class="r-1oszu61 r-1xc7w19 r-1phboty r-1yadl64 r-deolkf r-6koalj r-eqz5dr r-crgep1 r-ifefl9 r-bcqeeo r-t60dpp r-bnwqim r-417010 r-1ro0kt6 r-16y2uox r-1wbh5a2"><div class="css-175oi2r"><div class="css-175oi2r r-150rngu r-18u37iz r-16y2uox r-1wbh5a2 r-lltvgl r-buy8e9 r-1sncvnh r-1yadl64"><div class="css-175oi2r r-eqz5dr r-1udh08x r-bnwqim">
+
+Command | Character Set
+-- | --
+RANDOM_LOWERCASE_LETTER | abcdefghijklmnopqrstuvwxyz
+RANDOM_UPPERCASE_LETTER | ABCDEFGHIJKLMNOPQRSTUVWXYZ
+RANDOM_LETTER | abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ
+RANDOM_NUMBER | 0123456789
+RANDOM_SPECIAL | !@#$%^&*()
+RANDOM_CHAR | abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789 !@#$%^&*()
+
+</div></div></div></div></div></div></div></div></div></div></div><!--EndFragment-->
+</body>
+</html>
+
+```
+REM This will type out "RANDOM LOWERCASE LETTER:" and attach a random lower case letter at the end
+DELAY 1000
+STRING RANDOM LOWERCASE LETTER:
+RANDOM_LOWERCASE_LETTER
+```
+
+# Keylogger
 
 Turn keylogger on or off. By default, the keylogging mode is `keystrokes`. But you may want to use the HID mode to get the raw values of the intercepted keystrokes.
 

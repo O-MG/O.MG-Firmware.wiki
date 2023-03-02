@@ -14,11 +14,10 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 *  Passthrough data speed (for Cables & Adapter): USB 2.0 (480mhz) when active end is connected to a USB host.
 *  Passthrough charging (for Cables & Adapter): 
 * * The active end must be connected to a 5v (max) charge source source for passthrough charging to work.
-* * Additionally, USB PD sources are supported by O.MG devices with active ends that are Type C. The active end needs to be connected to the charge source, and 5v will be automatically negotiated by the O.MG Device. 
-* * By design, USB hosts are intended to be the charge source. However, you can utilize battery/wall charge sources only if all the above requirements are met. Power sources greater than 5v are not supported.
+* * USB hosts are intended to be the charge source. However, advanced scenarios can utilize battery/wall charge sources as long as they only output 5v.
 * * Failure to follow the above will risk damage to the O.MG Device.
 *  Capacity: ~650,000 keystrokes of storage (for models with Keylogger)
-*  Keyboard Support: USB Full Speed keyboards. (Full Speed USB = 12 Mbps) Details & tested keyboards are listed [here](https://github.com/O-MG/O.MG-Firmware/wiki#keylogger)
+*  Keylogging Support: USB Full Speed keyboards. (Full Speed USB = 12 Mbps) Details & tested keyboards are listed [here](https://github.com/O-MG/O.MG-Firmware/wiki#keylogger)
 
 
 

@@ -26,7 +26,7 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 O.MG Devices requires an initial firmware installation. After that, all controls happen inside the Web UI, which includes payload syntax documentation and example payloads. 
 
 The process is simple: 
-1. Use the O.MG Programmer to flash your O.MG Device with the latest firmware ([see detail instructions below](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device))
+1. Insert your O.MG Device to an O.MG Programmer, and flash the latest firmware ([see detail instructions below](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device))
 1. Connect over WiFi to the Web UI using a web browser ([see detail instructions below](https://github.com/O-MG/O.MG-Firmware/wiki#connect-to-the-omg-web-ui))
 1. Once in the Web UI, the Help Menu contains a complete list of payload syntax and links to example payloads.
 1. Read the Troubleshooting & Support section below if you run into issues. 

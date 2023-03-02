@@ -11,8 +11,8 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 * * Current: 500mA (or higher) 
 *  Payload: Keystroke Injection transmitted via the active end of the cable/adapter.
 *  Payload Syntax: DuckyScript, with enhancements to support extra O.MG capabilities.
-*  Passthrough data speed (for Cables & Adapter): USB 2.0 (480mhz) when active end is connected to a USB host.
-*  Passthrough charging (for Cables & Adapter): 
+*  Passthrough data speed (for O.MG Cable & O.MG Adapter): USB 2.0 (480mhz) when active end is connected to a USB host.
+*  Passthrough charging (for O.MG Cable & O.MG Adapter): 
 * * The active end must be connected to a 5v (max) charge source source for passthrough charging to work.
 * * USB hosts are intended to be the charge source. However, advanced scenarios can utilize battery/wall charge sources as long as they only output 5v.
 * * Failure to follow the above will risk damage to the O.MG Device.

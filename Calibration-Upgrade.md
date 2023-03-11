@@ -41,8 +41,8 @@ If you have one of the original v1 devices, the v2 upgrade will be a very notice
 
 # Firmware compatibility with calibration version
 
-v1 calibration is compatible only with [v1 firmware](https://github.com/O-MG/O.MG-Firmware/releases/tag/v1.5.5)
+v1 calibration is compatible only with v1 firmware, which can be found [here](https://github.com/O-MG/O.MG-Firmware/releases/tag/v1.5.5)
 
-v2 calibration is compatible with v2 and v1 firmware. The latest v2 firmware will always be found [here](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-cable)
+v2 calibration is compatible with v3, v2, and v1 firmware. The latest stable firmware will always be found [here](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device)
 
 

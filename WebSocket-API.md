@@ -8,6 +8,68 @@ Below is a description of each websocket command for interfacing with the O.MG F
 ## WebSocket Server Endpoint ##
 ws://${hostname}/d/ws/issue  
 
+## Features ##
+O.MG Devices use a unified firmware, despite hardware differences between Tiers that offer unique capabilities.
+Because of this, some commands may not be present on some tiers. If called on an unsupported device, you will likely receive a message stating: "<cmdName> Unrecognized Command". To simplify error handling within your application, we have broken down these capabilities into Feature Flags and Groups to determine which commands exist for your device.
+
+### Global ###
+	'CFError': 'Filesystem Error',
+	'CFGet': 'Filesystem Get',
+	'CFList': 'Filesystem List',
+	'CI': 'Firmware Version',
+	'CNGet': 'USB Descriptors Get',
+	'CNSet': 'USB Descriptors Set',
+	'CR': 'Reboot',
+	'CS': 'WiFi Scan',
+	'CTErase': 'Setting Erase',
+	'CTError': 'Setting Error',
+	'CTGet': 'Setting Get',
+	'CTList': 'Setting List',
+	'CTSet': 'Setting Set',
+	'CV': 'System Version',
+	'CW': 'WiFi Configure',
+	'CWInfo': 'WiFi Show Config',
+	'CWStatus': 'WiFi Show Status',
+	'FE': 'Flash Erase',
+	'FR': 'Flash Read',
+	'FW': 'Flash Write',
+	'FX': 'Flash Write as Hex',
+### Payload ###
+	'CE': 'Payload Execute',
+	'CEError': 'Payload Error',
+	'CEStatus': 'Payload Status',
+	'CJ': 'Mouse Jiggler Enable/Disable',
+	'CK': 'Send Keystrokes',
+	'CM': 'Send Mouse Actions',
+### Debug ###
+	'E': 'Echo',
+### Keylog ###
+	'CLDelete': 'Keylog Delete',
+	'CLRead': 'Keylog Read',
+	'CLSetCursor': 'Keylog Set Cursor',
+	'CLStart': 'Keylog Start',
+	'CLStatus': 'Keylog Status',
+	'CLStop': 'Keylog Stop',
+### HIDX ###
+	'CHStart': 'HIDX Start',
+	'CHStop': 'HIDX Stop',
+	'SFErase': 'Sequential File Erase',
+	'SFInfo': 'Sequential File Info',
+	'SFRead': 'Sequential File Read',
+### C2 ###
+	'C2Config': 'C2 Config',
+	'C2Status': 'C2 Status',
+### Stealth ###
+	'CD': 'Self Destruct',
+	'CU': 'USB Enumeration Enable/Disable',
+
+### Feature Groups to Tier Mapping ###
+	Plug Basic: 	['global', 'syslog', 'debug', 'payload']
+	Plug Elite: 	['global', 'syslog', 'debug', 'payload', 'c2', 'hidx', 'stealth']
+	Cable & Adapter Basic: 	['global', 'syslog', 'debug', 'payload', 'stealth']
+	Cable & Adapter Plus: 	['global', 'syslog', 'debug', 'payload', 'keylog', 'stealth']
+	Cable & Adapter Elite: 	['global', 'syslog', 'debug', 'payload', 'keylog', 'c2', 'hidx', 'stealth']
+
 ## Commands ##
 
 ### CD: Self Destruct ###

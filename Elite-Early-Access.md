@@ -24,6 +24,7 @@ HIDX is the shorthand/codename we are using during development to describe the m
 
 ## HIDX - Covert Exfil
 Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage. 
+
 The current flow to enable: use the WebUI to run the partition editor to establish a "hidxfile" partition, then enable HIDX and select "file" in the file vs socket toggle. 
 
 

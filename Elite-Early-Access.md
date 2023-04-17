@@ -19,10 +19,16 @@ If you wish to save larger payloads, simply increase the Size.
 
 When you apply the change, your device will apply the new values and reboot.
 
-## Air Gap Host Comms (HIDX) ##
-Air Gap Host Comms (HIDX) is a bi-directional data transfer pathway using a USB control channel as a raw socket.
-The O.MG Elite devices serve as a relay for said socket using its WiFi Radio to a "Catcher" server such as _netcat_. 
-Additional implementations that only rely on the WebUI are coming soon.
+## HIDX ##
+HIDX is the shorthand/codename we are using during development to describe the multiple functions surrounding Covert Exfil and Air Gap Host Comms. 
+
+### Covert Exfil
+Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage. 
+The current flow to enable: use the WebUI to run the partition editor to establish a "hidxfile" partition, then enable HIDX and select "file" in the file vs socket toggle. 
+
+
+### Air Gap Host Comms
+Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated as a bi-directional data transfer pathway.
 
 Right now as part of Early Access, Linux systems are supported as part of our reference implementations. Other operating systems coming later, however any operating system that supports raw HID access from the operating can be supported. 
 

@@ -29,7 +29,7 @@ The current flow to enable: use the WebUI to run the partition editor to establi
 
 
 ## HIDX - Air Gap Host Comms
-Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated as a bi-directional data transfer pathway.
+Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated to send data from target, to target, or as a bi-directional data transfer pathway (ex: reverse shell).
 
 Right now as part of Early Access, Linux systems are supported as part of our reference implementations. Other operating systems coming later, however any operating system that supports raw HID access from the operating can be supported. 
 

@@ -6,7 +6,7 @@ This page contains status and instructions for the Elite features. All of these 
   * [Air Gap Host Comms (HIDX)](#air-gap-host-comms-hidx)
   * [C2](#c2)
 
-## Partition Editor (increase payload slots)
+# Partition Editor (increase payload slots) #
 The Partition Editor allows you to re-allocate flash storage space to whichever features you expect to use most, and is available on every Plus and Elite device.
 Note: the partition editor will erase and re-create any stored data on your device.
 
@@ -19,15 +19,15 @@ If you wish to save larger payloads, simply increase the Size.
 
 When you apply the change, your device will apply the new values and reboot.
 
-## HIDX ##
+# HIDX #
 HIDX is the shorthand/codename we are using during development to describe the multiple functions surrounding Covert Exfil and Air Gap Host Comms. 
 
-### Covert Exfil
+## HIDX - Covert Exfil
 Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage. 
 The current flow to enable: use the WebUI to run the partition editor to establish a "hidxfile" partition, then enable HIDX and select "file" in the file vs socket toggle. 
 
 
-### Air Gap Host Comms
+## HIDX - Air Gap Host Comms
 Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated as a bi-directional data transfer pathway.
 
 Right now as part of Early Access, Linux systems are supported as part of our reference implementations. Other operating systems coming later, however any operating system that supports raw HID access from the operating can be supported. 
@@ -99,7 +99,7 @@ Connection received on 0 34132
 ```
 Where `34132` is a random ephimeral port. Once the OMG Device is connected you can run commands, you may need to hit enter twice to ensure command is sent. 
 
-## C2  ##
+# C2 #
 Control your O.MG Devices from anywhere. Control a fleet of them if you need!
 
 The latest Web UI on O.MG Devices have proven to be extremely powerful while also being very easy to use. But it requires that you connect your controlling device to the O.MG Device’s webserver. (either over an Access Point created by the O.MG Device, or on an existing wifi network where the O.MG Device is connected to). With C2, the O.MG Device can be configured to connect out to a C2 server. Your controlling device will then communicate directly with the C2 server, allowing you to control your O.MG Device from anywhere.

@@ -23,9 +23,21 @@ When you apply the change, your device will apply the new values and reboot.
 HIDX is the shorthand/codename we are using during development to describe the multiple functions surrounding Covert Exfil and Air Gap Host Comms. 
 
 ## HIDX - Covert Exfil
-Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage. 
+Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage.
+Received data can be stored onto the OMG device itself or you can use the OMG device as a proxy to relay received information to a waiting listener.
 
-The current flow to enable: use the WebUI to run the partition editor to establish a "hidxfile" partition, then enable HIDX and select "file" in the file vs socket toggle. 
+To configure HIDX - Covert Exfil, you have to browse your OMG devices web interface: 
+- For storing exfiltrated data on your OMG device, use the WebUI to run the partition editor, under SETTINGS -> DEBUG -> PARTITION EDITOR and choose a file size for the "hidxfile". 
+
+![HIDX partition](https://imgur.com/1rJldAe.png)
+
+Then navigate to the SETINGS' NET tab, scroll down to the bottom, enable HIDX and select "file" in the file vs socket toggle.
+
+- If you want to use the OMG device as a proxy for exfiltrated data, open up SETTINGS and navigate to the bottom of the NET tab. Configure HIDX to an IP-address and port the OMG device can reach and start HIDX by toggleing the switch.
+
+![HIDX menu](https://imgur.com/eUziIgD.png)
+
+Afterwards, data can be received via the listening host.
 
 
 ## HIDX - Air Gap Host Comms

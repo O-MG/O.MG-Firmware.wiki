@@ -85,7 +85,7 @@ Data Passthrough: USB 2.0 (480mps) data transfer is active when payloads are not
 
 ## Payloads
 #### Keystroke Injection
-The O.MG Devices have an enhanced version of DuckyScript. Most existing DuckyScript payloads work, plus we have added extra features that are made possible by O.MG hardware, such as SELF_DESTRUCT, Geofencing (IF_PRESENT). You can find a full list of script syntax inside the Web UI under the Help menu or [here](https://github.com/O-MG/O.MG-Firmware/wiki/DuckyScript%E2%84%A2---Syntax-Guide). If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown [here](https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection).
+The O.MG Devices have an enhanced version of DuckyScript. Most existing DuckyScript payloads work, plus we have added extra features that are made possible by O.MG hardware, such as SELF_DESTRUCT, Geofencing (IF_PRESENT). You can find a full list of script syntax inside the Web UI under the Help menu or [our Syntax Guide here](https://github.com/O-MG/O.MG-Firmware/wiki/DuckyScript%E2%84%A2---Syntax-Guide). If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown [here](https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection).
 
 By default, payloads use US keyboard layouts. If your target system is using a different layout, you can change the O.MG's layout with DUCKY_LANG at the top of the payload (Ex: `DUCKY_LANG FR`). We have 192 different layouts built in with a complete list in the help menu.
 

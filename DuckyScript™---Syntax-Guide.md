@@ -321,7 +321,7 @@ WAIT_FOR_NOTPRESENT BSSID="AA:BB:CC:DD:EE:FF" MINUTES="2" INTERVAL="90"
 ```
 
 # Self-Destruct
-OMG devices that support self-destruct are able to remove payloads, keylogs/loot, and active firmware. This neutralizes the cable until you reflash the firmware. 
+OMG devices that support self-destruct are able to neutralize the device until you reflash it with firmware. This will remove payloads, keylogs/loot, and active firmware. 
 
 
 `Self-Destruct` allows you to disarm the cable and erase sensitive data. Full functionality can only be restored once the cable is physically reclaimed and the firmware is re-flashed. Until then, the cable stays neutralized. You even have the option to disconnect the cable’s data lines to make it appear “broken”, which encourages the target to dispose of the cable.

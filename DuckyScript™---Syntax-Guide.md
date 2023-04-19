@@ -296,6 +296,8 @@ IF_NOTPRESENT SSID="SSIDNAME"IF_NOTPRESENT BSSID="AA:BB:CC:DD:EE:FF"
 
 Wait for a 2.4GHz SSID/BSSID to be present before continuing the rest of the payload. Specify `MINUTES` for a timeout, or it will run forever. Specify `INTERVAL` in seconds for how often the scan will happen. An `INTERVAL` less than 60sec tends to make it hard for most clients to retain a connection to the Web UI.
 
+>**⚠️**In some use-cases, an infinite timeout can prevent you from accessing the wifi interface until the payload triggers. You can simply reflash the firmware if you lock yourself out. 
+
 ```
 WAIT_FOR_PRESENT SSID="MySSID"
 
@@ -309,6 +311,8 @@ WAIT_FOR_PRESENT BSSID="AA:BB:CC:DD:EE:FF" MINUTES="2" INTERVAL="90"
 ### WAIT\_FOR\_NOTPRESENT
 
 Wait for a 2.4GHz SSID/BSSID to **NOT** be present before continuing the rest of the payload. Specify `MINUTES` for a timeout, or it will run forever. Specify `INTERVAL` in seconds for how often the scan will happen. An `INTERVAL` less than 60sec tends to make it hard for most clients to retain a connection to the Web UI.
+
+>**⚠️**In some use-cases, an infinite timeout can prevent you from accessing the wifi interface until the payload triggers. You can simply reflash the firmware if you lock yourself out. 
 
 ```
 WAIT_FOR_NOTPRESENT SSID="MySSID"

@@ -320,16 +320,14 @@ WAIT_FOR_NOTPRESENT SSID="MySSID" MINUTES="2" INTERVAL="90"
 WAIT_FOR_NOTPRESENT BSSID="AA:BB:CC:DD:EE:FF" MINUTES="2" INTERVAL="90"
 ```
 
-# Self-Destruction
-OMG devices support self-destruction to avoid leaving forensic evidence,
-  disclosing confidential data and to stay hidden.
+# Self-Destruct
+OMG devices that support self-destruct are able to remove payloads, keylogs/loot, and active firmware. This neutralizes the cable until you reflash the firmware. 
 
->**⚠️**The OMG Plug does not support self-destruction!
 
-`Self-Destruction` allows the attacker to disarm the cable and erase sensitive data. Full functionality can only be restored once the cable is physically reclaimed and the firmware is re-flashed. Until then, the cable stays neutralized. You even have the option to disconnect the cable’s data lines to make it appear “broken”, which encourages the target to dispose of the cable.
+`Self-Destruct` allows you to disarm the cable and erase sensitive data. Full functionality can only be restored once the cable is physically reclaimed and the firmware is re-flashed. Until then, the cable stays neutralized. You even have the option to disconnect the cable’s data lines to make it appear “broken”, which encourages the target to dispose of the cable.
 
 ### SELF-DESTRUCT 1
-Completely erase all data and disconnect data lines to make cable behave "broken". You will need to reflash the firmware to recover.
+Completely erase all data and disconnect data lines to make cable's data lines behave "broken". You will need to reflash the firmware to recover.
 
 >**⚠️**ALL SAVED CONFIGURATIONS AND PAYLOADS WILL BE ERASED!
 

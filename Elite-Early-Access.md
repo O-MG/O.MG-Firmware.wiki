@@ -3,7 +3,9 @@ This page contains status and instructions for the Elite features. All of these 
 
 - Elite Features:
   * [Partition Editor (increase payload slots)](#partition-editor-increase-payload-slots)
-  * [Air Gap Host Comms (HIDX)](#air-gap-host-comms-hidx)
+  * [HIDX](#hidx)
+    - [Covert Exfil](#hidx---covert-exfil)
+    - [Air Gap Host Comms](#hidx---air-gap-host-comms)
   * [C2](#c2)
 
 # Partition Editor (increase payload slots) #

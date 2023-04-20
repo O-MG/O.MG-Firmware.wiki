@@ -39,7 +39,7 @@ Then navigate to the SETTINGS' NET tab, scroll down to the bottom, enable HIDX a
 
 ![HIDX menu](https://imgur.com/eUziIgD.png)
 
-Afterwards, data can be received via the listening host.
+Afterwards, data can be received via the listening host. Any language or tool that supports a listening TCP socket can be used with the OMG device. The easiest example is utilizing nc (netcat) to create a persistent listener to receive the relayed data: ```nc -kvl 0.0.0.0 1234```
 
 ## Covert-Exfil in action ##
 After you have configured HIDX to your need, exfiltrating data is easy and straight forward:

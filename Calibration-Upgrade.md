@@ -3,7 +3,7 @@ For anyone getting a "Device calibration not compatible with v2 firmware" messag
 
 1. You recently purchased the device and the calibration needs to be fixed. (Rare, but it happens) If this is you, please jump in our [support channel](https://github.com/O-MG/O.MG-Firmware/wiki#support) for faster resolution. 
 
-2. You bought the device before 2021 with v1 calibration. All pre-2021 devices require a calibration upgrade. For now, that upgrade is free!
+2. You bought the device before 2021 with v1 calibration. All pre-2021 devices require a calibration upgrade. For now, that upgrade is free! But it takes time as I manually create them, approximately once per month. 
 
 # Fix
 **ONLY DO THIS IF YOU ARE RECEIVING A CALIBRATION ERROR**

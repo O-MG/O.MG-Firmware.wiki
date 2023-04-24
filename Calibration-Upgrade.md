@@ -25,7 +25,7 @@ IF YOU HAVE PROBLEMS GETTING THE REQUIRED INFO: Post in the [Support Channel](ht
 # Submit Info
 Please visit https://o.mg.lol/calibration.html to submit the information. 
 
-**Calibration upgrades are currently built manually. For the older cables, I try to do them in batch about once per month.**
+**Calibration upgrades are currently built manually. I try to do them in batch about once per month, as time permits. **
 
 If you have multiple devices, just make a separate submission for each device. 
 

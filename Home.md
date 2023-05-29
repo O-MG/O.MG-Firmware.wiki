@@ -125,6 +125,9 @@ This means that traffic is NOT real-time as you may be familiar with from StandA
 
 While data is sent over HTTP, it is encrypted using MonoCypher. This was chosen to ensure the data would be encrypted, while also more likely to work within networks that may contain packet inspection or content filtering. After all, the traffic will appear inspectable.
 
+You should ideally restrict C2Admin to a private network, and only open C2Server to the public internet.
+You can do this via a firewall rule, Nginx reverse proxy, etc.
+
 To run the O.MG C2 Server, you will need python3 installed on your computer.
 See: https://www.python.org/downloads/
 

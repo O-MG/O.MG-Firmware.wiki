@@ -143,6 +143,8 @@ This example will run a normal polling check every 60 seconds, and then on the n
 
 You will be given a Provision-File that you copy/paste into the Cable's WebUI under Settings -> Net -> C2 Config
 
+![C2 config](https://i.imgur.com/ImsCzt2.png)
+
 It will look something like this. Note: Do not include the header.
 
 ```host_pk = 02b81b0ebc514c3d6d6236c6c3d4e8bdfa72c2fd64bd4e7c4d281d69d6b88e6d,host_url = 192.168.50.107,host_port = 8000,host_path = "",client_id = 894703,client_sk = 9f68355f14968d70bdcda1be6a14e72cf8a9c66782bdbf3fadf70a44819a3f92,poll_rate = 30,fast_rate = 5```

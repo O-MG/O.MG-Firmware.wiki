@@ -116,69 +116,7 @@ Example: Connect the active end to a host computer and the passive end to phone.
 
 As with all O.MG Cables, please follow the [guidelines and requirements for how to use the active end, power passthrough, and data passthrough.](https://github.com/O-MG/O.MG-Firmware/wiki#active-end-vs-passthrough-end)
 
-# c2server
-The O.MG C2 Server is available as a Stand-Alone Beta, and will later be added to Hak5's CloudC2 Server.
 
-The O.MG C2 Server functions as an asynchronous relay, where the AdminUI will leave commands for the O.MG Elite Device to later retrieve on its next poll, where it will also respond with the command output.
-
-This means that traffic is NOT real-time as you may be familiar with from StandAlone mode. Messages will process as fast or as slow as you configure under the Poll Intervals, explained in greater detail below.
-
-While data is sent over HTTP, it is encrypted using MonoCypher. This was chosen to ensure the data would be encrypted, while also more likely to work within networks that may contain packet inspection or content filtering. After all, the traffic will appear inspectable.
-
-You should ideally restrict C2Admin to a private network, and only open C2Server to the public internet.
-You can do this via a firewall rule, Nginx reverse proxy, etc.
-
-To run the O.MG C2 Server, you will need python3 installed on your computer.
-See: https://www.python.org/downloads/
-
-You may also need to install pymonocypher via pip.
-To do that, you can run the following command: 
-pip3 install pymonocypher
-
-Download the c2server folder from our GitHub O.MG-Firmware Repo: https://github.com/O-MG/O.MG-Firmware/beta/c2server
-Note where you've downloaded it, and where you wish to run from.
-
-Open your Terminal, navigate to the downloaded c2server folder (probably: ~/Downloads/c2server)
-And then run the following command to provision a new O.MG Elite Device:
-python3 ./c2server.py provision <cableName> <slowInterval> <fastInterval> <connectInterval>
-
-cableName = An alias for you to easily identify this one O.MG Elite device.
-slowInterval = How often the O.MG Device should connect to C2Server to see if there are any queued commands waiting to run. Time is measured in Seconds between 1 and 2600000 (approx: 1 month).
-fastInterval = How often the O.MG Device should connect to C2Server to continue executing queued commands when data is waiting. Time is measured in Seconds between 1 and 600 (10 minutes).
-connectInterval = How often the O.MG Device should connect to the C2Server to try completing provisioning. Time is measured in Seconds between 1 and 2600000 (approx: 1 month).
-
-Example: 
-python3 ./c2server.py provision cableOne 60 1 600
-
-This example will run a normal polling check every 60 seconds, and then on the next check if there is data waiting, it will check in every second until the backlog has been cleared. If unable to connect to the C2 Server, it will back off for 10 minutes and then try again.
-
-You will be given a Provision-File that you copy/paste into the Cable's WebUI under Settings -> Net -> C2 Config
-
-It will look something like this. Note: Do not include the header.
-
-host_pk = 02b81b0ebc514c3d6d6236c6c3d4e8bdfa72c2fd64bd4e7c4d281d69d6b88e6d,host_url = 192.168.50.107,host_port = 8000,host_path = "",client_id = 894703,client_sk = 9f68355f14968d70bdcda1be6a14e72cf8a9c66782bdbf3fadf70a44819a3f92,poll_rate = 30,fast_rate = 5
-
-Press the Update button to Apply.
-
-If you have multiple devices you wish to provision at once, you can append them to the provision command.
-Example: 
-python3 ./c2server.py provision cableOne 60 2 60 cableTwo 30 5 300 cableThree 15 15 600
-
-Once you have completed provisioning, start the server via the command: 
-python3 ./c2server.py
-
-Default Ports:
-C2Server: 8000
-C2Admin: 8080
-
-Once the server is running, just open your browser and connect to your bound IP Address at port 8080. 
-Example: 
-http://192.168.1.107:8080
-
-In the Top-Left of the Header Bar, there is a button that will let you select which provisioned device you wish to administer.
-
-
-***
 ***
 
 # Support

@@ -138,22 +138,25 @@ You should ideally restrict C2Admin to a private network, and only open C2Server
   - **connectInterval** = How often the O.MG Device should connect to the C2Server to try completing provisioning. Time is measured in Seconds between 1 and 2600000 (approx: 1 month).
 
 Example: ```python3 ./c2server.py provision cableOne 60 1 600```
-
 This example will run a normal polling check every 60 seconds, and then on the next check, if there is data waiting, will check in every second until the backlog has been cleared. If unable to connect to the C2 Server, it will back off for 10 minutes and then try again.
+You will be given a Provision-File, which will look something like this:
 
-You will be given a Provision-File that you copy/paste into the Cable's WebUI under Settings -> Net -> C2 Config
+![C2 provision](https://i.imgur.com/L86W9kX.png)
+
+Copy the content without including the header, so your configuration string will look like this:
+```host_pk = 02b81b0ebc514c3d6d6236c6c3d4e8bdfa72c2fd64bd4e7c4d281d69d6b88e6d,host_url = 192.168.50.107,host_port = 8000,host_path = "",client_id = 894703,client_sk = 9f68355f14968d70bdcda1be6a14e72cf8a9c66782bdbf3fadf70a44819a3f92,poll_rate = 30,fast_rate = 5```
+
+The given Provision-String needs to be copy/pasted into the Cable's WebUI under [SETTINGS] -> [NET] -> C2 Config
 
 ![C2 config](https://i.imgur.com/ImsCzt2.png)
 
-It will look something like this. Note: Do not include the header.
-
-```host_pk = 02b81b0ebc514c3d6d6236c6c3d4e8bdfa72c2fd64bd4e7c4d281d69d6b88e6d,host_url = 192.168.50.107,host_port = 8000,host_path = "",client_id = 894703,client_sk = 9f68355f14968d70bdcda1be6a14e72cf8a9c66782bdbf3fadf70a44819a3f92,poll_rate = 30,fast_rate = 5```
-
-Press the Update button to Apply.
+Press the [Change Settings] button to Apply.
 
 If you have multiple devices you wish to provision at once, you can append them to the provision command. Example: ```python3 ./c2server.py provision cableOne 60 2 60 cableTwo 30 5 300 cableThree 15 15 600```
 
 Once you have completed provisioning, start the server via the command: ```python3 ./c2server.py```
+
+![C2 start](https://i.imgur.com/vNpxAXY.png)
 
 Default Ports: C2Server: 8000 C2Admin: 8080
 

@@ -162,4 +162,15 @@ Default Ports: C2Server: 8000 C2Admin: 8080
 
 Once the server is running, just open your browser and connect to your bound IP Address at port 8080. Example: http://192.168.1.107:8080/
 
-In the Top-Left of the Header Bar, there is a button that will let you select which provisioned device you wish to administer.
+## User Interface ## 
+In general, the user interface matches the frontend of the OMG Elite device like you already know it. The main differences are the [Queue] tab as also the device selection.
+
+In the Top-Left of the Header Bar, you are able to select the device you want to control. The name of the device you are currently in control of acts as a button. When pressed, it will let you select which provisioned device you wish to administer.
+
+![C2 device_select](https://i.imgur.com/uRiYxT6.png)
+
+The other main difference is the [Queue] tab. Selecting this tab allows you to send commands directly, checking the command queue and different C2 specfic options.
+
+![C2 queuetab](https://i.imgur.com/IesEl8v.png)
+
+Otherwise, the C2 Frontend behaves pretty much the same like it does on the OMG Elite device.

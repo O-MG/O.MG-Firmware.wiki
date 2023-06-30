@@ -56,7 +56,7 @@ After you have configured HIDX to your need, exfiltrating data is easy and strai
 ## HIDX - Air Gap Host Comms
 Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated to send and receive data from/to the target host creating remote code execution.
 
-Right now as part of Early Access, Linux as also Windows systems are supported as part of our reference implementations. Other operating systems might be coming later, however any operating system that supports raw HID access from the operating can be supported. 
+Right now as part of Early Access, Linux as also Windows systems are supported as part of our reference implementations. Other operating systems might be coming later, however any operating system that supports raw HID access from the operating can be supported. Low speed and certain bugs may appear and will be approved over time.
 
 Please note due to limitations of the USB Specification, the maximum size of a packet sent over the Air Gap Comms system is 64 bytes at this time. Keep below that size to ensure you do not cause a reset on the USB Bus.
 

@@ -56,13 +56,46 @@ After you have configured HIDX to your need, exfiltrating data is easy and strai
 ## HIDX - Air Gap Host Comms
 Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated to send and receive data from/to the target host creating remote code execution.
 
-Right now as part of Early Access, Linux systems are supported as part of our reference implementations, while a Windows POC is being tested. Other operating systems might be coming later, however any operating system that supports raw HID access from the operating can be supported. 
+Right now as part of Early Access, Linux as also Windows systems are supported as part of our reference implementations. Other operating systems might be coming later, however any operating system that supports raw HID access from the operating can be supported. 
 
 Please note due to limitations of the USB Specification, the maximum size of a packet sent over the Air Gap Comms system is 64 bytes at this time. Keep below that size to ensure you do not cause a reset on the USB Bus.
 
-### Identifying the endpoint ### 
+### Windows ###
 
-After plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification and can be used to automate process. These instructions demonstrate how to manually identify the device.
+A bidirectional, powershell like connection can be achieved using the [`win-hidshell.ps1 PoC`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/powershell/win-hidshell.ps1) in combination with our [`Universal Python listener`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/universal-hidxcli.py).
+
+#### Identifying the endpoint ####
+
+After plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification. 
+
+After importing the powershell PoC, the OMG device can be defined simply via the `VendorID` and `ProductID` parameters - `HIDXhell -VendorID D3C0 -ProductID D34D`. When not defined, the PoC uses the default values of the OMG device.
+The system should now be ready to receive commands.
+
+![HIDXhell powershell](https://imgur.com/LGyVCHs.png)
+
+#### Creating the Destination Listener  ####
+
+Any language or tool that supports a listening TCP socket can be used with the OMG Air Gap Comms. Due to certain limitations and for the best experience, our [`Universal Python listener`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/universal-hidxcli.py) is highly recommended.
+
+First of all you need to configure your HIDX settings. Open up [SETTINGS] and navigate to the bottom of the [NET] tab. Configure HIDX with an IP-address and port the OMG device can connect to and start "HIDX TCP" by toggleing the switch. For the best experience, you may want to enable HIDX on boot aswell.
+
+![HIDX menu](https://imgur.com/5Tqep7T.png)
+
+Afterwards you can start the python listener on your receiving host with the port you defined above. This will create a network connection between your host and the OMG Elite device: `python3 universal-hidxcli.py <host> <port>`
+
+![Py listener](https://imgur.com/dO3yoSs.png)
+
+#### Air Gap Host Comms in Action ####
+
+If everything went successful, Powershell commands and syntax can now be used to interact with the system remotely.
+
+![Py execution](https://imgur.com/nt3UCTA.png)
+
+### Linux ###
+
+#### Identifying the endpoint ####
+
+After plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification and can be used to automate the process. These instructions demonstrate how to manually identify the device.
 
 On Linux you can run the `dmesg` command to identify which HID Device:
 ![HID Device Mapping](https://i.imgur.com/fUlsnck.png)
@@ -70,11 +103,13 @@ OMG Elite devices come with three HID endpoints, the HID endpoint you want to pi
 
 For these examples, we will be using `/dev/hidraw3`. 
 
-### Creating the Destination Listener  ###
+#### Creating the Destination Listener  ####
 
 Any language or tool that supports a listening TCP socket can be used with the OMG Air Gap Comms. The easiest example is utilizing `nc` (netcat) to create a persistent listener to get and send traffic.
 
-To begin, from the OMG Device Web Interface and navigate to Settings->Net to configure the HIDX options. Enter a IPv4 address and port in the HIDX section of the interface, enable HIDX at Boot, and then hit apply. Please note you may need to restart the cable after applying. In our examples we will use port 1234.
+First of all you need to configure your HIDX settings. Open up [SETTINGS] and navigate to the bottom of the [NET] tab. Configure HIDX with an IP-address and port the OMG device can connect to and start "HIDX TCP" by toggleing the switch. For the best experience, you may want to enable HIDX on boot aswell.
+
+![HIDX menu](https://imgur.com/5Tqep7T.png)
 
 _Keep in mind: The address and port you defined for HIDX need to be reachable via your OMG device._
 
@@ -87,7 +122,7 @@ nc -kvl 0.0.0.0 1234
 
 More advanced connections can be possible utilizing custom tooling in the language of your choice and you can even design a custom (ascii) protocol for target and destination to communicate over. More advanced examples may be available in the [`tools/HIDX`](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX) folder of the GitHub Firmware Repository.
 
-### Air Gap Host Comms in Action ### 
+#### Air Gap Host Comms in Action ####
 
 A proof of concept is provided in the [`tools/HIDX`](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX) folder which provides an example of how to establish a bi-directional connection. Using the example code `hidhostpoc.py` you can create a bi-directional connection allowing full access into a host not connected to the same network as yourself. 
 

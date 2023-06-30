@@ -64,6 +64,18 @@ Please note due to limitations of the USB Specification, the maximum size of a p
 
 A bidirectional, powershell like connection can be achieved using the [`win-hidshell.ps1 PoC`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/powershell/win-hidshell.ps1) in combination with our [`Universal Python listener`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/universal-hidxcli.py).
 
+First of all you need to configure your HIDX settings. Open up [SETTINGS] and navigate to the bottom of the [NET] tab. Configure HIDX with an IP-address and port the OMG device can connect to and start "HIDX TCP" by toggleing the switch. For the best experience, you may want to enable HIDX on boot aswell.
+
+![HIDX menu](https://imgur.com/5Tqep7T.png)
+
+#### Creating the Destination Listener  ####
+
+Any language or tool that supports a listening TCP socket can be used with the OMG Air Gap Comms. Due to certain limitations and for the best experience, our [`Universal Python listener`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/universal-hidxcli.py) is highly recommended.
+
+Afterwards you can start the python listener on your receiving host with the port you defined above. This will create a network connection between your host and the OMG Elite device: `python3 universal-hidxcli.py <host> <port>`
+
+![Py listener](https://imgur.com/dO3yoSs.png)
+
 #### Identifying the endpoint ####
 
 After plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification. 
@@ -73,23 +85,13 @@ The system should now be ready to receive commands.
 
 ![HIDXhell powershell](https://imgur.com/LGyVCHs.png)
 
-#### Creating the Destination Listener  ####
-
-Any language or tool that supports a listening TCP socket can be used with the OMG Air Gap Comms. Due to certain limitations and for the best experience, our [`Universal Python listener`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/universal-hidxcli.py) is highly recommended.
-
-First of all you need to configure your HIDX settings. Open up [SETTINGS] and navigate to the bottom of the [NET] tab. Configure HIDX with an IP-address and port the OMG device can connect to and start "HIDX TCP" by toggleing the switch. For the best experience, you may want to enable HIDX on boot aswell.
-
-![HIDX menu](https://imgur.com/5Tqep7T.png)
-
-Afterwards you can start the python listener on your receiving host with the port you defined above. This will create a network connection between your host and the OMG Elite device: `python3 universal-hidxcli.py <host> <port>`
-
-![Py listener](https://imgur.com/dO3yoSs.png)
-
 #### Air Gap Host Comms in Action ####
 
 If everything went successful, Powershell commands and syntax can now be used to interact with the system remotely.
 
 ![Py execution](https://imgur.com/nt3UCTA.png)
+
+_Keep in mind: A network connection is only established between your host and the OMG device. The target system does not need any network connection at all._
 
 ### Linux ###
 

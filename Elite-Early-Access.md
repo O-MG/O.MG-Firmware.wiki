@@ -76,6 +76,8 @@ Afterwards you can start the python listener on your receiving host with the por
 
 ![Py listener](https://imgur.com/MAuYxAn.png)
 
+_The message above refers to the O.MG device successfully connecting to the python listener_
+
 #### Identifying the endpoint ####
 
 After plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification. 
@@ -111,7 +113,7 @@ Any language or tool that supports a listening TCP socket can be used with the O
 
 First of all you need to configure your HIDX settings. Open up [SETTINGS] and navigate to the bottom of the [NET] tab. Configure HIDX with an IP-address and port the OMG device can connect to and start "HIDX TCP" by toggleing the switch. For the best experience, you may want to enable HIDX on boot aswell.
 
-![HIDX menu](https://imgur.com/5Tqep7T.png)
+![HIDX menu](https://imgur.com/fxaRJqF.png)
 
 _Keep in mind: The address and port you defined for HIDX need to be reachable via your OMG device._
 

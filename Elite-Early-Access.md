@@ -12,7 +12,7 @@ This page contains status and instructions for the Elite features. All of these 
 The Partition Editor allows you to re-allocate flash storage space to whichever features you expect to use most, and is available on every Plus and Elite device.
 Note: the partition editor will erase and re-create any stored data on your device.
 
-To access the Partition Editor, go to the Settings -> Debug menu, and click on the Partition Editor button.
+To access the Partition Editor, go to the [Settings] -> [General] menu, and click on the Partition Editor button.
 
 This will let you choose the number of Payload Slots and their Size. Any remainder is allocated to the Keylogger.
 The default layout is 7 Slots, and Medium Size.
@@ -80,20 +80,22 @@ _The message above refers to the O.MG device successfully connecting to the pyth
 
 #### Identifying the endpoint ####
 
-After plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification. 
+When plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification. 
 
-After importing the powershell PoC, the OMG device can be defined simply via the `VendorID` and `ProductID` parameters - `HIDXhell -VendorID D3C0 -ProductID D34D`. When not defined, the PoC uses the default values of the OMG device.
+After importing the powershell PoC, `import-module .\win-hidshell.ps1`, the OMG device can be defined simply via the `VendorID` and `ProductID` parameters: `HIDXhell -VendorID D3C0 -ProductID D34D`. When not defined, the PoC uses the default values of the OMG device (D3C0&D3C0).
 The system should now be ready to receive commands.
+
+_You may need to allow the execution of scripts via the Execution Policy. The easiest way is to start powershell with the parameter `-executionpolicy bypass`_
 
 ![HIDXhell powershell](https://imgur.com/LGyVCHs.png)
 
 #### Air Gap Host Comms in Action ####
 
-If everything went successful, Powershell commands and syntax can now be used to interact with the system remotely.
+If everything went successful, Powershell commands and syntax can now be used to interact with the system remotely. The execution of wrong or non existent commands can cause the PoC to abort, in such case, the PoC needs to be executed again.
 
 ![Py execution](https://imgur.com/WLg9WvA.png)
 
-_Keep in mind: A network connection is only established between your host and the OMG device. The target system does not need any network connection at all._
+_Keep in mind: A network connection is only established between your host and the OMG device, slow connections may be expected. The target system does not need any network connection at all._
 
 ### Linux ###
 

@@ -4,8 +4,8 @@ This page contains status and instructions for the Elite features. All of these 
 - Elite Features:
   * [Partition Editor (increase payload slots)](#partition-editor-increase-payload-slots)
   * [HIDX Stealth Link](#hidx-stealth-link)
-    - [Covert Exfiltration](#covert-exfiltration)
-    - [Remote Shell](#remote-shell-access)
+    - [Covert Exfiltration To Flash](#covert-exfiltration-to-flash)
+    - [Covert Proxy](#covert-proxy)
   * [C2](#c2)
 
 # Partition Editor (increase payload slots) #
@@ -24,7 +24,7 @@ When you apply the change, your device will apply the new values and reboot.
 # HIDX Stealth Link #
 HIDX Stealth Link allows remote access & exfiltration of loot even on Air Gapped machines. And it works without a network interface or external drive shown to the target host. It is accomplished over a covert USB HID channel. 
 
-## Covert Exfiltration
+## Covert Exfiltration To Flash
 Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage.
 Received data can be stored onto the OMG device itself or you can use the OMG device as a proxy to relay received information to a waiting listener.
 
@@ -53,12 +53,12 @@ After you have configured HIDX to your need, exfiltrating data is easy and strai
 - **Windows**: If your target is a Windows host, exfiltration can be performed by importing the HIDXExfil POC via powershell, which can be downloaded [here](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX/powershell). Afterwards you can exfiltrate data by piping output to the function: ```whoami | HIDXExfil```. For more advanced usage, refer to the POCs' description. 
 
 
-## Remote Shell Access
-Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated to send and receive data from/to the target host creating remote code execution.
+## Covert Proxy
+Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated to allow the "catcher" to transfer data to/from the target host. 
 
-Right now as part of Early Access, Linux as also Windows systems are supported as part of our reference implementations. Other operating systems might be coming later, however any operating system that supports raw HID access from the operating can be supported. Low speed and certain bugs may appear and will be approved over time.
+A great example of this is to use this proxy for remote shell access. Right now as part of Early Access, Linux and Windows systems are supported as part of our reference implementations. Other operating systems might be coming later, however any operating system that supports raw HID access from the operating can be supported. 
 
-Please note due to limitations of the USB Specification, the maximum size of a packet sent over the Air Gap Comms system is 64 bytes at this time. Keep below that size to ensure you do not cause a reset on the USB Bus.
+Please note due to limitations of the USB Specification, the maximum size of a packet sent over the Air Gap Comms system is 64 bytes at this time. Keep below that size to ensure you do not cause a reset on the USB Bus. The real world transfer speed will depend heavily on the target host, the specific proxy tooling, and the ongoing progress of our firmware. 
 
 ### Windows ###
 

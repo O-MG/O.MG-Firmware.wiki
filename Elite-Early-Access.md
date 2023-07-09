@@ -24,8 +24,8 @@ When you apply the change, your device will apply the new values and reboot.
 # HIDX Stealth Link #
 HIDX Stealth Link allows remote access & exfiltration of loot even on Air Gapped machines. And it works without a network interface or external drive shown to the target host. It is accomplished over a covert USB HID channel. 
 Select which mode you would like to explore: 
-    - [Covert Exfiltration To Flash](#covert-exfiltration-to-flash)
-    - [Covert Proxy](#covert-proxy) (ex: remote shell)
+* [Covert Exfiltration To Flash](#covert-exfiltration-to-flash)
+* [Covert Proxy](#covert-proxy) (ex: remote shell)
 
 ## Covert Exfiltration To Flash
 Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage.

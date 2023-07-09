@@ -5,7 +5,7 @@ This page contains status and instructions for the Elite features. All of these 
   * [Partition Editor (increase payload slots)](#partition-editor-increase-payload-slots)
   * [HIDX Stealth Link](#hidx-stealth-link)
     - [Covert Exfiltration To Flash](#covert-exfiltration-to-flash)
-    - [Covert Proxy](#covert-proxy)
+    - [Covert Proxy](#covert-proxy) (ex: remote shell)
   * [C2](#c2)
 
 # Partition Editor (increase payload slots) #

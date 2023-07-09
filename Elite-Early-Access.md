@@ -22,7 +22,7 @@ If you wish to save larger payloads, simply increase the Size.
 When you apply the change, your device will apply the new values and reboot.
 
 # HIDX Stealth Link #
-HIDX Stealth Link, short HIDX, is the shorthand/codename we are using during development to describe the multiple functions surrounding Covert Exfiltration and Remote Shell access on systems without the usage of a network interface. 
+HIDX Stealth Link allows remote access & exfiltration of loot even on Air Gapped machines. And it works without a network interface or external drive shown to the target host. It is accomplished over a covert USB HID channel. 
 
 ## Covert Exfiltration
 Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage.

@@ -40,12 +40,6 @@ Then navigate to the SETTINGS' NET tab, scroll down to the bottom and enable "HI
 
 Exfiltrated data will now be saved onto the OMG devices flash storage and can be retreived via the [Download HIDX File] button.
 
-### HIDX proxy Exfil
-- If you want to use the OMG device as a proxy for exfiltrated data, open up [SETTINGS] and navigate to the bottom of the [NET] tab. Configure HIDX with an IP-address and port the OMG device can connect to and start "HIDX TCP" by toggleing the switch. For the best experience, you may want to enable HIDX on boot aswell.
-
-![HIDX menu](https://imgur.com/fxaRJqF.png)
-
-Afterwards, data can be received via the listening host. Any language or tool that supports a listening TCP socket can be used with the OMG device. The easiest example is utilizing nc (netcat) to create a persistent listener to receive the relayed data: ```nc -kvl 0.0.0.0 1234```
 
 ## Covert-Exfiltration in Action ##
 After you have configured HIDX to your need, exfiltrating data is easy and straight forward:
@@ -59,6 +53,13 @@ Using the USB control channel to accept data from the target host, the O.MG Elit
 A great example of this is to use this proxy for remote shell access. Right now as part of Early Access, Linux and Windows systems are supported as part of our reference implementations. Other operating systems might be coming later, however any operating system that supports raw HID access from the operating can be supported. 
 
 Please note due to limitations of the USB Specification, the maximum size of a packet sent over the Air Gap Comms system is 64 bytes at this time. Keep below that size to ensure you do not cause a reset on the USB Bus. The real world transfer speed will depend heavily on the target host, the specific proxy tooling, and the ongoing progress of our firmware. 
+
+### Configure HIDX for proxy 
+If you want to use the OMG device as a proxy for exfiltrated data, open up [SETTINGS] and navigate to the bottom of the [NET] tab. Configure HIDX with an IP-address and port the OMG device can connect to and start "HIDX TCP" by toggleing the switch. For the best experience, you may want to enable HIDX on boot aswell.
+
+![HIDX menu](https://imgur.com/fxaRJqF.png)
+
+Afterwards, data can be received via the listening host. Any language or tool that supports a listening TCP socket can be used with the OMG device. The easiest example is utilizing nc (netcat) to create a persistent listener to receive the relayed data: ```nc -kvl 0.0.0.0 1234```
 
 ### Windows ###
 

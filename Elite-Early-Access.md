@@ -92,13 +92,13 @@ The system should now be ready to receive commands.
 
 _You may need to allow the execution of scripts via the Execution Policy. The easiest way is to start powershell with the parameter `-executionpolicy bypass`_
 
-![HIDXhell powershell](https://imgur.com/LGyVCHs.png)
+![HIDXshell powershell](https://imgur.com/bdykYWh.png)
 
 #### Remote Shell in Action ####
 
-If everything went successful, Powershell commands and syntax can now be used to interact with the system remotely. The execution of wrong or non existent commands can cause the PoC to abort, in such case, the PoC needs to be executed again.
+If everything went successful, Powershell commands and syntax can now be used to interact with the system remotely.
 
-![Py execution](https://imgur.com/WLg9WvA.png)
+![Py execution](https://imgur.com/G6EN61d.png)
 
 _Keep in mind: A network connection is only established between your host and the OMG device, slow connections may be expected. The target system does not need any network connection at all._
 

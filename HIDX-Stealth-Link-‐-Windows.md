@@ -1,3 +1,26 @@
+# Stealth Link Windows
+
+## Table of Contents
+- [Windows Tooling](#windows-tooling)
+- [Prerequisites](#prerequisites)
+- [Windows: Covert Exfiltration](#windows--covert-exfiltration)
+  * [Downloading](#downloading)
+    + [Identifying the endpoint](#identifying-the-endpoint)
+  * [Using](#using)
+  * [Advanced Methods of Data Exfiltration](#advanced-methods-of-data-exfiltration)
+- [Windows: Covert Proxy](#windows--covert-proxy)
+    + [Identifying the endpoint](#identifying-the-endpoint-1)
+    + [Remote Shell in Action](#remote-shell-in-action)
+    + [Advanced](#advanced)
+      - [Debug and Verbose Mode](#debug-and-verbose-mode)
+- [Issues / Known Challenges](#issues---known-challenges)
+    + [HIDXExfil: The term 'HIDXExfil is not recognized ...](#hidxexfil--the-term--hidxexfil-is-not-recognized-)
+    + [HIDXShell: The term 'HIDXShell is not recognized ...](#hidxshell--the-term--hidxshell-is-not-recognized-)
+    + [Fatal error, tries exhausted must stop](#fatal-error--tries-exhausted-must-stop)
+    + [Error: No O.MG Device found. Check VID/PID](#error--no-omg-device-found-check-vid-pid)
+    + [Messages missing content or malformed](#messages-missing-content-or-malformed)
+    + [Slow Shell or Data Transfer](#slow-shell-or-data-transfer)
+
 ## Windows Tooling
 There are currently two ways to utilize HIDX Stealth Link on Windows Targets. First via "Exfiltration" and "Shell", these allow you to either collect data via a command and store it on the O.MG Elite device or through the O.MG Elite device. These implementations are configurable on the O.MG Device and those settings are covered in their own Wiki Page. 
 

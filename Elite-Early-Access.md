@@ -47,7 +47,7 @@ Exfiltrated data will now be saved onto the OMG devices flash storage and can be
 
 ## Covert-Exfiltration in Action ##
 After you have configured HIDX to your need, exfiltrating data is easy and straight forward:
-- **Linux**: For Unix based systems, refer to the instructions on using commands to utilize Covert Exfiltration to exfiltrate data, [`Linux: Covert Exfiltration`](  )
+- **Linux**: For Unix based systems, refer to the instructions on using commands to utilize Covert Exfiltration to exfiltrate data, [`Linux: Covert Exfiltration`](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-Stealth-Link:-Linux#linux-covert-exfiltration)
 - **Windows**: For Windows, refer to the instructions on using the PoC script via Powershell, [`Windows: Covert Exfiltration`](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-Stealth-Link-%E2%80%90-Windows#windows-covert-exfiltration)
 
 

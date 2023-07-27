@@ -10,7 +10,7 @@ After importing the PoC, `import-module .\win-exfil.ps1`, data can then be exfil
 ## Windows: Covert Proxy ###
 A bidirectional, powershell like connection can be achieved using the [`win-hidshell.ps1 PoC`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/powershell/win-hidshell.ps1) in combination with our [`Universal Python listener`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/universal-hidxcli.py).
 
-After the correct configuration of HIDX settings and the setup of the listener, the Proof of Concept needs to be imported via Powershell: `import-module .\win-hidshell.ps1`
+After the correct [`configuration of HIDX settings and the setup of the listener`](https://github.com/O-MG/O.MG-Firmware/wiki/Elite-Early-Access#configure-hidx-for-proxy), the Proof of Concept needs to be imported via Powershell: `import-module .\win-hidshell.ps1`
 
 #### Identifying the endpoint ####
 

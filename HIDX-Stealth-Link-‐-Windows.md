@@ -3,7 +3,6 @@ There are currently two ways to utilize HIDX Stealth Link on Windows Targets. Fi
 
 For Windows tooling, we provide two Proof of Concepts (PoC) that provide a general reference implementation that can be customized or modified to suit your deployments. You can join #omg-general-chat these features if you have any questions. These implementations work for both HIDX Steal Link and HIDX Steal EXFILtration modes on your O.MG Elite device. 
 
-Both POCs are provided as a PowerShell function compatible with PowerShell 5 or greater. Because they are provided as a function you can either copy it into your payload and run the function in the same script, or you can save the code as a PowerShell Script (ps1) and launch it later repeatedly with very few commands to trigger it. This is up to you for each deployment both options are supported. 
 
 
 ## Prerequisites
@@ -19,38 +18,7 @@ powershell.exe -ep bypass
 ```powershell
 Set-Execution-Policy -ExecutionPolicy Unrestricted
 ```
-## Issues / Known Challenges
-This is a list of known issues you may experience while using this PoC software and how to work around them.
-
-#### HIDXExfil: The term 'HIDXExfil is not recognized ... 
-In the current PowerShell instance the function has not been imported. This may happen for a number of reasons. However generally using `Import-Module` again or copying the function back in will solve this issue. If it persists check your shell path and execution policy to ensure unsigned functions can be loaded. 
-
-#### HIDXShell: The term 'HIDXShell is not recognized ... 
-In the current PowerShell instance the function has not been imported. This may happen for a number of reasons. However generally using `Import-Module` again or copying the function back in will solve this issue. If it persists check your shell path and execution policy to ensure unsigned functions can be loaded. 
-
-#### Fatal error, tries exhausted must stop
-If you get this error, the auto-reconnect code has given up. This means that the software has lost communication to the cable greater then the allowed tries. This means the O.MG Device may have turned off HIDX Stealth Link or was removed after a successful connection. 
-The `-Tries` argument in `HIDXExfil` or `HIDXShell` can be used to increase this retry amount
-
-#### Error: No O.MG Device found. Check VID/PID
-Prior to connecting no O.MG Device was found. If this happens it means either the O.MG Device does not support HIDX Stealth Link (Non-Elite) or HIDX Stealth Link was not enabled. Ensure your configuration and try again with the POC code.  
-
-#### Messages missing content or malformed
-In order to balance speed and reliability messages have limited error checking before being sent over the HIDX Stealth Link. This can result in message chunks being lost. If you see a message or a command (such as `dir`) where output is malformed you can resend the data again or continue, the original data is not harmed.
-
-#### Slow Shell or Data Transfer
-HIDX travels through the cable as a means of connecting to systems which would not normally have a network connection or when needs require extra stealth. Because of this transfer is slower,  it will take more time to transfer files or read data from the shell. This is to be expected.
-
-In certain situations you can set the "Experimental Speed Multiplier" under USB Settings on the O.MG Elite device to increase speed on supported devices. 
-
-#### HIDXShell or HIDXExfil are frozen!
-The HIDXShell attempt to persist and act as blocking commands. This means that they will wait until either the cable is unplugged or a command is received (or sent) to do work. If you terminate them they will end and can be restarted. You can also send a command and ctrl c to terminate and send a command. 
-
-
-#### Duplicated Output
-The HIDX Stealth Link interface will allow multiple connections to it, if you see weird content like `OpeOperator/User/Us` or similar this is usually because two instances of `HIDXExfil` or `HIDXShell` are running. Terminate one or both and restart them to clean this output up.  
-
-
+Both POCs are provided as a PowerShell function compatible with PowerShell 5 or greater. Because they are provided as a function you can either copy it into your payload and run the function in the same script, or you can save the code as a PowerShell Script (ps1) and launch it later repeatedly with very few commands to trigger it. This is up to you for each deployment both options are supported. 
 
 ## Windows: Covert Exfiltration ###
 Covert Exfiltration on Windows is a specialized version of the script to allow copying of data using PowerShell native functionality. Currently it supports redirecting output to the cable (pipe) and static message output using the `-Message` argument. Pairing these together can allow you to build PowerShell payloads that utilize the exfiltration capabilities without the need of interaction or a network connection. 
@@ -133,3 +101,28 @@ _Keep in mind: A network connection is only established between your host and th
 The function supports `-Verbose` and `-Debug`. In Verbose mode the function will report all output and transactions that take place in both HEX and ASCII. This is useful to troubleshoot and verify content. 
 
 ![Verbose Mode](https://i.imgur.com/mb2iUSx.png)
+
+## Issues / Known Challenges
+This is a list of known issues you may experience while using this PoC software and how to work around them.
+
+#### HIDXExfil: The term 'HIDXExfil is not recognized ... 
+In the current PowerShell instance the function has not been imported. This may happen for a number of reasons. However generally using `Import-Module` again or copying the function back in will solve this issue. If it persists check your shell path and execution policy to ensure unsigned functions can be loaded. 
+
+#### HIDXShell: The term 'HIDXShell is not recognized ... 
+In the current PowerShell instance the function has not been imported. This may happen for a number of reasons. However generally using `Import-Module` again or copying the function back in will solve this issue. If it persists check your shell path and execution policy to ensure unsigned functions can be loaded. 
+
+#### Fatal error, tries exhausted must stop
+If you get this error, the auto-reconnect code has given up. This means that the software has lost communication to the cable greater then the allowed tries. This means the O.MG Device may have turned off HIDX Stealth Link or was removed after a successful connection. 
+The `-Tries` argument in `HIDXExfil` or `HIDXShell` can be used to increase this retry amount
+
+#### Error: No O.MG Device found. Check VID/PID
+Prior to connecting no O.MG Device was found. If this happens it means either the O.MG Device does not support HIDX Stealth Link (Non-Elite) or HIDX Stealth Link was not enabled. Ensure your configuration and try again with the POC code.  
+
+#### Messages missing content or malformed
+In order to balance speed and reliability messages have limited error checking before being sent over the HIDX Stealth Link. This can result in message chunks being lost. If you see a message or a command (such as `dir`) where output is malformed you can resend the data again or continue, the original data is not harmed.
+
+#### Slow Shell or Data Transfer
+HIDX travels through the cable as a means of connecting to systems which would not normally have a network connection or when needs require extra stealth. Because of this transfer is slower,  it will take more time to transfer files or read data from the shell. This is to be expected.
+
+In certain situations you can set the "Experimental Speed Multiplier" under USB Settings on the O.MG Elite device to increase speed on supported devices. 
+

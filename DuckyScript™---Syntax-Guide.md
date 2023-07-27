@@ -123,11 +123,20 @@ REM click the left mouse button
 
 ### USB
 
-Turn USB on/off (enumerate the implant as a USB device to the host). This is automatically done when you run a payload but sometimes for debugging you want to enumerate the implant to the USB Host without pressing any keystrokes. 
+Turns USB on/off (enumerate the implant as a USB device to the host). This is automatically done when you run a payload but sometimes for debugging you want to enumerate the implant to the USB Host without pressing any keystrokes. 
 
 ```
 USB ON
 USB OFF
+```
+
+### HIDX
+
+Turns HIDX TCP Service on or off 
+
+```
+HIDX ON
+HIDX OFF
 ```
 
 ### JIGGLER

@@ -14,9 +14,10 @@ After the correct [`configuration of HIDX settings and the setup of the listener
 
 #### Identifying the endpoint ####
 
+After importing the Powershell PoC, the script can be used simply by executing the function `HIDXshell`.
 When plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification. 
 
-After importing the Powershell PoC, the script can be used simply by executing the function `HIDXshell`. The OMG device can be defined via the `VendorID` and `ProductID` parameters: `HIDXshell -VendorID D3C0 -ProductID D34D`. When not defined, the PoC uses the default values of the OMG device (D3C0&D3C0).
+The device can be defined via the `VendorID` and `ProductID` parameters: `HIDXshell -VendorID D3C0 -ProductID D34D`. When not defined, the PoC uses the default values of the OMG device (D3C0&D3C0).
 The system should now be ready to receive commands.
 
 _You may need to allow the execution of scripts via the Execution Policy. The easiest way is to start powershell with the parameter `-executionpolicy bypass`_
@@ -25,7 +26,7 @@ _You may need to allow the execution of scripts via the Execution Policy. The ea
 
 #### Remote Shell in Action ####
 
-If everything went successful, Powershell commands and syntax can now be used to interact with the system remotely.
+If everything went successful, and the listener has a connection to the O.MG device, Powershell commands and syntax can now be used to interact with the system remotely.
 
 ![Py execution](https://imgur.com/G6EN61d.png)
 

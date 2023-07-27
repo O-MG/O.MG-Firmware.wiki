@@ -1,4 +1,4 @@
-# Stealth Link Windows
+# Stealth Link Window
 
 ## Table of Contents
 - [Windows Tooling](#windows-tooling)

@@ -1,14 +1,14 @@
-# Stealth Link Window
+# HIDX Stealth Link: Windows
 
 ## Table of Contents
 - [Windows Tooling](#windows-tooling)
 - [Prerequisites](#prerequisites)
-- [Windows: Covert Exfiltration](#windows--covert-exfiltration)
+- [HIDX Stealth Link: Covert Exfiltration](#hidx-stealth-link:--covert-exfiltration)
   * [Downloading](#downloading)
     + [Identifying the endpoint](#identifying-the-endpoint)
   * [Using](#using)
   * [Advanced Methods of Data Exfiltration](#advanced-methods-of-data-exfiltration)
-- [Windows: Covert Proxy](#windows--covert-proxy)
+- [HIDX Stealth Link: Covert Proxy](#hidx-stealth-link:--covert-proxy)
     + [Identifying the endpoint](#identifying-the-endpoint-1)
     + [Remote Shell in Action](#remote-shell-in-action)
     + [Advanced](#advanced)
@@ -22,17 +22,15 @@
     + [Slow Shell or Data Transfer](#slow-shell-or-data-transfer)
 
 ## Windows Tooling
-There are currently two ways to utilize HIDX Stealth Link on Windows Targets. First via "Exfiltration" and "Shell", these allow you to either collect data via a command and store it on the O.MG Elite device or through the O.MG Elite device. These implementations are configurable on the O.MG Device and those settings are covered in their own Wiki Page. 
+There are currently two ways to utilize HIDX Stealth Link on Windows Targets "Covert Exfiltration" and "Covert Proxy", these allow you to either collect data and store the output on, or through the O.MG Elite device or you can send commands using it. These implementations are configurable on the O.MG Device and those settings are covered in their own Wiki Page. 
 
-For Windows tooling, we provide two Proof of Concepts (PoC) that provide a general reference implementation that can be customized or modified to suit your deployments. You can join #omg-general-chat these features if you have any questions. These implementations work for both HIDX Steal Link and HIDX Steal EXFILtration modes on your O.MG Elite device. 
-
-
+For Windows tooling, we provide two Proof of Concepts (PoC) that provide a general reference implementation that can be customized or modified to suit your deployments. You can join #omg-general-chat, if you have any questions. These implementations work for both HIDX Steal Link: Covert Exfiltration and HIDX Stealth Link: Covert Proxy. 
 
 ## Prerequisites
 
-The only major prerequisite for the Windows side of the implementation is PowerShell 5.0 or greater and an allowed execution policy. This can be done in two ways:
+The only major requirement for the Windows side is PowerShell 5.X. Depending on the targets configuration and way of execution, you may need to allow the execution of scripts. This can be done in multiple ways:
 
- - In the command launching the shell. The easiest way is to start powershell with the parameter `-executionpolicy bypass`
+ - The easiest way is to start powershell with the parameter `-executionpolicy bypass`
 
  ```powershell
 powershell.exe -ep bypass 
@@ -43,26 +41,25 @@ Set-Execution-Policy -ExecutionPolicy Unrestricted
 ```
 Both POCs are provided as a PowerShell function compatible with PowerShell 5 or greater. Because they are provided as a function you can either copy it into your payload and run the function in the same script, or you can save the code as a PowerShell Script (ps1) and launch it later repeatedly with very few commands to trigger it. This is up to you for each deployment both options are supported. 
 
-## Windows: Covert Exfiltration ###
-Covert Exfiltration on Windows is a specialized version of the script to allow copying of data using PowerShell native functionality. Currently it supports redirecting output to the cable (pipe) and static message output using the `-Message` argument. Pairing these together can allow you to build PowerShell payloads that utilize the exfiltration capabilities without the need of interaction or a network connection. 
+## HIDX Stealth Link: Covert Exfiltration ###
+Covert Exfiltration on Windows is a specialized version of the script to allow copying of data using PowerShells native functionality. Currently it supports redirecting output to the endpoint (pipe) and static message output using the `-Message` argument. Pairing these together can allow you to build PowerShell payloads that utilize the exfiltration capabilities without the need of interaction or a network connection. 
 
 ### Downloading
 
-After deploying the O.MG Elite device on the  Windows target, Covert Exfiltration is as easy as executing the Proof of Concept, which can be downloaded here: [`win-hidexfil.ps1`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/powershell/win-hidexfil.ps1)
+After deploying the O.MG Elite device on the  Windows target, Covert Exfiltration is as easy as importing the Proof of Concept `import-module .\win-hidexfil.ps1`, which can be downloaded here: [`win-hidexfil.ps1`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/powershell/win-hidexfil.ps1)
 
 The latest version will always be in the beta branch repo on the O.MG Firmware repository. 
 
 #### Identifying the endpoint ####
 
-After importing the Powershell PoC, the script can be used simply by executing the function `HIDXshell`.
+After importing the Powershell PoC, the script can be used simply by executing the function `HIDXExfil` with either a `-Message` definded or an output redirected.
 When plugging in your OMG Device you must identify the HID Endpoint to use. Setting a specific VID/PID can help with this identification. 
 
-The device can be defined via the `VendorID` and `ProductID` parameters: `HIDXExfil -VendorID D3C0 -ProductID D34D`. *When not defined, the PoC uses the default values of the OMG device (D3C0&D3C0).* 
-
+The device can be defined via the `VendorID` and `ProductID` parameters: `HIDXExfil -VendorID D3C0 -ProductID D34D`. _Note: When not defined, the PoC uses the default values of the OMG device (D3C0&D3C0)._ 
 
 ### Using
 
-After importing the PoC, `import-module .\win-exfil.ps1`, data can then be exfiltrated by executing the function and defining the desired output. A few examples are listed below, for further instructions, refer to the PoCs description.
+After importing the PoC, `import-module .\win-hidexfil.ps1`, data can then be exfiltrated by executing the function and defining the desired output. A few examples are listed below, for further instructions, refer to the PoCs description.
 
 - Getting the output of a command:
 ```powershell
@@ -93,7 +90,7 @@ ncat -kvl 0.0.0.0 9999`
 Which would create a listening TCP server for you to get content. When content is written to the HIDX Stealth link, it will come out as client messages on the TCP Server. 
 
 
-## Windows: Covert Proxy ###
+## HIDX Stealth Link: Covert Proxy ###
 A bidirectional, interactive PowerShell-like connection can be achieved using the [`win-hidshell.ps1 PoC`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/powershell/win-hidshell.ps1) in combination with our [`Universal Python listener`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/universal-hidxcli.py).
 
 After the correct [`configuration of HIDX settings and the setup of the listener`](https://github.com/O-MG/O.MG-Firmware/wiki/Elite-Early-Access#configure-hidx-for-proxy), the Proof of Concept needs to be imported via Powershell: `import-module .\win-hidshell.ps1`

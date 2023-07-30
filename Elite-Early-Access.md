@@ -95,7 +95,7 @@ You should ideally restrict C2Admin to a private network, and only open C2Server
 - You may also need to install **pymonocypher** via pip. To do that, you can run the following command: ```pip3 install pymonocypher```
 
 ## Instructions ##
-- Download the c2server folder from our GitHub O.MG-Firmware Repo: https://github.com/O-MG/O.MG-Firmware/beta/c2server. (_Note where you've downloaded it, and where you wish to run from._)
+- Download the c2server folder from our GitHub O.MG-Firmware Repo: https://github.com/O-MG/O.MG-Firmware/tree/beta/c2server. (_Note where you've downloaded it, and where you wish to run from._)
 
 - Open your Terminal, navigate to the downloaded c2server folder (_probably: ~/Downloads/c2server_) And then run the following command to provision a new O.MG Elite Device: ```python3 c2server.py provision```
   - **cableName** = An alias for you to easily identify diffrent devices. 

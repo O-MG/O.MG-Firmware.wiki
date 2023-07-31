@@ -93,6 +93,7 @@ You should ideally restrict C2Admin to a private network, and only open C2Server
 ### Requirements ###
 - To run the O.MG C2 Server, you will need **python3** installed on your computer. See: https://www.python.org/downloads/
 - You may also need to install **pymonocypher** via pip. To do that, you can run the following command: ```pip3 install pymonocypher```
+- Depending on your Host, open the required ports in your Firewall configuration (Default: 8080 & 8000)
 
 ## Instructions ##
 - Download the c2server folder from our GitHub O.MG-Firmware Repo: https://github.com/O-MG/O.MG-Firmware/tree/beta/c2server. (_Note where you've downloaded it, and where you wish to run from._)
@@ -131,9 +132,9 @@ Once the server is running, just open your browser and connect to your bound IP 
 ## User Interface ## 
 In general, the user interface matches the frontend of the OMG Elite device like you already know it. The main differences are the [Queue] tab as also the device selection.
 
-In the Top-Left of the Header Bar, you are able to select the device you want to control. The name of the device you are currently in control of acts as a button. When pressed, it will let you select which provisioned device you wish to administer.
+In the Top-Left of the Header Bar, you are able to select the device you want to control, these are named after the identifiers you used while provisioning. The name of the device you are currently in control of acts as a button. When pressed, it will let you select which provisioned device you wish to administer.
 
-![C2 device_select](https://i.imgur.com/uRiYxT6.png)
+![C2 device_select](https://imgur.com/HXfhxJm.png)
 
 The other main difference is the [Queue] tab. Selecting this tab allows you to send commands directly, checking the command queue and different C2 specfic options.
 

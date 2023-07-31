@@ -14,8 +14,8 @@ Note: the partition editor will erase and re-create any stored data on your devi
 
 To access the Partition Editor, go to the [Settings] -> [General] menu, and click on the Partition Editor button.
 
-This will let you choose the number of Payload Slots and their Size. Any remainder is allocated to the Keylogger.
-The default layout is 7 Slots, and Medium Size.
+This will let you choose the number of Payload Slots and their Size, as also to size of the storage allocated for the exfiltration via HIDX Stealth Link. Any remainder is allocated to the Keylogger.
+The default layout currently is set to 50 Slots, and Medium Size.
 
 If you wish to save larger payloads, simply increase the Size.
 

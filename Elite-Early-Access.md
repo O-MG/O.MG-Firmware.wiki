@@ -4,8 +4,6 @@ This page contains status and instructions for the Elite features. All of these 
 - Elite Features:
   * [Partition Editor](#partition-editor) (increase payload slot count/size) 
   * [HIDX Stealth Link](#hidx-stealth-link)
-    - [Covert Exfiltration To Flash](#covert-exfiltration-to-flash)
-    - [Covert Proxy](#covert-proxy) (ex: remote shell)
   * [C2](#c2)
 
 # Partition Editor #
@@ -22,58 +20,28 @@ If you wish to save larger payloads, simply increase the Size.
 When you apply the change, your device will apply the new values and reboot.
 
 # HIDX Stealth Link #
-HIDX Stealth Link allows remote access & exfiltration of loot even on Air Gapped machines. And it works without a network interface or external drive shown to the target host. It is accomplished over a covert USB HID channel. 
 
-Select which mode you would like to explore: 
-* [Covert Exfiltration To Flash](#covert-exfiltration-to-flash)
-* [Covert Proxy](#covert-proxy) (ex: remote shell)
+HIDX Stealth Link allows remote access & exfiltration of loot even on Air Gapped machines. And it works without a network interface or external drive shown to the target host. It is accomplished over a covert USB HID channel. Note: hidx uses usb, activating hidx will enable usb functionailty even if it was off previously. This may be detectable by a end computer.
 
-## Covert Exfiltration To Flash
-Using the USB control channel to accept data from the target host, the O.MG Elite device will write the received data to its internal storage.
-Received data can be stored onto the OMG device itself or you can use the OMG device as a proxy to relay received information to a waiting listener.
+Code and information here is meant to be used a reference and all code is proof of concept only.  
 
-To configure HIDX - Covert Exfil, you have to browse your OMG devices web interface: 
-### HIDX to File
-- For storing exfiltrated data on your OMG device, use the WebUI to run the partition editor, under [SETTINGS] -> [GENERAL] -> [PARTITION EDITOR] and choose a file size for the "hidxfile". 
+Select which mode you would like to explore:
+  - **Remote Shell / Covert Proxy**
+    - [Windows PowerShell Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---Shell)
+    - [Windows Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-Python---Shell)
+    - [Linux Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux-Python---Shell)
+    - [macOS Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
+  - **Exfiltration to Flash**
+    - [ Exfiltration via PowerShell to Flash on Windows](#covert-exfiltration-to-flash)
+    - [Windows PowerShell File Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---File-Exfil)
+    - [Windows Python File Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-Python---File-Exfil)
+  - Exfiltration to TCP
+    - [Windows PowerShell TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)
+    - [Windows Python TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-Python---TCP-Exfil)
+  - [Technical Notes](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Technical-Notes)
+  - [Troubleshooting](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Troubleshooting)
 
-![HIDX partition](https://imgur.com/VRvOXqc.png)
-
-Then navigate to the SETTINGS' USB tab, scroll down to the bottom and enable "HIDX file".
-
-![HIDX file](https://imgur.com/cM7S9Qp.png)
-
-Exfiltrated data will now be saved onto the OMG devices flash storage and can be retreived via the [Download HIDX File] button.
-
-After you have configured HIDX to your need, exfiltrating data is easy and straight forward, find examples for different Operating Systems below:
-- **Linux**: For Unix based systems, refer to the instructions on using commands to utilize Covert Exfiltration to exfiltrate data, [`Linux: Covert Exfiltration`](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-Stealth-Link:-Linux#linux-covert-exfiltration)
-- **Windows**: For Windows, refer to the instructions on using the PoC script via Powershell, [`Windows: Covert Exfiltration`](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-Stealth-Link-%E2%80%90-Windows#windows-covert-exfiltration)
-
-
-## Covert Proxy
-Using the USB control channel to accept data from the target host, the O.MG Elite device will relay the data over it's wifi radio to a connected "Catcher" server. This can be operated to allow the "catcher" to transfer data to/from the target host. 
-
-A great example of this is to use this proxy for remote shell access. Right now as part of Early Access, Linux and Windows systems are supported as part of our reference implementations. Other operating systems might be coming later, however any operating system that supports raw HID access from the operating can be supported. 
-
-Please note due to limitations of the USB Specification, the maximum size of a packet sent over the Air Gap Comms system is 64 bytes at this time. Keep below that size to ensure you do not cause a reset on the USB Bus. The real world transfer speed will depend heavily on the target host, the specific proxy tooling, and the ongoing progress of our firmware. 
-
-### Configure HIDX for proxy 
-If you want to use the OMG device as a proxy for exfiltrated data, open up [SETTINGS] and navigate to the bottom of the [USB] tab. Configure HIDX with an IP-address and port the OMG device can connect to and start "HIDX TCP" by toggleing the switch. For the best experience, you may want to enable HIDX on boot aswell.
-
-![HIDX menu](https://imgur.com/fxaRJqF.png)
-
-Afterwards, data can be received via the listening host. Any language or tool that supports a listening TCP socket can be used with the OMG device. The easiest example is utilizing nc (netcat) to create a persistent listener to receive the relayed data: ```nc -kvl 0.0.0.0 1234```, but you may want to use our listener for the best experience:[`Universal Python listener`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/universal-hidxcli.py)
-
-You can start the python listener on your receiving host with the port you defined above. This will create a network connection between your host and the O.MG Elite device: `python3 universal-hidxcli.py <host> <port>`
-
-![Py listener](https://imgur.com/MAuYxAn.png)
-
-_The message above refers to the O.MG device successfully connecting to the python listener_
-
-
-To demonstrate the PoCs power, Covert Proxy was utilized to gain remote access to systems, not requiring them to have a network connection:
-
-- **Windows**: As an example of the Covert Proxies' capabilities, a bidirectional, powershell like connection was achieved, using the [`win-hidshell.ps1 PoC`](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/powershell/win-hidshell.ps1). For instructions on this PoC, visit the instruction-page:[`Windows: Covert Proxy`](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-Stealth-Link-%E2%80%90-Windows#windows-covert-proxy)
-- **Linux**: For Linux systems, instructions on how to utilize a PoC to gain remote access, can be found here: [`Linux: Covert Proxy`](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-Stealth-Link:-Linux#linux-covert-proxy)
+Note: The "Universal" Python reference implementation provides both exfil and shell capabilities for customers looking to build capabilities cross platform. 
 
 # C2 #
 Control your O.MG Devices from anywhere. Control a fleet of them if you need!

@@ -57,7 +57,8 @@ Within the section: HIDX Settings:
 - Click on the "HIDX AutoStart on Boot" button
 - Click "Change Settings"
 
-![image](https://github.com/O-MG/O.MG-Firmware/assets/68128502/db6fddd9-1b3a-48e8-8b21-76df600ed35f)
+<img width="269" alt="omg-webui-settings-usb" src="https://github.com/O-MG/O.MG-Firmware/assets/68128502/8031c583-02f2-4680-b4b0-1f6614949156">
+
 
 
 Second, you should configure your O.MG Device to connect via Station Mode to your Wireless Network.
@@ -66,7 +67,7 @@ Second, you should configure your O.MG Device to connect via Station Mode to you
 - Enter your Wireless Network's SSID and Password.
 - Click "Change Settings"
 
-![image](https://github.com/O-MG/O.MG-Firmware/assets/68128502/f6e38964-b921-4bc2-be9d-a2e8154122fd)
+<img width="269" alt="omg-webui-settings-net" src="https://github.com/O-MG/O.MG-Firmware/assets/68128502/30444d30-d21c-4efb-b1ef-862f06a3331b">
 
 
 Your O.MG Device will now reboot, and will attempt to join your Wireless Network. At this point, on the Linux "Catcher" server, you should see a message in your Terminal similar to this: `Client connected from: 192.168.1.151:9134`

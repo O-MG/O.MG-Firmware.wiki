@@ -100,7 +100,7 @@ Ensure you copy the VENDOR and PRODUCT IDs!
   ```
 - Once the a PowerShell window has been opened do the following commands: 
   ```powershell
-  Import-Module .\win-hidexfil.ps1
+  Import-Module .\win-hidshell.ps1
   HIDXShell
   ```
 - This will launch the shell again in this current session. 
@@ -132,7 +132,7 @@ Ensure you copy the VENDOR and PRODUCT IDs!
 - The StealthLink Shell will stay active and blocking until either the system is rebooted or the O.MG Device is unplugged. If you want to reset the session or terminate it you can simply unplug the cable.
 - If you want to launch it again without replaying the whole payload you can simply open PowerShell as an Administrator and run 
   ```powershell
-  Import-Module .\win-hidexfil.ps1
+  Import-Module .\win-hidshell.ps1
   HIDXShell
   ```
 - This will launch the shell again in this current session. 

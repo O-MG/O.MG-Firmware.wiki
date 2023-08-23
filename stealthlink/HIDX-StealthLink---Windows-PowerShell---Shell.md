@@ -134,8 +134,8 @@ Mode                 LastWriteTime         Length Name
 -a----         8/23/2023   2:41 PM           8033 win-hidshell.ps1       
 ```
 
-6) Automating with a Stage 1 Payload
+## 6. Automating with a Stage 1 Payload
 --- Coming Soon ---
 
-7) Embedding into an Air-Gap-Ready Payload
+## 7. Embedding into an Air-Gap-Ready Payload
 --- Coming Soon ---

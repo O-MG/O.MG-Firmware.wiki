@@ -12,9 +12,9 @@
 
 
 ## 1. Getting Started
- - Required is an O.MG Elite Device with v.3+ firmware, otherwise these features will not be available. 
- - The O.MG Elite device must be flashed and configured to run in `Station` mode, [instructions can be found here](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device).
-
+ - You will need an O.MG Elite Device running the latest v3 firmware.
+ - A wireless router that can talk to the WiFi Interface of the O.MG Device
+ 
 ## 2. Configuring the O.MG Device
 - Browse the web administration page and navigate to the ⛭Settings menu and select `USB` tab
 - Take note of the VID and PID values you assigned to your device, as you will need them in a moment. 
@@ -227,7 +227,7 @@ WIN_SAVEANDSTARTCMD(win-hidexfil.ps1)
 ### Setting up the payload
 
 - Copy the payload from the above section "DuckyScript Ready Payload" into the O.MG Device's Payload tab.
-- Click the  `File Menu` in the bottom left of the Payload editor and select from the dropdown `Payload 1`. 
+- Click the  `File Menu` in the bottom left of the Payload editor and select from the dropdown `payload1`. 
 - Click `Save`
 - Once saved toggle the `Run This Payload At Boot` toggle to enable it to run when the cable is plugged in. 
 
@@ -248,7 +248,7 @@ WIN_SAVEANDSTARTCMD(win-hidexfil.ps1)
 
 ## 6. (Optional) If you run into problems
 
-- If you run into issues at this step go to the O.MG Web Interface and open the `Payload Editor`, from there open the `File Menu`, and load `Payload 1`. 
+- If you run into issues at this step go to the O.MG Web Interface and open the `Payload Editor`, from there open the `File Menu`, and load `payload1`. 
 - Once the payload is loaded, press `Run`. 
 - Look for any errors in the O.MG UI. 
 - If errors are found consult the troubleshooting document of the HIDX StealthLink documentation. If no errors are found, you may need to consult #omg-support on Discord for more help.

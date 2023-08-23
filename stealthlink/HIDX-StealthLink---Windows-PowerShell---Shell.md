@@ -3,76 +3,72 @@
 - [HIDX StealthLink - Windows PowerShell Interactive Shell](#hidx-stealthlink---windows-powershell-interactive-shell)
   - [1. Getting Started](#1-getting-started)
   - [2. Deploy the Universal Python Listener the follow these steps:](#2-deploy-the-universal-python-listener-the-follow-these-steps)
-    - [Information Gathered:](#information-gathered)
   - [3. Configuring the O.MG Device](#3-configuring-the-omg-device)
-    - [Information Gathered:](#information-gathered-1)
-    - [Example of configuration section available on Elite Devices:](#example-of-configuration-section-available-on-elite-devices)
   - [4. The Payload](#4-the-payload)
-    - [DuckyScript Ready Payload](#duckyscript-ready-payload)
-    - [Setting up the payload](#setting-up-the-payload)
   - [5. Preparing the Host](#5-preparing-the-host)
   - [6. Running the Payload on the Target Machine](#6-running-the-payload-on-the-target-machine)
   - [7. (Optional) If you run into problems](#7-optional-if-you-run-into-problems)
   - [8. Connecting to the shell](#8-connecting-to-the-shell)
   - [9. Launching Shell Again](#9-launching-shell-again)
   - [Screenshots of Usage](#screenshots-of-usage)
-    - [HIDX StealthLink PowerShell Code Successfully Launching](#hidx-stealthlink-powershell-code-successfully-launching)
-    - [Remote Shell in Action](#remote-shell-in-action)
 
 
 ## 1. Getting Started
- - Required is an O.MG Elite Device with v.3+ firmware, otherwise these features will not be available. 
- - You *must* have a target host that can listen for the StealthLink connection 
- - The O.MG Elite device must be flashed and configured to run in `Station` mode, [instructions can be found here](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device).
+ - You will need an O.MG Elite Device running the latest v3 firmware.
+ - This example will require a Linux system for the catcher host. Please see `Step 2`
+ - This tutorial assumes that the O.MG Elite Device will be configured in `Station` mode, [instructions can be found here](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device). 
+ - A wireless router that can talk to the WiFi Interface of the O.MG Device
 
+![Device Connection Flow](https://i.imgur.com/ahTZIH9.png)
 
-## 2. Deploy the Universal Python Listener the follow these steps:
- - We will be using a Linux Host we will be using `Ubuntu 22.04` for this guide. 
+## 2. Deploy the Universal Python Listener on the Catcher Server the follow these steps:
+ - We will be using a Linux system to act as the Catcher Host. In this guide we will be using `Ubuntu 22.04` for this guide. 
    - Installing or setting up a Linux system is not covered here. 
-   - You may use A VPS as well if desired.
-   - *The tool can be installed on Windows, but that is not covered here.*
  - Make sure the desired port can be used. _You may need to adapt your firewall settings_
-    For example if we use TCP Port 1234, you could do:
+    For example if we use TCP Port 1234, you run the following `iptables` command:
     ```bash
-    iptables -I INPUT -m tcp -p tcp --dport 1234 -j ACCEPT
+    sudo iptables -I INPUT -m tcp -p tcp --dport 1234 -j ACCEPT
     ```
-- Ensure Python3 and screeen is installed by doing:
-  ```bash
-  apt update
-  apt install -y python3 python3-pip screen
-  ```
-- Confirm Python3 is installed and version is **greater or equal to 3.8**:
-  ```bash
-  $python3 --version
-  Python 3.11.4
-  ```
-- Download the Universal Python Client Listener named `stealthlink-client-universal.py` from the [O.MG Firmware Repo HIDX Folder](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX/python).
-  - Note: To Download directly to your server click `Raw` you will directed to the raw github content page: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/python/stealthlink-client-universal.py`. Copy this URL
-  - On the Linux system you will be using type the following
-    ```bash
-    wget https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/python/stealthlink-client-universal.py
-    ```
-- Once you've downloaded the Universal Client, it is time to launch it. Start by opening screen by typing the command:
-  ```bash
-  screen
-  ```
-- Once screen is launched it will open a new shell type the following:
-  ```bash
-  python3 stealthlink-client-universal.py 0.0.0.0 1234
-  ```
-  Note: This instructs the client to listen on all addresses on port TCP 1234
-
-- If successful, the listener should be running and you are able to interact with clients once they connect. You should see the following message if successfully launched
-  ```
-  Server Listening on 0.0.0.0:1234
-  ```
-  Once a client connects you should see:
-  ```
-  Client connected from 1.2.3.4:37481
-  ```
+ - Ensure Python3 and screeen is installed by doing:
+   ```bash
+   sudo apt update
+   sudo apt install -y python3 python3-pip screen
+   ```
+ - Confirm Python3 is installed and version is **greater or equal to 3.8**:
+   ```bash
+   $python3 --version
+   Python 3.11.4
+   ```
+ - Download the Universal Python Client Listener named `stealthlink-client-universal.py` from the [O.MG Firmware Repo HIDX Folder](https://github.com/O-MG/O.MG-Firmware/tree/beta/tools/HIDX/python).
+   - Note: To Download directly to your server click `Raw` you will directed to the raw github content page: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/python/stealthlink-client-universal.py`. Copy this URL
+   - On the Linux system you will be using type the following
+     ```bash
+     wget https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/python/stealthlink-client-universal.py
+     ```
+ - Once you've downloaded the Universal Client, it is time to launch it. Start by opening screen by typing the command:
+   ```bash
+   screen
+   ```
+ - Once screen is launched it will open a new shell type the following:
+   ```bash
+   python3 stealthlink-client-universal.py 0.0.0.0 1234
+   ```
+   Note: This instructs the client to listen on all addresses on port TCP 1234
+   
+ - If successful, the listener should be running and you are able to interact with clients once they connect. You should see the following message if successfully launched
+   ```
+   Server Listening on 0.0.0.0:1234
+   ```
+   Once a client connects you should see:
+   ```
+   Client connected from 1.2.3.4:37481
+   ```
+ - To disconnect from screen do the following key combination: `Ctrl+A+D`. (note: To reattach type `screen -x`)
+ 
 ### Information Gathered:
 
-Make sure to copy the IP address of the system! 
+Make sure to copy the IP address of the catcher system! 
+
 
 ## 3. Configuring the O.MG Device
 - Browse the web administration page and navigate to the ⛭Settings menu and select `USB` tab

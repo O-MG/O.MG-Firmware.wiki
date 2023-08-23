@@ -3,11 +3,7 @@
 - [HIDX StealthLink - Windows Python File Exfil](#hidx-stealthlink---windows-python-file-exfil)
   - [1. Getting Started](#1-getting-started)
   - [3. Configuring the O.MG Device](#3-configuring-the-omg-device)
-    - [Information Gathered:](#information-gathered)
-    - [Example of configuration section available on Elite Devices:](#example-of-configuration-section-available-on-elite-devices)
   - [4. Setting up the payload](#4-setting-up-the-payload)
-    - [DuckyScript Ready Payload](#duckyscript-ready-payload)
-    - [Setting up the payload](#setting-up-the-payload)
   - [5. Preparing the Host](#5-preparing-the-host)
   - [6. Running the Payload on the Target Machine](#6-running-the-payload-on-the-target-machine)
   - [7. (Optional) If you run into problems](#7-optional-if-you-run-into-problems)
@@ -16,10 +12,10 @@
 
 
 ## 1. Getting Started
- - Required is an O.MG Elite Device with v.3+ firmware, otherwise these features will not be available. 
- - The O.MG Elite device must be flashed and configured to run in `Station` mode, [instructions can be found here](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device).
- - The cross platform shell implementation is written in `Python 3` and meant to be a reference implementation on how you can utilize on any platform `libusb` to communicate via the HIDX Stealth Link Shell. 
-
+ - You will need an O.MG Elite Device running the latest v3 firmware.
+ - This example will require a Linux system for the target host. Please see `Step 2`
+ - This tutorial assumes that the O.MG Elite Device will be configured in `Station` mode, [instructions can be found here](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device). 
+ 
 ## 3. Configuring the O.MG Device
 - Browse the web administration page and navigate to the ⛭Settings menu and select `USB` tab
 - Take note of the VID and PID values you assigned to your device, as you will need them in a moment. 
@@ -473,7 +469,7 @@ WIN_SAVEANDSTARTCMD(stealthlink-host-universal.py)
 ### Setting up the payload
 
 - Copy the payload from the above section "DuckyScript Ready Payload" into the O.MG Device's Payload tab.
-- Click the  `File Menu` in the bottom left of the Payload editor and select from the dropdown `Payload 1`. 
+- Click the  `File Menu` in the bottom left of the Payload editor and select from the dropdown `payload1`. 
 - Click `Save`
 - Once saved toggle the `Run This Payload At Boot` toggle to enable it to run when the cable is plugged in. 
 

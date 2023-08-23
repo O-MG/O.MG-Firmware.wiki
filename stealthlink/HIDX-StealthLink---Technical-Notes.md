@@ -9,9 +9,8 @@
     - [Message Size](#message-size)
     - [Loops](#loops)
   - [Universal Shell](#universal-shell)
-    - [\_read vs read](#_read-vs-read)
-      - [\_read](#_read)
-      - [read](#read)
+    - [\_read](#_read)
+    - [read](#read)
     - [write](#write)
 
 ## General
@@ -56,8 +55,8 @@ In order to make it easier to understand different ways of processing USB data t
 
 Directly calls the `pyusb` read() function to read data out. Data from USB HID reports is dependant on the USB device and speed. By default the _read function has the following configurable options
 - `buffer_limit` - The maximum amount of data to read in one loop (this must be a multiple of `report_size`) (e.g. if report size is 8, it must be 16, 32, .. 64).  By default this is 8 (meaning one report will be processed at a time, if this is higher the loop will attempt to read multiple times before giving up)
-- report_size` variable determines the size of the report to read. For O.MG Devices its 8 bytes. -
-- `timeout` determines how long to wait for data. The higher the timeout the more likely you will get data intact, if it is shorter the timeout will expire and data may not be read in time. While the O.MG Devices do not send data until it is read, if the host (e.g. Windows) OS reads the  data it could be lost. Setting this to at least 100ms (100) usually is good enough to ensure most data is read. By default this is 100 or 100ms.
+- `report_size` - variable determines the size of the report to read. For O.MG Devices its 8 bytes. -
+- `timeout` -` determines how long to wait for data. The higher the timeout the more likely you will get data intact, if it is shorter the timeout will expire and data may not be read in time. While the O.MG Devices do not send data until it is read, if the host (e.g. Windows) OS reads the  data it could be lost. Setting this to at least 100ms (100) usually is good enough to ensure most data is read. By default this is 100 or 100ms.
 
 In addition, _read() validates the data coming in. This tool is designed primarily for demonistrating shell capabilities as such it strips non-printable ASCII characters:
 

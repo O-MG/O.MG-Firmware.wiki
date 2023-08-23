@@ -79,9 +79,7 @@ Now, open PowerShell as Administrator, via:
 
 Note: You may need to accept a UAC Prompt at this point.
 
-Within the PowerShell Terminal, type the following command:
-
-`Set-ExecutionPolicy -ExecutionPolicy Unrestricted`
+Within the PowerShell Terminal, type the following command: `Set-ExecutionPolicy -ExecutionPolicy Unrestricted`
 
 You should now see the following message:
 ```

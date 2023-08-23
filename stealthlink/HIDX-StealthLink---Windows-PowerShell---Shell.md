@@ -56,6 +56,7 @@ Within the section: HIDX Settings:
 - Enter the Server Port Number: 1234
 - Click on the "HIDX AutoStart on Boot" button
 - Click "Change Settings"
+
 ![image](https://github.com/O-MG/O.MG-Firmware/assets/68128502/db6fddd9-1b3a-48e8-8b21-76df600ed35f)
 
 
@@ -64,6 +65,7 @@ Second, you should configure your O.MG Device to connect via Station Mode to you
 - Change the WiFi Mode to Station.
 - Enter your Wireless Network's SSID and Password.
 - Click "Change Settings"
+
 ![image](https://github.com/O-MG/O.MG-Firmware/assets/68128502/f6e38964-b921-4bc2-be9d-a2e8154122fd)
 
 

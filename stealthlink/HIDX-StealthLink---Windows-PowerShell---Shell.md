@@ -57,17 +57,13 @@ Later in Step 3, after the O.MG Device connects to your "Catcher" server, you sh
 
 
 ## 3. Configure O.MG Device
-Please ensure that you have an O.MG Elite Device running the the latest v3 Firmware. 
+Please ensure that you have an O.MG Elite Device running the the latest v3 Firmware. If you are not sure, please update your O.MG Device via the [WebFlasher](https://o-mg.github.io/WebFlasher/).
 
-If you are not sure, please update your O.MG Device via the [WebFlasher](https://o-mg.github.io/WebFlasher/), connect to the WebUI using the steps provided in the WebFlasher, and click on the About button in the header bar of the page. You should see something like the following: 
-
-<omg-webui-aboutpage.png>
+Connect to the WebUI of the O.MG Elite device, and click on the About button in the header bar of the page. 
 
 First, you should configure your HIDX Settings.
 
 Within the O.MG WebUI Header Bar, click on the Settings button, and then the USB button beneath.
-
-<omg-webui-settings-usb.png>
 
 Within the section: HIDX Settings:
 - Enter the Linux "Catcher" server IP Address obtained in Step 2
@@ -81,7 +77,7 @@ Second, you should configure your O.MG Device to connect via Station Mode to you
 - Enter your Wireless Network's SSID and Password.
 - Click "Change Settings"
 
-Your O.MG Device will now reboot, and will attempt to join your Wireless Network. At this point, on the Linux "Catcher" server, you should see the following message in your Terminal:
+Your O.MG Device will now reboot, and will attempt to join your Wireless Network. At this point, on the Linux "Catcher" server, you should see a message in your Terminal similar to this:
 
 `Client connected from: 192.168.1.151:9134`
 

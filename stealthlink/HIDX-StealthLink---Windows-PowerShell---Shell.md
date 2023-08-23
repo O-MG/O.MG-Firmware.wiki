@@ -74,9 +74,11 @@ Your O.MG Device will now reboot, and will attempt to join your Wireless Network
 
 
 ## 4. Testing on Target Host
+For this step, we will manually setup the Target Host to get a feel for how everything should work. Later, we will automate this process with a payload. 
+
 Please ensure that you have a Windows device with Administrator Privileges, and PowerShell installed.
 
-You will want to download the following script to your Downloads directory: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/powershell/win-hidshell.ps1`
+Download the following script to your Downloads directory: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/powershell/win-hidshell.ps1`
 
 Now, open PowerShell as Administrator, via:
 - Press Start button
@@ -140,10 +142,9 @@ Mode                 LastWriteTime         Length Name
 ```
 
 ## 6. Automating with a Stage 1 Payload
-Now that you have the basics of HIDX Stealth Link working, lets replace all the manual setup on the Target with a payload. This will be our "Stage 1 Payload" that starts the entire attack demonstration. 
+Now that you have the basics of HIDX Stealth Link working, lets replace all the manual setup on the Target Host by using a payload. This will be our "Stage 1 Payload" that starts the entire attack demonstration. 
 
 First, you will need to host the .ps1 file on a publicly accessible URL. Update the example payload below where it says `<URL HERE>`
-
 
 ```
 REM       HIDX_Stealth_Link_Remote_Access_PoC_IEX

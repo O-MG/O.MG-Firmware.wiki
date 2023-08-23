@@ -25,35 +25,21 @@ You will need to have a minimal understanding of Linux and the Terminal.
 
 Please note the IP Address of your Linux server, as you will need this later in Step 3.
 
-You can get this via the command:
+You can get this via the command: `ip addr list`
 
-`ip addr list`
+Verify that your Linux server has Python3 installed, via the command: `python3 --version`
 
-Verify that your Linux server has Python3 installed, via the command:
-
-`python3 --version`
-
-If your Linux server does not yet have Python3 installed, you may be able to install it via the command: 
-
-`sudo apt install -y python3 python3-pip`
+If your Linux server does not yet have Python3 installed, you may be able to install it via the command: `sudo apt install -y python3 python3-pip`
 
 (Note: If this does not work, please review how to install software on your choice of Linux distribution.)
 
-Download the following script to your server, via the command: 
+Download the following script to your server, via the command: `curl -O https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/python/stealthlink-client-universal.py`
 
-`curl -O https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/python/stealthlink-client-universal.py`
+You may now start the server, via the command: `python3 stealthlink-client-universal.py 0.0.0.0 1234`
 
-You may now start the server, via the command:
+You should now see the following message to show the server has started: `Server Listening on 0.0.0.0:1234`
 
-`python3 stealthlink-client-universal.py 0.0.0.0 1234`
-
-You should now see the following message to show the server has started:
-
-`Server Listening on 0.0.0.0:1234`
-
-Later in Step 3, after the O.MG Device connects to your "Catcher" server, you should see a similar message to the following:
-
-`Client connected from: 192.168.1.151:9134`
+Later in Step 3, after the O.MG Device connects to your "Catcher" server, you should see a similar message to the following: `Client connected from: 192.168.1.151:9134`
 
 
 ## 3. Configure O.MG Device
@@ -77,17 +63,13 @@ Second, you should configure your O.MG Device to connect via Station Mode to you
 - Enter your Wireless Network's SSID and Password.
 - Click "Change Settings"
 
-Your O.MG Device will now reboot, and will attempt to join your Wireless Network. At this point, on the Linux "Catcher" server, you should see a message in your Terminal similar to this:
-
-`Client connected from: 192.168.1.151:9134`
+Your O.MG Device will now reboot, and will attempt to join your Wireless Network. At this point, on the Linux "Catcher" server, you should see a message in your Terminal similar to this: `Client connected from: 192.168.1.151:9134`
 
 
 ## 4. Testing on Target Host
 Please ensure that you have a Windows device with Administrator Privileges, and PowerShell installed.
 
-You will want to download the following script to your Downloads directory:
-
-`https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/powershell/win-hidshell.ps1`
+You will want to download the following script to your Downloads directory: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/powershell/win-hidshell.ps1`
 
 Now, open PowerShell as Administrator, via:
 - Press Start button

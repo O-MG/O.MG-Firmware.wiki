@@ -14,6 +14,7 @@ What you will need:
 - A O.MG Elite Device running the the latest v3 Firmware.
 - A Wireless Network accessible to both the O.MG Device and Linux "Catcher" server.
 
+![image](https://github.com/O-MG/O.MG-Firmware/assets/68128502/9a8e1360-07b7-4320-ac05-a4054022877f)
 
 ## 2. Configure Catcher Server
 Please ensure that you have a Linux server with Python3 installed, and connected to your network.

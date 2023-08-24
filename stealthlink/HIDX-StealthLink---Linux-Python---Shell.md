@@ -1,6 +1,6 @@
-# HIDX StealthLink - Windows Python Interactive Shell
+# HIDX StealthLink - Linux Python Interactive Shell
 
-- [HIDX StealthLink - Windows PowerShell Interactive Shell](#hidx-stealthlink---windows-powershell-interactive-shell)
+- [HIDX StealthLink - Linux Python Interactive Shell](#hidx-stealthlink---linnux-python-interactive-shell)
   - [1. Getting Started](#1-getting-started)
   - [2. Configure Catcher Server](#2-configure-catcher-server)
   - [3. Configure O.MG Device](#3-configure-omg-device)
@@ -10,7 +10,7 @@
 ## 1. Getting Started
 What you will need:
 - A Linux "Catcher" server running `Python3`.
-- A Windows "Target" host.
+- A Linux "Target" host.
 - A O.MG Elite Device running the the latest v3 Firmware.
 - A Wireless Network accessible to both the O.MG Device and Linux "Catcher" server.
 
@@ -78,7 +78,7 @@ For this tutorial we'll be using Ubuntu 22.04
 - Open Terminal
 - Create the directory `~/payload`:
   `mkdir ~/payload`
-- We will need to download the script `from [https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/hidxshell.py](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/hidxshell.py)
+- We will need to download the script from [https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/hidxshell.py](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/hidxshell.py)
   You will need to locate the download file and place it in ~/payload
 - Install python3 by running
   ```python
@@ -116,7 +116,7 @@ HIDX Shell (type '%quit' to exit)
 $
 ```
 
-You can now enter a command within this Terminal window, and it will execute on the Windows host.
+You can now enter a command within this Terminal window, and it will execute on the Linux host.
 
 ```
 $ whoami

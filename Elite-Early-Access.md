@@ -23,7 +23,7 @@ When you apply the change, your device will apply the new values and reboot.
 
 HIDX Stealth Link allows remote access & exfiltration of loot even on Air Gapped machines. This is accomplished by enumerating a raw HID channel on the target device, as opposed to a network interface or an external drive. 
 
-Code and information here is meant to be used a reference and all code is proof of concept only.  
+The code supplied in these examples is meant to be used a reference. You should implement your own versions for production & operational needs. 
 
 Select which mode you would like to explore:
   - **Remote Shell / Covert Proxy**

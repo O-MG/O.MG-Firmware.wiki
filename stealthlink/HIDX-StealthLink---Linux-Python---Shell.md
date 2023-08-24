@@ -92,10 +92,10 @@ For this tutorial we'll be using Ubuntu 22.04
   source ~/payload/.venv/bin/activate
   pip3 install libusb_package pyusb
   ```
+
+Finally, run the python tool:
   ```
-- Finally, run the python tool:
-  ```
-  python3 hidxuniv.py
+  python3 hidxshell.py
   ```
 
 Now, you should see the following within your Terminal window:

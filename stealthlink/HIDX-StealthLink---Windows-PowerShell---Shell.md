@@ -144,7 +144,7 @@ Mode                 LastWriteTime         Length Name
 ## 6. Automating with a Stage 1 Payload
 Now that you have the basics of HIDX Stealth Link working, lets replace all the manual setup on the Target Host by using a payload. This will be our "Stage 1 Payload" that starts the entire attack demonstration. 
 
-First, you will need to host the .ps1 file on a publicly accessible URL. Update the example payload below where it says `<URL HERE>`
+First, you will need to host the .ps1 file on a publicly accessible URL. Update the example payload below by defining the #URL constant.
 
 ```
 REM       HIDX_Stealth_Link_Remote_Access_PoC_IEX

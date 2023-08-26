@@ -83,7 +83,7 @@ For this tutorial we'll be using Ubuntu 22.04
 - Install python3 by running
   ```python
   sudo apt update
-  sudo apt install python3 python3-pip
+  sudo apt install python3 python3-pip python3-venv
   ```
 - Create a Virtual Environment
   ```bash

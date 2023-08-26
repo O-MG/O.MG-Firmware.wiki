@@ -76,25 +76,25 @@ For this step, we will manually setup the Target Host to get a feel for how ever
 For this tutorial we'll be using Ubuntu 22.04
 
 - Open Terminal as root
-- Create the directory `~/payload`:
-  `mkdir ~/payload`
 - We will need to download the script from [https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/hidxshell.py](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/hidxshell.py)
-  You will need to locate the download file and place it in ~/payload
+  You will need to locate the download file and place it in directory (from this example `/root/payload`, not covered here)
 - Install python3 by running
   ```python
   sudo apt update
   sudo apt install python3 python3-pip python3-venv
   ```
+- Create the directory `~/payload` and enter the directory:
+  ```bash
+  mkdir ~/payload
+  cd ~/payload/  
 - Create a Virtual Environment
   ```bash
-  cd ~/payload/
   python3 -m venv ~/payload/.venv
   source ~/payload/.venv/bin/activate
   pip3 install libusb_package pyusb
   ```
-
-Finally, run the python tool:
-  ```
+- Finally to run the python tool (remember we must be root to launch this!)
+  ```bash
   sudo python3 hidxshell.py
   ```
 

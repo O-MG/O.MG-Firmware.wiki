@@ -80,8 +80,8 @@ For this tutorial we'll be using Ubuntu 22.04
   You will need to locate the download file and place it in directory (from this example `/root/payload`, not covered here)
 - Install python3 by running
   ```python
-  sudo apt update
-  sudo apt install python3 python3-pip python3-venv
+  apt update
+  apt install python3 python3-pip python3-venv
   ```
 - Create the directory `~/payload` and enter the directory:
   ```bash
@@ -95,7 +95,7 @@ For this tutorial we'll be using Ubuntu 22.04
   ```
 - Finally to run the python tool (remember we must be root to launch this!)
   ```bash
-  sudo python3 hidxshell.py
+  python3 hidxshell.py
   ```
   You should see the following within your Terminal window:
   ```

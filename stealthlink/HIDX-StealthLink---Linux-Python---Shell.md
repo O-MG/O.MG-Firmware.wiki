@@ -76,7 +76,7 @@ For this step, we will manually setup the Target Host to get a feel for how ever
 For this tutorial we'll be using Ubuntu 22.04
 
 - Open Terminal as root
-- We will need to download the script from [https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/stealthlink-client-universal.py](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/stealthlink-client-universal.py)
+- We will need to download the script from [https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/stealthlink-host-universal.py](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/stealthlink-host-universal.py)
   You will need to locate the download file and place it in directory (from this example `/root/payload`, not covered here)
 - Install python3 by running
   ```python
@@ -95,7 +95,7 @@ For this tutorial we'll be using Ubuntu 22.04
   ```
 - Finally to run the python tool (remember we must be root to launch this!)
   ```bash
-  python3 hidxshell.py
+  python3 stealthlink-host-universal.py
   ```
   You should see the following within your Terminal window:
   ```

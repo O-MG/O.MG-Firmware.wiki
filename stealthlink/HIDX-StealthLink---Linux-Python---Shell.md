@@ -97,12 +97,12 @@ For this tutorial we'll be using Ubuntu 22.04
   ```bash
   sudo python3 hidxshell.py
   ```
+  You should see the following within your Terminal window:
+  ```
+  <DEVICE ID d3c0:d34d on Bus 020 Address 011>
+  Found and Connecting to Device: VendorID=0xd3c0 (54208), ProductID=0xd34d (54093). [R:8/S:8]
+  ```
 
-Now, you should see the following within your Terminal window:
-```
-<DEVICE ID d3c0:d34d on Bus 020 Address 011>
-Found and Connecting to Device: VendorID=0xd3c0 (54208), ProductID=0xd34d (54093). [R:8/S:8]
-```
 Now, your Linux device has initiated a Remote Shell via the O.MG Device over USB, and can be accessed by returning to the Linux "Catcher" server.
 
 

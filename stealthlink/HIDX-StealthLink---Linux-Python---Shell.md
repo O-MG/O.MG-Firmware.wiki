@@ -75,7 +75,7 @@ For this step, we will manually setup the Target Host to get a feel for how ever
 
 For this tutorial we'll be using Ubuntu 22.04
 
-- Open Terminal
+- Open Terminal as root
 - Create the directory `~/payload`:
   `mkdir ~/payload`
 - We will need to download the script from [https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/hidxshell.py](https://github.com/O-MG/O.MG-Firmware/blob/beta/tools/HIDX/python/hidxshell.py)
@@ -95,7 +95,7 @@ For this tutorial we'll be using Ubuntu 22.04
 
 Finally, run the python tool:
   ```
-  python3 hidxshell.py
+  sudo python3 hidxshell.py
   ```
 
 Now, you should see the following within your Terminal window:

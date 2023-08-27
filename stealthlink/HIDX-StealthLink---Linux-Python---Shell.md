@@ -91,7 +91,7 @@ For this tutorial we'll be using Ubuntu 22.04, all actions need to be preformed 
 - If not already logged in as root do 
   
   `sudo -i`
-- This was tested using `bash 5` or `dash`. In this tutorial we will use `bash 5` and make sure its installed.. Check the verison of `ash` shell installed
+- This was tested using `bash 5` or `dash`. In this tutorial we will use `bash 5` and make sure its installed.. Check the verison of `bash` shell installed
   
   `bash --version`
 

@@ -12,7 +12,7 @@
 
 ## 1. Getting Started
 What you will need:
-- A Linux "Catcher" server running `nc` (also known as `netcat`).
+- A Linux "Catcher" server running `ncat`.
 - A Windows "Target" host.
 - A O.MG Elite Device running the the latest v3 Firmware.
 - A Wireless Network accessible to both the O.MG Device and Linux "Catcher" server.
@@ -20,18 +20,18 @@ What you will need:
 ![image](https://github.com/O-MG/O.MG-Firmware/assets/68128502/9a8e1360-07b7-4320-ac05-a4054022877f)
 
 ## 2. Configure Catcher Server
-- Please ensure that you have a Linux server with `nc` installed, and connected to your network.
+- Please ensure that you have a Linux server with `ncat` installed, and connected to your network.
   This will serve as our "Catcher" server.
   You will need to have a minimal understanding of Linux and the Terminal.
 - Please note the IP Address of your Linux server, as you will need this later in [Step 3]((#3-configure-omg-device)).
   You can get this via the command: 
   `ip addr list`
-- Verify that your Linux server has nc installed, via the command: 
+- Verify that your Linux server has ncat installed, via the command: 
   `nc --version`
-- If your Linux server does not yet have nc installed, you may be able to install it via the command: 
+- If your Linux server does not yet have ncatinstalled, you may be able to install it via the command: 
   `sudo apt install -y netcat-traditional`
   
-  (Note: If this does not work, please review how to install software on your choice of Linux distribution. Alternative package that can be installed on most distros is `nc`, subsitute `nc` with `nc` if that is needed.)
+  (Note: If this does not work, please review how to install software on your choice of Linux distribution. Alternative package that can be installed on most distros is `ncat`, subsitute `nc` with `ncat` if that is needed.)
 - You may now start the server, via the command: 
   
   `nc -kvl 0.0.0.0 1234`
@@ -91,7 +91,7 @@ For this tutorial we'll be using Ubuntu 22.04, all actions need to be preformed 
 - If not already logged in as root do 
   
   `sudo -i`
-- This was tested using `bash 5` or `dash`. In this tutorial we will use `bash 5` and make sure its installed.. Check the verison of `bash` shell installed
+- This was tested using `bash 5` or `dash`. In this tutorial we will use `bash 5` and make sure its installed.. Check the verison of `ash` shell installed
   
   `bash --version`
 
@@ -100,6 +100,19 @@ For this tutorial we'll be using Ubuntu 22.04, all actions need to be preformed 
   `GNU bash, version 5.2.15(1)-release (x86_64-pc-linux-gnu)` 
 
   Please refer to your distribution's instructions to install `bash 5`. **Note: `ash` and `sh` shells are not compatible.**
+- Find the HID Device on Linux
+  In order to find the HID device run the following command:
+  ```bash
+  dmesg|grep -i "D3C0:D34D" |grep hiddev|grep hidraw|tail -n 1|sed -e "s/.*hiddev[0-9],//g" -e "s/:.*//g"
+  ```
+  
+  You should get a result such as:
+  ```
+  hidraw3
+  ```
+  Use this in the next step where.
+
+  (Note: You must know the Vendor ID and Product ID. This command utilizes the default Vendor and Product IDs. Adjust if needed.)
 
 - Launch the shell:
   

@@ -28,8 +28,7 @@ The code supplied in these examples is meant to be used a reference. You should 
 Select which mode you would like to explore:
   - **Remote Shell / Covert Proxy**
     - [Windows PowerShell Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---Shell)
-    - [Windows Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-Python---Shell)
-    - [Linux Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux-Python---Shell)
+    - [Linux Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux---Shell)
     - [macOS Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
   - **Exfiltration to Flash**
     - [Windows PowerShell Flash Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---File-Exfil)

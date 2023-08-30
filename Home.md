@@ -96,11 +96,13 @@ We have included some basic Example Payloads in the Web UI, which are meant to g
 Payloads can be executed directly from the Web UI, just click run! You can also save and load payloads to the multiple slots inside the O.MG Device's flash storage. Additionally, the boot slot is a special payload slot that is executed every time the O.MG Device is powered on (which happens each time it is plugged into a USB port). Payloads will always transmit to the device connected to the O.MG's active end.
 
 ## Keylogger
-If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, you need to physically connect the O.MG Device between the keyboard you want to log and the device the keyboard is attached to. Host Device > O.MG Device > Keyboard.
+If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, you need to physically connect the O.MG Device between the keyboard you want to log and the device the keyboard is attached to: 
 
-Keylogging on O.MG Cable was designed specifically for keyboards with detachable cables. The O.MG Adapter is designed for keyboards with permanent or detachable cables. The active end of the O.MG Cable must connect to the USB host, while the other end is connected to the physical keyboard. 
+`Host Device > O.MG Device > Keyboard`
 
-Most keyboards are Full Speed (12mbps) USB. We support capture of Full Speed USB keyboards. Keyboards that have been tested as working by the customer community include: Apple Magic Keyboard, Razer Blackwidow Lite (RZ03-0264), Microsoft Sculpt Ergo, Corsair K93 Wireless Entertainment Keyboard, Dierya DK63, Reddragon K588, Keychron K1, Keychron K6, E-YOOSA Super Scholar/Z-88, Fingerworks TouchStream MacNTouch, Drop CTRL Mechanical Keyboard, Brydge C-Type
+Keylogging with O.MG Cables was designed specifically for keyboards with detachable cables. The O.MG Adapter is designed for keyboards with permanent or detachable cables. In both cases this requires a physical, [full speed](https://en.wikipedia.org/wiki/USB#USB_1.x) keyboard to be attached. The speed of a keyboard can be verified by using unix tools like lsusb, `lsusb -vvv` or the Windows tool [USBview](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/usbview). The active end of the O.MG Cable has to be connected to the USB host, while the other end is connected to the physical keyboard. 
+
+Most modern keyboards are Full Speed (12mbps) USB. We support capture of Full Speed USB keyboards. Keyboards that have been tested as working by the customer community include: Apple Magic Keyboard, Razer Blackwidow Lite (RZ03-0264), Microsoft Sculpt Ergo, Corsair K93 Wireless Entertainment Keyboard, Dierya DK63, Reddragon K588, Keychron K1, Keychron K6, E-YOOSA Super Scholar/Z-88, Fingerworks TouchStream MacNTouch, Drop CTRL Mechanical Keyboard, Brydge C-Type
 
 ## Mobile Payloads
 Firstly, mobile payloads are "hard mode". You should familiarize yourself with payload creation and execution on desktop environments before you jump into mobile payloads. If you start with mobile payloads, you are going to have a very hard time. 

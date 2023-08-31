@@ -13,7 +13,7 @@
 ## 1. Getting Started
 What you will need:
 - A Linux "Catcher" server running `ncat`.
-- A Windows "Target" host.
+- A Linux "Target" host.
 - A O.MG Elite Device running the the latest v3 Firmware.
 - A Wireless Network accessible to both the O.MG Device and Linux "Catcher" server.
 

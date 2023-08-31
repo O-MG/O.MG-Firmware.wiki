@@ -121,7 +121,7 @@ Connection received on 192.168.2.24 53856
 #
 ```
 
-You can now enter a command within this Terminal window, and it will execute on the Windows host.
+You can now enter a command within this Terminal window, and it will execute on the Linux target host.
 
 ```bash
 # whoami

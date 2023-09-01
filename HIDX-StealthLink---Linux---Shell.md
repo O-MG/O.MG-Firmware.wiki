@@ -165,7 +165,7 @@ launchstshell(){
 		echo "Unable to launch shell, no known device"
 	fi
 }
-END_BLOCK
+END_STRINGLN
 STRINGLN launchstshell
 ``` 
 

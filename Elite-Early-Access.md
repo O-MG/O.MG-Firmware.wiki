@@ -7,7 +7,8 @@ This page contains status and instructions for the Elite features. All of these 
   * [C2](#c2)
 
 # Partition Editor #
-The Partition Editor allows you to re-allocate flash storage space to whichever features you expect to use most, and is available on every Plus and Elite device.
+Elite and Plus OMG devices have extra onboard storage. This space is divided up into separate partitions for Payload slots, keylogs, HIDX exfil, and even some advanced usage. The Partition Editor allows you to modify the default partition layout to match your needs: 200 payload slots, 1 giant payload, 100% keylog storage, etc.
+
 Note: the partition editor will erase and re-create any stored data on your device.
 
 To access the Partition Editor, go to the [Settings] -> [General] menu, and click on the Partition Editor button.
@@ -15,9 +16,7 @@ To access the Partition Editor, go to the [Settings] -> [General] menu, and clic
 This will let you choose the number of Payload Slots and their Size, as also to size of the storage allocated for the exfiltration via HIDX Stealth Link. Any remainder is allocated to the Keylogger.
 The default layout currently is set to 50 Slots, and Medium Size.
 
-If you wish to save larger payloads, simply increase the Size.
-
-When you apply the change, your device will apply the new values and reboot.
+When you apply the change, your device will apply the new values and reboot. Existing data inside the partitions will be erased during this operation.
 
 # HIDX Stealth Link #
 

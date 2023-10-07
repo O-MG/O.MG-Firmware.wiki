@@ -3,7 +3,7 @@ This page contains status and instructions for the Elite features. All of these 
 
 - Elite Features:
   * [Partition Editor](#partition-editor) (increase payload slot count/size) 
-  * [HIDX Stealth Link](#hidx-stealth-link)
+  * [HIDX StealthLink](#hidx-stealth-link)
   * [C2](#c2)
 
 # Partition Editor #
@@ -13,14 +13,14 @@ Note: the partition editor will erase and re-create any stored data on your devi
 
 To access the Partition Editor, go to the [Settings] -> [General] menu, and click on the Partition Editor button.
 
-This will let you choose the number of Payload Slots and their Size, as also to size of the storage allocated for the exfiltration via HIDX Stealth Link. Any remainder is allocated to the Keylogger.
+This will let you choose the number of Payload Slots and their Size, as also to size of the storage allocated for the exfiltration via HIDX StealthLink. Any remainder is allocated to the Keylogger.
 The default layout currently is set to 50 Slots, and Medium Size.
 
 When you apply the change, your device will apply the new values and reboot. Existing data inside the partitions will be erased during this operation.
 
-# HIDX Stealth Link #
+# HIDX StealthLink #
 
-HIDX Stealth Link allows remote access & exfiltration of loot even on Air Gapped machines. This is accomplished by enumerating a raw HID channel on the target device, as opposed to a network interface or an external drive. 
+HIDX StealthLink allows remote access & exfiltration of loot even on Air Gapped machines. This is accomplished by enumerating a raw HID channel on the target device, as opposed to a network interface or an external drive. 
 
 The code supplied in these examples is meant to be used a reference. You should implement your own versions for production & operational needs. 
 

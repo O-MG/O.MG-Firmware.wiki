@@ -3,7 +3,7 @@ This page contains status and instructions for the Elite features. All of these 
 
 - Elite Features:
   * [Partition Editor](#partition-editor) (increase payload slot count/size) 
-  * [HIDX StealthLink](#hidx-stealth-link)
+  * [HIDX StealthLink](#hidx-stealthlink)
   * [C2](#c2)
 
 # Partition Editor #

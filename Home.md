@@ -77,7 +77,7 @@ Your O.MG Device has many features. Click the relevant documentation to explore.
 - [Keylogger](https://github.com/O-MG/O.MG-Firmware/wiki/Keylogger)
 - [Partition Editor](https://github.com/O-MG/O.MG-Firmware/wiki/Partition-Editor)
 - [C2](https://github.com/O-MG/O.MG-Firmware/wiki/C2)
-- [(HIDX) StealthLink](https://github.com/O-MG/O.MG-Firmware/wiki/Stealthlink)
+- [HIDX StealthLink](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink)
   - Remote Shell / Covert Proxy
     - [Windows PowerShell Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---Shell)
     - [Linux Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux---Shell)

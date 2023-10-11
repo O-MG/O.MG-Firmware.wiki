@@ -5,17 +5,18 @@ HIDX StealthLink allows remote access & exfiltration of loot even on Air Gapped 
 The code supplied in these examples is meant to be used a reference. You should implement your own versions for production & operational needs. 
 
 Select which mode you would like to explore:
-  - **Remote Shell / Covert Proxy**
+- Usage
     - [Windows PowerShell Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---Shell)
     - [Linux Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux---Shell)
     - [macOS Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
-  - **Exfiltration to Flash**
-    - [Windows PowerShell Flash Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---File-Exfil)
-    - [Windows Python Flash Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-Python---File-Exfil)
-  - Exfiltration to TCP
     - [Windows PowerShell TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)
-    - [Windows Python TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-Python---TCP-Exfil)
+    - [macOS Python TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
+    - [Linux TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)
+- Documentation and Resources
   - [Technical Notes](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Technical-Notes)
   - [Troubleshooting](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Troubleshooting)
+
+This page is a work in progress as more reference content is added.
+
 
 Note: The "Universal" Python reference implementation provides both exfil and shell capabilities for customers looking to build capabilities cross platform. 

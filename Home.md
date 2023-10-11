@@ -70,8 +70,8 @@ Note: You can change the SSID, Password, and toggle between AP Mode & Station Mo
 
 Your O.MG Device has many features. Click the relevant documentation to explore. ***Please note:** some features are only available for specific O.MG models.*
 - [Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads)
-  - [Example Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#example-payloads)
   - [Keystroke Injection](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#keystroke-injection)
+  - [Example Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#example-payloads)
   - [Executing Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#executing-payloads)
   - [Mobile Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#mobile-payloads)
 - [Keylogger](https://github.com/O-MG/O.MG-Firmware/wiki/Keylogger)

@@ -136,6 +136,7 @@ Now that you have the basics of HIDX Stealth Link working, lets replace all the 
 
 First, you will need to host the .ps1 file on a publicly accessible URL. Update the example payload below by defining the #URL constant.
 
+
 ```
 REM       HIDX_Stealth_Link_Remote_Access_PoC_IEX
 REM       Version 1.0

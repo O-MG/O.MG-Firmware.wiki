@@ -66,12 +66,7 @@ Note: You can change the SSID, Password, and toggle between AP Mode & Station Mo
 ***
 ***
 
-# Modes & Features
-
-## Elite Features
-The new Elite features are currently in development as part of the Early Access availability and will only be available in v3 (beta) firmware. v3 firmware is currently planned for feature completion and promotion to "stable" during 2023. If you have an Elite model, when flashing your cable with the Web Flasher, choose the beta firmware branch to get the latest version of these features. You can also use the stable firmware branch if you want, but it will not have the newest features. Discussion, testing, and latest info around these features will happen inside the #beta-firmware-testing channel on our [discord](https://hak5.org/discord). 
-
-For further detail on using currently available v3 beta features, see the Wiki Article: [Elite Early Access](https://github.com/O-MG/O.MG-Firmware/wiki/Elite-Early-Access)
+# Modes
 
 ## Active End vs Passthrough End
 The active end transmits payloads to the device it is plugged into. The active end is also the end you connect to the O.MG Programmer when flashing your O.MG Device.
@@ -82,41 +77,34 @@ Charging Passthrough: The active end is what "pulls" power from a power source a
 
 Data Passthrough: USB 2.0 (480mps) data transfer is active when payloads are not being transmitted. The active end should connect to the USB Host.
 
-
-## Payloads
-#### Keystroke Injection
-The O.MG Devices have an enhanced version of DuckyScript. Most existing DuckyScript payloads work, plus we have added extra features that are made possible by O.MG hardware, such as SELF_DESTRUCT, Geofencing (IF_PRESENT). You can find a full list of script syntax inside the Web UI under the Help menu or [our Syntax Guide here](https://github.com/O-MG/O.MG-Firmware/wiki/DuckyScript%E2%84%A2---Syntax-Guide). If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown [here](https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection).
-
-By default, payloads use US keyboard layouts. If your target system is using a different layout, you can change the O.MG's layout with DUCKY_LANG at the top of the payload (Ex: `DUCKY_LANG FR`). We have 192 different layouts built in with a complete list in the help menu.
-
-#### Example Payloads
-We have included some basic Example Payloads in the Web UI, which are meant to give you a general idea on how to structure your own payloads. The example payloads can be found under the Help menu. There is also a public repository for OMG payloads here: [https://github.com/hak5/omg-payloads](https://github.com/hak5/omg-payloads). In the Hak5 / O.MG Discord Community, we also have channels for members to share tips and tricks around developing their own payloads. 
-
-#### Executing Payloads
-Payloads can be executed directly from the Web UI, just click run! You can also save and load payloads to the multiple slots inside the O.MG Device's flash storage. Additionally, the boot slot is a special payload slot that is executed every time the O.MG Device is powered on (which happens each time it is plugged into a USB port). Payloads will always transmit to the device connected to the O.MG's active end.
-
-## Keylogger
-If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, you need to physically connect the O.MG Device between the keyboard you want to log and the device the keyboard is attached to: 
-
-`Host Device > O.MG Device > Keyboard`
-
-Keylogging with O.MG Cables was designed specifically for keyboards with detachable cables. The O.MG Adapter is designed for keyboards with permanent or detachable cables. In both cases this requires a physical, [full speed](https://en.wikipedia.org/wiki/USB#USB_1.x) keyboard to be attached. The speed of a keyboard can be verified by using unix tools like lsusb, `lsusb -vvv` or the Windows tool [USBview](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/usbview). The active end of the O.MG Cable has to be connected to the USB host, while the other end is connected to the physical keyboard. 
-
-Most modern keyboards are Full Speed (12mbps) USB. We support capture of Full Speed USB keyboards. Keyboards that have been tested as working by the customer community include: Apple Magic Keyboard, Razer Blackwidow Lite (RZ03-0264), Microsoft Sculpt Ergo, Corsair K93 Wireless Entertainment Keyboard, Dierya DK63, Reddragon K588, Keychron K1, Keychron K6, E-YOOSA Super Scholar/Z-88, Fingerworks TouchStream MacNTouch, Drop CTRL Mechanical Keyboard, Brydge C-Type
-
-## Mobile Payloads
-Firstly, mobile payloads are "hard mode". You should familiarize yourself with payload creation and execution on desktop environments before you jump into mobile payloads. If you start with mobile payloads, you are going to have a very hard time. 
-
-If your O.MG Device includes USB-C Smartphone & Tablet Keystroke Injection (O.MG Devices with an active USB-C connector), then deploying payloads against a smartphone or tablet is easy. Plug only the active USB-C end into a smartphone or tablet. No other steps are needed, the payload delivery will automatically work just like with host attacks. Check out the [video and payload for Android Reverse Shell](https://hak5.org/blogs/payloads/android-meterpreter-apk-install) if you are looking for ideas on how to experiment with mobile payloads. 
-
-If you do not have an O.MG Device with an active USB-C end, or your target mobile device does not have a USB-C socket, you may be able to experiment with using an OTG adapter between the active end of the O.MG Device and your target device. Ex: For targeting devices with Lightning sockets, many users have found [this adapter](https://www.apple.com/shop/product/MK0W2AM/A/lightning-to-usb-3-camera-adapter) to work, but your results may vary. Elite model O.MG Devices typically have a larger chance of success for targeting mobile devices
-
 ## Directional Cable
 The Directional O.MG Cable is different than the other O.MG Cables. Instead of being built for covert field deployments, the Directional O.MG Cable is designed for demos, training, and attacker deployed scenarios. Officially, there are 8 types of USB-C to USB-C cables a consumer can have. The O.MG C to C Directional cable is none of them! We exploit the Type C design specifications in a way that allows the cable's behavior to change depending on what direction you plug it in, unlike a "normal" C to C cable.
 
 Example: Connect the active end to a host computer and the passive end to phone. Payloads will deliver to the host computer while the phone has a charge and data connection with the host. Now, unplug the O.MG Cable and plug just the active end into the phone, and now you can [deliver payloads to the phone](https://github.com/O-MG/O.MG-Firmware/wiki/#mobile-payloads) instead. 
 
 As with all O.MG Cables, please follow the [guidelines and requirements for how to use the active end, power passthrough, and data passthrough.](https://github.com/O-MG/O.MG-Firmware/wiki#active-end-vs-passthrough-end)
+
+
+# Features
+
+Your O.MG Device has many features. Click the relevant documentation to explore. ***Please note:** some features are only available for specific O.MG models.*
+- [Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads)
+  - [Example Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#example-payloads)
+  - [Keystroke Injection](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#keystroke-injection)
+  - [Executing Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#executing-payloads)
+  - [Mobile Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#mobile-payloads)
+- [Keylogger](https://github.com/O-MG/O.MG-Firmware/wiki/Keylogger)
+- [Partition Editor](https://github.com/O-MG/O.MG-Firmware/wiki/Partition-Editor)
+- [C2](https://github.com/O-MG/O.MG-Firmware/wiki/C2)
+- [(HIDX) StealthLink](https://github.com/O-MG/O.MG-Firmware/wiki/Stealthlink)
+  - Remote Shell / Covert Proxy
+    - [Windows PowerShell Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---Shell)
+    - [Linux Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux---Shell)
+    - [macOS Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
+  - Exfiltration to TCP
+    - [Windows PowerShell TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)
+    - [macOS Python TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
+    - [Linux TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)
 
 
 ***

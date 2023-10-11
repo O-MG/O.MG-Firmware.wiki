@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Payloads</title>
+        <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+</style>
+        
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+        
+    </head>
+    <body class="vscode-body vscode-light">
+        <h1 id="payloads">Payloads</h1>
+<ul>
+<li><a href="#payloads">Payloads</a>
+<ul>
+<li><a href="#keystroke-injection">Keystroke Injection</a></li>
+<li><a href="#example-payloads">Example Payloads</a></li>
+<li><a href="#executing-payloads">Executing Payloads</a></li>
+<li><a href="#mobile-payloads">Mobile Payloads</a></li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="keystroke-injection">Keystroke Injection</h2>
+<p>The <a href="http://O.MG">O.MG</a> Devices have an enhanced version of DuckyScript. Most existing DuckyScript payloads work, plus we have added extra features that are made possible by <a href="http://O.MG">O.MG</a> hardware, such as SELF_DESTRUCT, Geofencing (IF_PRESENT). You can find a full list of script syntax inside the Web UI under the Help menu or <a href="https://github.com/O-MG/O.MG-Firmware/wiki/DuckyScript%E2%84%A2---Syntax-Guide">our Syntax Guide here</a>. If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown <a href="https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection">here</a>.</p>
+<p>By default, payloads use US keyboard layouts. If your target system is using a different layout, you can change the <a href="http://O.MG">O.MG</a>'s layout with DUCKY_LANG at the top of the payload (Ex: <code>DUCKY_LANG FR</code>). We have 192 different layouts built in with a complete list in the help menu.</p>
+<h2 id="example-payloads">Example Payloads</h2>
+<p>We have included some basic Example Payloads in the Web UI, which are meant to give you a general idea on how to structure your own payloads. The example payloads can be found under the Help menu. There is also a public repository for OMG payloads here: <a href="https://github.com/hak5/omg-payloads">https://github.com/hak5/omg-payloads</a>. In the Hak5 / <a href="http://O.MG">O.MG</a> Discord Community, we also have channels for members to share tips and tricks around developing their own payloads.</p>
+<h2 id="executing-payloads">Executing Payloads</h2>
+<p>Payloads can be executed directly from the Web UI, just click run! You can also save and load payloads to the multiple slots inside the <a href="http://O.MG">O.MG</a> Device's flash storage. Additionally, the boot slot is a special payload slot that is executed every time the <a href="http://O.MG">O.MG</a> Device is powered on (which happens each time it is plugged into a USB port). Payloads will always transmit to the device connected to the <a href="http://O.MG">O.MG</a>'s active end.</p>
+<h2 id="mobile-payloads">Mobile Payloads</h2>
+<p>Firstly, mobile payloads are &quot;hard mode&quot;. You should familiarize yourself with payload creation and execution on desktop environments before you jump into mobile payloads. If you start with mobile payloads, you are going to have a very hard time.</p>
+<p>If your <a href="http://O.MG">O.MG</a> Device includes USB-C Smartphone &amp; Tablet Keystroke Injection (<a href="http://O.MG">O.MG</a> Devices with an active USB-C connector), then deploying payloads against a smartphone or tablet is easy. Plug only the active USB-C end into a smartphone or tablet. No other steps are needed, the payload delivery will automatically work just like with host attacks. Check out the <a href="https://hak5.org/blogs/payloads/android-meterpreter-apk-install">video and payload for Android Reverse Shell</a> if you are looking for ideas on how to experiment with mobile payloads.</p>
+<p>If you do not have an <a href="http://O.MG">O.MG</a> Device with an active USB-C end, or your target mobile device does not have a USB-C socket, you may be able to experiment with using an OTG adapter between the active end of the <a href="http://O.MG">O.MG</a> Device and your target device. Ex: For targeting devices with Lightning sockets, many users have found <a href="https://www.apple.com/shop/product/MK0W2AM/A/lightning-to-usb-3-camera-adapter">this adapter</a> to work, but your results may vary. Elite model <a href="http://O.MG">O.MG</a> Devices typically have a larger chance of success for targeting mobile devices</p>
+
+        
+        
+    </body>
+    </html>

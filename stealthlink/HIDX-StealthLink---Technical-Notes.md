@@ -9,8 +9,9 @@
     - [Message Size](#message-size)
     - [Loops](#loops)
   - [Universal Shell](#universal-shell)
-    - [\_read](#_read)
-    - [read](#read)
+    - [\_read vs read](#_read-vs-read)
+      - [\_read](#_read)
+      - [read](#read)
     - [write](#write)
 
 ## General

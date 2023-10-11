@@ -143,7 +143,7 @@ REM       OS: Windows
 REM       Author: 0iphor13
 REM       Requirements: Firmware Version 3.0 minimum, Universal Python Listener, Activated HIDX
 
-REM       HID based remote shell, executed via powershell.
+REM       HID based remote exfil, executed via powershell.
 
 REM Define the URL where you hosted your PoC
 DEFINE #URL https://example.com/

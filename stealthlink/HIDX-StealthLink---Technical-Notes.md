@@ -14,33 +14,20 @@
       - [read](#read)
     - [write](#write)
 
+
 ## General
 
-Each HID Report is 8 bytes, as a full report is transmitted it will be relayed to the destination.  If a message is smaller than 8 bytes it may not immediately leave the buffer. To resolve this we add padding to messages at the end of each command:
+Each Raw HID Report is 8 bytes. As a full report is transmitted from the USB Host to the cable, it will be relayed to the TCP destination.  If a message is smaller than 8 bytes it may not immediately leave the buffer on the USB Host, depending on the Operating System of the USB Host.
 
-For example `Get-ChildItem` must be split up like: 
-```
-[Get-Chil][dItem   ]
-```
-A total of 3 spaces are added to the end of the message. 
-However a message that is shorter such as `pwd` must be padded as well:
-```
-pwd     
-```
-A total of 5 bytes are padded to the end of the message. When using on Linux `cat file.txt > /dev/hidraw0` this is not experienced. However on Windows PowerShell this is noticed and worked around, in the Python Universal implementation this is carried over to ensure consistency. 
+When using Linux, you can simply `cat file.txt > /dev/hidraw2`, as padding is not required. Linux is actually able to transparently send single bytes half duplex in either direction through the Raw HID device, much as you would using a TCP socket. As a result of this, the simplest implementation of a reverse shell on Linux is almost identical to what you would do using netcat, or /dev/tcp.
 
+[ insert Linux example here, if we want to go that far? ]
 
+Padding is primarily an issue on Windows, due to the implementation of the file interface to the Raw HID device. The problem is actually worse than just padding, as Windows also adds a leading byte to each 8 byte report, for an as yet undetermined reason. As a result, Windows programs using the file interface need to add a leading null byte to every 8 byte report, writing them all at the same time, as well as discarding the first byte of every 9 bytes read from the file.
 
-## Windows PowerShell
+In addition, Windows has a limitation on the number of reports which can be buffered from the device, if the reader is too slow. See [https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/hidclass/ni-hidclass-ioctl_set_num_device_input_buffers]. By default, Windows will buffer up to 32 unread reports. Any reports sent from the device beyond this limit will be discarded, corrupting your data. As a result, it is important to make sure that the Windows program is actually reading the data from the input buffer, to avoid overflowing it.
 
-### Message Sizes on Windows
-This implementation utilizes a Windows Kernel binding via C# to connect. This has particular implementation limitations as the report sizes must be 32+1 or 64+1 bytes long. This is defined in the Windows HID API. In our case the rest of the message of each is empty. It is important to ensure these messages are properly read to ensure the null bytes aren't sent as messages using up processing time.
-
-These messagesare then in turn split to report size chunks of 8 bytes which are recieved by the end listener. 
-
-### Message Size
-
-Each message the first byte is presently reserved and not used on the Windows PowerShell implenementation. If used messages become cut off. 
+One way to do this is to simply write really slowly from the cable to Windows clients. Another way is to add an acknowledgment layer on top of the report, with a "report counter" that needs to be acked back to the other end of the TCP connection. 
 
 ### Loops
 

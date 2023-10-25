@@ -1,12 +1,12 @@
 # O.MG Platform WebSocket API #
-API Version: v2.5-220322 
+API Version: v3.0-221025 
 
 Please note that this API will change as the firmware is updated. If you end up utilizing the API outside of the official frontend, please let us know so we can better coordinate any changes. 
 
 Below is a description of each websocket command for interfacing with the O.MG Firmware. By default, all of this is handled by the JavaScript frontend that is served up when you point your web browser at the IP address of the cable. The JavaScript is our frontend, and it speaks to the websocket that is operated by our backend. However, you can interface directly with the backend's websocket using a python script, another piece of hardware, or anything capable of operating on the same network as the O.MG device. 
 
 ## WebSocket Server Endpoint ##
-ws://${hostname}/d/ws/issue  
+ws://${hostname}/d/ws/issue
 
 ## Features ##
 O.MG Devices use a unified firmware, despite hardware differences between Tiers that offer unique capabilities.
@@ -20,7 +20,6 @@ Because of this, some commands may not be present on some tiers. If called on an
 	'CNGet': 'USB Descriptors Get',
 	'CNSet': 'USB Descriptors Set',
 	'CR': 'Reboot',
-	'CS': 'WiFi Scan',
 	'CTErase': 'Setting Erase',
 	'CTError': 'Setting Error',
 	'CTGet': 'Setting Get',
@@ -34,25 +33,25 @@ Because of this, some commands may not be present on some tiers. If called on an
 	'FR': 'Flash Read',
 	'FW': 'Flash Write',
 	'FX': 'Flash Write as Hex',
+	'SVStatus': 'Service Status',
 ### Payload ###
 	'CE': 'Payload Execute',
 	'CEError': 'Payload Error',
 	'CEStatus': 'Payload Status',
 	'CJ': 'Mouse Jiggler Enable/Disable',
-	'CK': 'Send Keystrokes',
-	'CM': 'Send Mouse Actions',
 ### Debug ###
 	'E': 'Echo',
 ### Keylog ###
 	'CLDelete': 'Keylog Delete',
 	'CLRead': 'Keylog Read',
-	'CLSetCursor': 'Keylog Set Cursor',
 	'CLStart': 'Keylog Start',
 	'CLStatus': 'Keylog Status',
 	'CLStop': 'Keylog Stop',
 ### HIDX ###
+	'CH': 'HIDX Status',
 	'CHStart': 'HIDX Start',
 	'CHStop': 'HIDX Stop',
+	'CHStatus': 'HIDX Status',
 	'SFErase': 'Sequential File Erase',
 	'SFInfo': 'Sequential File Info',
 	'SFRead': 'Sequential File Read',
@@ -95,7 +94,13 @@ WebSocket will not send a response indicating Self Destruct was completed.
 Description: Execute a Payload on the O.MG Backend.  
 
 All commands within Payload Execute must contain the header: "CE200101",  
-and the footer: "300101"  
+and the footer: "300101"
+If a Payload must be split between multiple subsequent messages, each 
+header and footer value should be incremented by 1.
+Example: "200102" & "300102"
+Messages may optionally use a CRC-16/AUG-CCITT checksum for the entire 
+payload, wrapped within square brackets.
+Example: CE[D3C0]200101 ... 300101
 
 #### IF_PRESENT ####
 

@@ -11,7 +11,7 @@
 
 ## 1. Getting Started
 What you will need:
-- A Linux "Catcher" server running Python3.
+- A Linux "Catcher" server
 - A Windows "Target" host.
 - A O.MG Elite Device running the the latest v3 Firmware.
 - A Wireless Network accessible to both the O.MG Device and Linux "Catcher" server.
@@ -19,7 +19,7 @@ What you will need:
 ![image](https://github.com/O-MG/O.MG-Firmware/assets/68128502/9a8e1360-07b7-4320-ac05-a4054022877f)
 
 ## 2. Configure Catcher Server
-Please ensure that you have a Linux server with Python3 installed, and connected to your network.
+Please ensure that you have a Linux server with nc installed, and connected to your network.
 
 This will serve as our "Catcher" server.
 
@@ -29,7 +29,7 @@ Please note the IP Address of your Linux server, as you will need this later in 
 
 You can get this via the command: `ip addr list`
 
-Verify that your Linux server has Python3 installed, via the command: `nc --version`
+Verify that your Linux server has nc installed, via the command: `nc --version`
 
 If your Linux server does not yet have netcat installed, you may be able to install it via the command: `sudo apt install -y netcat-openbsd`
 

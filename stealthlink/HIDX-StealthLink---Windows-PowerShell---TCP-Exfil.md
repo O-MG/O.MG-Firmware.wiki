@@ -111,7 +111,7 @@ Now, your Windows device has listed the current content of the directory and ini
 
 
 ## 5. Collecting the Exfil (Loot)
-Go back to the Linux "Catcher" server, and the Python3 terminal window.
+Go back to the Linux "Catcher" server, and the terminal window.
 
 You should now see the following:
 ```

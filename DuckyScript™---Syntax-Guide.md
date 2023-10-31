@@ -15,6 +15,15 @@ STRING cmd
 ENTER
 ```
 
+### REM_BLOCK
+
+This is also a Comment, but in form of a block. This block will be removed by the compiler.
+```
+REM_BLOCK Hello,
+ World!
+END_REM
+```
+
 ### DUCKY\_LANG
 
 Specify Language Keymap used during payload execution. Defined per payload so you can have target-specific payloads ready to go.
@@ -146,6 +155,14 @@ Turn mouse jiggler on or off. This will move the mouse randomly one pixel left o
 ```
 JIGGLER ON
 JIGGLER OFF
+```
+
+### CAPSLOCK_DISABLE
+
+Check if CAPSLOCK is on. If so, toggle off for the duration of payload. On completion, return to previous state. 
+
+```
+CAPSLOCK_DISABLE
 ```
 
 ### REBOOT

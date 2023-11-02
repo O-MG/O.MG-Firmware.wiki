@@ -307,7 +307,9 @@ With geofencing features, you can prevent payload execution when the OMG device 
 Run the payload if a 2.4GHz SSID/BSSID is seen. This only scans once. Optionally, specify SIGNAL for a minimum signal strength, measured in RSSi, with a range from high to low of 00 - 99 (00 being the strongest signal).
 
 ```
-IF_PRESENT SSID="SSIDNAME"IF_PRESENT BSSID="AA:BB:CC:DD:EE:FF"
+IF_PRESENT SSID="SSIDNAME"
+
+IF_PRESENT BSSID="AA:BB:CC:DD:EE:FF"
 ```
 
 ### IF\_NOTPRESENT
@@ -315,7 +317,9 @@ IF_PRESENT SSID="SSIDNAME"IF_PRESENT BSSID="AA:BB:CC:DD:EE:FF"
 Run the payload if a 2.4GHz SSID/BSSID is **NOT** seen. This only scans once. Optionally, specify SIGNAL for a minimum signal strength, measured in RSSi, with a range of 00 - 99 (00 being the strongest signal).
 
 ```
-IF_NOTPRESENT SSID="SSIDNAME"IF_NOTPRESENT BSSID="AA:BB:CC:DD:EE:FF"
+IF_NOTPRESENT SSID="SSIDNAME"
+
+IF_NOTPRESENT BSSID="AA:BB:CC:DD:EE:FF"
 ```
 
 ### WAIT\_FOR\_PRESENT

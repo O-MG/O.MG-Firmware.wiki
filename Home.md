@@ -7,15 +7,15 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
 *  Interface: USB
 *  Radio: 802.11b/g/n (2.4GHz) 
 *  Power:
-* * Voltage: 5v (+/- 0.5v)
-* * Current: 500mA (or higher) 
+   * Voltage: 5v (+/- 0.5v)
+   * Current: 500mA (or higher) 
 *  Payload: Keystroke Injection transmitted via the active end of the cable/adapter.
 *  Payload Syntax: DuckyScript, with enhancements to support extra O.MG capabilities.
 *  Passthrough data speed (for O.MG Cable & O.MG Adapter): USB 2.0 (480mhz) when active end is connected to a USB host.
 *  Passthrough charging (for O.MG Cable & O.MG Adapter): 
-* * The active end must be connected to a 5v (max) charge source source for passthrough charging to work.
-* * USB hosts are intended to be the charge source. However, advanced scenarios can utilize battery/wall charge sources as long as they output a fixed 5v. USB-PD is the only variable voltage charge protocol supported (USB-PD negotiation will be limited to 5v). 
-* * Failure to follow the above requirements will risk damage to the O.MG Device and any connected devices.
+   * The active end must be connected to a 5v (max) charge source source for passthrough charging to work.
+   * USB hosts are intended to be the charge source. However, advanced scenarios can utilize battery/wall charge sources as long as they output a fixed 5v. USB-PD is the only variable voltage charge protocol supported (USB-PD negotiation will be limited to 5v). 
+   * Failure to follow the above requirements will risk damage to the O.MG Device and any connected devices.
 *  Capacity: ~650,000 keystrokes of storage (for models with Keylogger)
 *  Keylogging Support: USB Full Speed keyboards. (Full Speed USB = 12 Mbps) Details & tested keyboards are listed [here](https://github.com/O-MG/O.MG-Firmware/wiki/Keylogger)
 
@@ -74,6 +74,8 @@ Your O.MG Device has many features. Click the relevant documentation to explore.
   - [Example Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#example-payloads)
   - [Executing Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#executing-payloads)
   - [Mobile Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#mobile-payloads)
+- [Geofencing](https://github.com/O-MG/O.MG-Firmware/wiki/Geofencing)
+- [Self-Destruct](https://github.com/O-MG/O.MG-Firmware/wiki/Self%E2%80%90Destruct)
 - [Keylogger](https://github.com/O-MG/O.MG-Firmware/wiki/Keylogger)
 - [Partition Editor](https://github.com/O-MG/O.MG-Firmware/wiki/Partition-Editor)
 - [C2](https://github.com/O-MG/O.MG-Firmware/wiki/C2)

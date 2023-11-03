@@ -1,4 +1,4 @@
-# Keymap Finder #
+# Keymap Viewer #
 
 Sometimes your targets language isn't as obvious as you wish.Part of the recon phase involves finding out the evironments used language. Our Keymap-Finder will help you to identifiy the used Keymap.
 

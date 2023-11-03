@@ -73,6 +73,7 @@ Your O.MG Device has many features. Click the relevant documentation to explore.
   - [Keystroke Injection](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#keystroke-injection)
   - [Example Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#example-payloads)
   - [Executing Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#executing-payloads)
+  - [USB Overclock](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#usb-overclock)
   - [Mobile Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#mobile-payloads)
 - [Geofencing](https://github.com/O-MG/O.MG-Firmware/wiki/Geofencing)
 - [Self-Destruct](https://github.com/O-MG/O.MG-Firmware/wiki/Self%E2%80%90Destruct)

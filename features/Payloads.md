@@ -3,6 +3,7 @@
   - [Keystroke Injection](#keystroke-injection)
   - [Example Payloads](#example-payloads)
   - [Executing Payloads](#executing-payloads)
+  - [USB Overclock](#USB-Overclock)
   - [Mobile Payloads](#mobile-payloads)
 <hr>
 
@@ -18,6 +19,11 @@ In addition to the examples we provided, there is also a public repository for O
 ## Executing Payloads
 Payloads can be executed directly from the Web UI, just click run! You can also save and load payloads to the multiple slots inside the O.MG Device's flash storage. Additionally, the boot slot is a special payload slot that is executed every time the O.MG Device is powered on (which happens each time it is plugged into a USB port). Payloads will always transmit to the device connected to the O.MG's active end.
 
+## USB Overclock
+Depending on your target host, speed of injected keystrokes may be increased by setting the USB-Speed at [Settings] > [USB] > "USB Overclock".
+This setting will increase the speed significantly, up to a level that it can feel like the injected text is pasted in from the clipboard.
+
+_Note: Not every host makes use of the increased speed and will fall back to the default speed._
 
 ## Mobile Payloads
 Firstly, mobile payloads are "hard mode". You should familiarize yourself with payload creation and execution on desktop environments before you jump into mobile payloads. If you start with mobile payloads, you are going to have a very hard time. 

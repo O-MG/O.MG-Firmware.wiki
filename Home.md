@@ -76,6 +76,7 @@ Your O.MG Device has many features. Click the relevant documentation to explore.
   - [Mobile Payloads](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#mobile-payloads)
 - [Geofencing](https://github.com/O-MG/O.MG-Firmware/wiki/Geofencing)
 - [Self-Destruct](https://github.com/O-MG/O.MG-Firmware/wiki/Self%E2%80%90Destruct)
+- [Keymap Viewer](https://github.com/O-MG/O.MG-Firmware/wiki/Keymap-Viewer)
 - [Keylogger](https://github.com/O-MG/O.MG-Firmware/wiki/Keylogger)
 - [Partition Editor](https://github.com/O-MG/O.MG-Firmware/wiki/Partition-Editor)
 - [C2](https://github.com/O-MG/O.MG-Firmware/wiki/C2)

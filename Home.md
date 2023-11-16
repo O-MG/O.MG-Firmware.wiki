@@ -82,11 +82,11 @@ Your O.MG Device has many features. Click the relevant documentation to explore.
 - [Partition Editor](https://github.com/O-MG/O.MG-Firmware/wiki/Partition-Editor)
 - [C2](https://github.com/O-MG/O.MG-Firmware/wiki/C2)
 - [HIDX StealthLink](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink)
-  - Remote Shell / Covert Proxy
+  - **Remote Shell / Covert Proxy**
     - [Windows PowerShell Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---Shell)
     - [Linux Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux---Shell)
     - [macOS Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
-  - Exfiltration to TCP
+  - **Exfiltration to TCP**
     - [Windows PowerShell TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)
     - [macOS Python TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
     - [Linux TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)

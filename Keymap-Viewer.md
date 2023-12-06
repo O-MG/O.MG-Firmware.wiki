@@ -1,6 +1,6 @@
 # Keymap Viewer #
 
-Sometimes your targets language isn't as obvious as you wish. Part of the recon phase involves finding out the target host's language. Our Keymap-Finder will help you to identify the Keymap that is in use.
+Sometimes your target host's language isn't as obvious as you wish. Part of the recon phase involves finding out the target host's language. Our Keymap-Finder will help you to identify the Keymap that is in use.
 
 Navigate to [Help] > [Show Keymap Viewer]. After opening the Keymap Viewer, you are not only able to select and view different keymaps. The Keymap Viewer includes a [Find] button, which you can use to identify Keymaps where a known symbol exists at that position on the keyboard.
 

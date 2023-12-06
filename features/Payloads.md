@@ -8,7 +8,7 @@
 <hr>
 
 ## Keystroke Injection
-The O.MG Devices have an enhanced version of DuckyScript. Most existing DuckyScript payloads will either work or require just a bit of modification. We have added extra features that are made possible by O.MG hardware, such as [Self-Destruct](https://github.com/O-MG/O.MG-Firmware/wiki/Self%E2%80%90Destruct) or [Geofencing](https://github.com/O-MG/O.MG-Firmware/wiki/Geofencing). You can find a full list of soppurted keys and commands inside the Web UI under the [Help] menu or [our Syntax Guide here](https://github.com/O-MG/O.MG-Firmware/wiki/DuckyScript%E2%84%A2---Syntax-Guide). If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown [here](https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection).
+The O.MG Devices have an enhanced version of DuckyScript. Most existing DuckyScript payloads will either work or require just a bit of modification. We have added extra features that are made possible by O.MG hardware, such as [Self-Destruct](https://github.com/O-MG/O.MG-Firmware/wiki/Self%E2%80%90Destruct) or [Geofencing](https://github.com/O-MG/O.MG-Firmware/wiki/Geofencing). You can find a full list of supported keys and commands inside the Web UI under the [Help] menu or [our Syntax Guide here](https://github.com/O-MG/O.MG-Firmware/wiki/DuckyScript%E2%84%A2---Syntax-Guide). If you are looking for an explainer on what Keystroke Injection attacks are, and the basics of DuckyScript, Hak5 has a great rundown [here](https://docs.hak5.org/hak5-usb-rubber-ducky/ducky-script-basics/keystroke-injection).
 
 By default, payloads use US keyboard layouts. If your target system is using a different layout, you can change the O.MG's layout with DUCKY_LANG at the top of the payload (Ex: `DUCKY_LANG FR`). We have 192 different layouts built in with a complete list in the help menu. If you struggle to find the targets correct language, the [Keymap Viewer](https://github.com/O-MG/O.MG-Firmware/wiki/Keymap-Viewer) may help you to find the correct keymap.
 
@@ -26,7 +26,7 @@ To enable it, go to Settings -> USB, and then toggle on the USB Overclock button
 
 You can disable USB Overclocking via doing the inverse.
 
-Note, USB Overclock will not work with all devices. If a host device is unable to keep up with data, the O.MG Elite device should automatically drop its speed back to defaults. But if you see any problems, disabling USB Overclocking is just as easy as enabling it. 
+Note, USB Overclock will not work with all host devices. If a host device is unable to keep up with data, the O.MG Elite device should automatically drop its speed back to defaults. But if you see any problems, disabling USB Overclocking is just as easy as enabling it. 
 
 
 ## Mobile Payloads

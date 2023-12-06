@@ -1,6 +1,6 @@
 # Self-Destruct #
 
-Make your legal team happy by ensuring sensitive payloads & loot are gone, and the O.MG Cable is fully inoperable. (recoverable with O.MG Programmer) 
+Make your legal team happy by ensuring sensitive payloads & loot are gone. You can even "break" the data transfer of the O.MG Cable. 
 
 Self-Destruct allows you to disarm the cable and erase sensitive data. Full functionality can only be restored once the cable is physically reclaimed and the firmware is re-flashed. Until then, the cable stays neutralized. You even have the option to disconnect the cable’s data lines to make it appear “broken”, which encourages the target to dispose of the cable.
 

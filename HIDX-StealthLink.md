@@ -2,7 +2,7 @@
 
 HIDX StealthLink allows remote access & exfiltration of loot even on Air Gapped machines. This is accomplished by enumerating a raw HID channel on the target device, as opposed to a network interface or an external drive. 
 
-The code supplied in these examples is meant to be used a reference. You should implement your own versions for production & operational needs. 
+The code supplied in these examples is meant to be used as a reference. You should implement your own versions for production & operational needs. 
 
 Select which mode you would like to explore:
 - Usage

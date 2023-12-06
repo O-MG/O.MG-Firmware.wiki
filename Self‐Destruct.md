@@ -8,7 +8,7 @@ Self-Destruct can be achieved via two methods.
 These commands can be integrated into your payload to achieve the desired form of self destruction or executed via the WebUi under [Settings] > [General]
 
 #### SELF-DESTRUCT 1
-Completely erase all data and disconnect data lines to make cable's data lines behave "broken". You will need to reflash the firmware to recover.
+Completely erase all data and disconnect data lines to make the O.MG Cable's data lines behave "broken". You will need to reflash the firmware to recover.
 
 ```
 SELF-DESTRUCT 1

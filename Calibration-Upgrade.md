@@ -1,9 +1,9 @@
 # Info
-For anyone getting a "Device calibration not compatible with v2 firmware" message when you first load the OMG Web UI, there are 2 possible scenarios causing this: 
+For anyone getting a Device Calibration Error message when you first load the OMG Web UI, there are 2 possible scenarios causing this: 
 
-1. You recently purchased the device and the calibration needs to be fixed. (Rare, but it happens) If this is you, please jump in our [support channel](https://github.com/O-MG/O.MG-Firmware/wiki#support) for faster resolution. 
+1. You recently purchased the device and the calibration needs to be fixed. (Very rare, but it happens) If this is you, please jump in our [support channel](https://github.com/O-MG/O.MG-Firmware/wiki#support) for faster resolution so you do not have to wait weeks/months.
 
-2. You bought the device before 2021 with v1 calibration. All pre-2021 devices require a calibration upgrade. For now, that upgrade is free! But it takes time as I manually create them, approximately once per month. 
+2. You bought the device before 2021 with v1 calibration. All pre-2021 devices require a calibration upgrade. For now, that upgrade is free! But it takes time as I manually create them.
 
 # Fix
 **ONLY DO THIS IF YOU ARE RECEIVING A CALIBRATION ERROR**

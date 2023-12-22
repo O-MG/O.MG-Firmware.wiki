@@ -25,7 +25,8 @@ IF YOU HAVE PROBLEMS GETTING THE REQUIRED INFO: Post in the [Support Channel](ht
 # Submit Info
 Please visit https://o.mg.lol/calibration.html to submit the information. 
 
-**Calibration upgrades are currently built manually. I try to do them in batch about once every 2-3 months, as time permits.** You can downgrade to the [v1 firmware](https://github.com/O-MG/O.MG-Firmware/releases/tag/v1.5.5) while waiting. Just make sure to upgrade again before applying the new calibrations when you receive them.
+### **The free upgrades are currently built manually. I try to do them in batch about once every 2-3 months, as time permits.** 
+You can downgrade to the [v1 firmware](https://github.com/O-MG/O.MG-Firmware/releases/tag/v1.5.5) while waiting. Just make sure to upgrade again before applying the new calibrations when you receive them.
 
 If you have multiple devices, just make a separate submission for each device. 
 

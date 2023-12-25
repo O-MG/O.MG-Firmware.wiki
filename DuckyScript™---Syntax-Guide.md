@@ -26,7 +26,13 @@ END_REM
 
 ### DUCKY\_LANG
 
-Specify Language Keymap used during payload execution. Defined per payload so you can have target-specific payloads ready to go.
+Specify a language keymap used during payload execution to match your target host's keymap. When defined inside of a payload, it will override the system-wide default that is configured in the OMG Device settings. 
+
+
+OMG Devices support 191 keymaps. This represents every keymap supported by Windows, Mac OS, and Linux combined. 
+
+If a 2 character [ISO 3166 Alpha-2 code](https://en.wikipedia.org/wiki/ISO_3166-1#Codes) exists, we use those. But there are many keyboards not represented by this standard. Those keyboards will be represented with a larger code that contains an underscore. 
+See our full list below:
 
 ```
 DUCKY_LANG US

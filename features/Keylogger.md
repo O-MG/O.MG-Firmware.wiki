@@ -9,7 +9,7 @@ In both cases this requires a physical, [Full Speed USB](https://en.wikipedia.or
 
 #### Verified Keyboards
 Most modern keyboards are Full Speed (12mbps) USB. We support capture of Full Speed USB keyboards. Keyboards that have been tested as working by the customer community include: 
-* Apple Magic Keyboard
+* Apple Magic Keyboard (note: versions with TouchID are currently producing mixed results depending on the Host hardware & deployment configuration)
 * Razer Blackwidow Lite (RZ03-0264)
 * Microsoft Sculpt Ergo
 * Corsair K93 Wireless Entertainment Keyboard

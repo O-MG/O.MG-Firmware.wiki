@@ -1,6 +1,6 @@
 # Geofencing #
 
-With geofencing features, you can trigger or block actions within your O.MG Device. For example, you can configure your O.MG Cable can behave like a normal cable until it walks in the front door of your target scope. Or if the O.MG Cable leaves the building, you can trigger self destruct to clear your payloads and loot. This can be achieved via logic added into your payload, especially the boot payload.
+With geofencing features, you can trigger or block actions within your O.MG Device. For example, you can configure your O.MG Cable can behave like a normal cable until it walks in the front door of your target scope. Or if the O.MG Device leaves the building, you can trigger self destruct to clear your payloads and loot. This can be achieved via logic added into your payload, especially the boot payload that is run every time the O.MG powers up. 
 
 #### IF\_PRESENT
 

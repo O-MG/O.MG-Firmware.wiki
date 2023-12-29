@@ -90,6 +90,16 @@ DELAY 100
 STRING Hello World!
 ```
 
+### STRINGLN_BLOCK
+
+Type a block of text, like with multiple `STRINGLN`.
+
+```
+STRINGLN_BLOCK
+Hello World!
+This is a test!
+END_STRINGLN
+```
 ### GUI
 
 Emulates the Meta-Key, sometimes referred to as the Super-key, Windows-key or Command-Key.

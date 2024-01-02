@@ -44,7 +44,7 @@ Just go to the [O.MG Web Flasher](https://o-mg.github.io/WebFlasher/) and follow
 
 The final page will remind you that the default network is SSID: O.MG Pass: 12345678
 
-Note: The Web Flasher only works with browsers that [support web-serial](https://caniuse.com/web-serial), such as Chrome. You may need to install the [CP2102 driver](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) for the programmer on some Operating Systems.
+Note: The Web Flasher only works with browsers that [support web-serial](https://caniuse.com/web-serial), such as Chrome. You may need to install the [CP2102 driver](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads#software) for the programmer on some Operating Systems.
 
 If the O.MG Web Flasher is not working for you, or you would like more control, please use the [python flasher](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher).
 

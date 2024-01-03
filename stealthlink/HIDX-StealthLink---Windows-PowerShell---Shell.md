@@ -35,13 +35,13 @@ If your Linux server does not yet have Python3 installed, you may be able to ins
 
 (Note: If this does not work, please review how to install software on your choice of Linux distribution.)
 
-Download the following script to your server, via the command: `curl -O https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/python/stealthlink-client-universal.py`
+Download the following script to your server, via the command: `curl -O https://raw.githubusercontent.com/O-MG/O.MG-Firmware/stable/tools/HIDX/python/stealthlink-client-universal.py`
 
 You may now start the server, via the command: `python3 stealthlink-client-universal.py 0.0.0.0 1234`
 
-You should now see the following message to show the server has started: `Server Listening on 0.0.0.0:1234`
+You should now see the following message to show the server has started: `[*]Server Listening on 0.0.0.0:1234`
 
-Later in Step 3, after the O.MG Device connects to your "Catcher" server, you should see a similar message to the following: `Client connected from: 192.168.1.151:9134`
+Later in Step 3, after the O.MG Device connects to your "Catcher" server, you should see a similar message to the following: `[+]O.MG Device connected from: 192.168.1.151:9134`
 
 
 ## 3. Configure O.MG Device
@@ -72,7 +72,7 @@ Second, you should configure your O.MG Device to connect via Station Mode to you
 <img width="269" alt="omg-webui-settings-net" src="https://github.com/O-MG/O.MG-Firmware/assets/68128502/30444d30-d21c-4efb-b1ef-862f06a3331b">
 
 
-Your O.MG Device will now reboot, and will attempt to join your Wireless Network. At this point, on the Linux "Catcher" server, you should see a message in your Terminal similar to this: `Client connected from: 192.168.1.151:9134`
+Your O.MG Device will now reboot, and will attempt to join your Wireless Network. At this point, on the Linux "Catcher" server, you should see a message in your Terminal similar to this: `[+]O.MG Device connected from: 192.168.1.151:9134`
 
 
 ## 4. Testing on Target Host
@@ -80,7 +80,7 @@ For this step, we will manually setup the Target Host to get a feel for how ever
 
 Please ensure that you have a Windows device with Administrator Privileges, and PowerShell installed.
 
-Download the following script to your Downloads directory: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/powershell/win-hidshell.ps1`
+Download the following script to your Downloads directory: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/stable/tools/HIDX/powershell/win-hidshell.ps1`
 
 Now, open PowerShell as Administrator, via:
 - Press Start button
@@ -125,10 +125,9 @@ Go back to the Linux "Catcher" server, and the Python3 terminal window.
 
 You should now see the following:
 ```
-!!!! Client connected from 192.168.1.151:9134
-HIDX Shell (type '%quit' to exit)
+[+]O.MG Device connected from: 192.168.1.151:9134
+HIDX StealthLink Universal Client (type '%quit' to exit)
 
-$
 ```
 
 You can now enter a command within this Terminal window, and it will execute on the Windows host.

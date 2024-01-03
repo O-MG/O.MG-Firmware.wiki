@@ -79,7 +79,7 @@ For this step, we will manually setup the Target Host to get a feel for how ever
 
 Please ensure that you have a Windows device with Administrator Privileges, and PowerShell installed.
 
-Download the following script to your Downloads directory: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/beta/tools/HIDX/powershell/win-hidexfil.ps1`
+Download the following script to your Downloads directory: `https://raw.githubusercontent.com/O-MG/O.MG-Firmware/stable/tools/HIDX/powershell/win-hidexfil.ps1`
 
 Now, open PowerShell as Administrator, via:
 - Press Start button
@@ -195,7 +195,7 @@ WIN_WRITEFILE(win-hidexfil.ps1)
 STRINGLN_BLOCK
 <#
 HIDXExfil.ps1
-Author: Ø1phor1³ (@01p8or13)
+Author: 01ph0r13 (@01p8or13)
 Acknowledgements: spiceywasabi, rogandawes
 Required Dependencies: Activated HIDX on OMG Elite device
 #>

@@ -89,7 +89,7 @@ Your O.MG Device has many features. Click the relevant documentation to explore.
   - **Exfiltration to TCP**
     - [Windows PowerShell TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)
     - [macOS Python TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)
-    - [Linux TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---TCP-Exfil)
+    - [Linux TCP Exfil](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux---Exfil)
 
 
 # Understanding the Hardware

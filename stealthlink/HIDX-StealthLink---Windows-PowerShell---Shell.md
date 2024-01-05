@@ -377,7 +377,7 @@ REM Verify filehandle
                             }
                 #EICAR string & Amsi trigger
                 #X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H* 
-                #amsiscanbuffer
+                #AMSI Test Sample: 7e72c3ce-861b-4339-8740-0ac1484c1386
                         }
                     }
                 } While (!$in.Contains("`n")) #Execute on new-line

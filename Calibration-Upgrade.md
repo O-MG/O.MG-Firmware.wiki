@@ -17,7 +17,9 @@ If you purchased an O.MG Cable **in 2020 or earlier**, please continue to [Legac
 
 ## Legacy Device
 
-If you purchased an O.MG Cable **in 2020 or earlier AND you are receiving this error**, your device has a v1 calibration. These devices will only work with v1 firmware. However, they can be upgraded with new calibration! (keep reading)
+If you purchased an O.MG Cable **in 2020 or earlier AND you are receiving this error**, your device has a v1 calibration and will only work with v1 firmware. You may continue using the v1 firmware that was available when you purchased the device, but we are no longer updating v1. 
+
+However, legacy OMG Cables can be upgraded with new calibration! (keep reading)
 
 The upgraded calibration improves USB timing, extends the payload size capability significantly, increases keystroke speed, removes numerous keystroke errors, and allows the wifi to stay on during payload transmission. Overall, it is a huge performance and usability boost. 
 

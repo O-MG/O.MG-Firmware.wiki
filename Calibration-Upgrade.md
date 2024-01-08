@@ -25,7 +25,7 @@ However, applying a new calibration usually requires that I physically connect m
 
 To get the process started, you will need to follow the process below and collect the required info about your hardware. 
 
-Please note that upgrades for pre-2021 devices is a best effort exercise. 
+Please note that upgrades for early OMG Cables is a best effort exercise, are not guaranteed, and are highly dependent on you providing complete and accurate information. 
 
 
 ## Upgrade Process
@@ -44,9 +44,9 @@ You need to gather 5 pieces of info for each device:
 5. **Frontend Log**, which is under Settings > Support > Download Frontend Log. 
 
 ## Submit Info
-Please visit https://o.mg.lol/calibration.html to submit the information. Do this once per cable. If you have provided all required info, the next response you receive will be your upgrade instructions. Be patient, as they are done in batches! 
+Please visit https://o.mg.lol/calibration.html to submit the information. Do this once per cable. Note: There is no auto-reply. If you have provided all required info, the next response you receive will be your upgrade instructions. Be patient, as they are done in batches! 
 
-### **The free upgrades are built manually. I try to do them in batch about once every 2-3 months, as time permits.** 
+### Free upgrades are done once every 2-3 months, as time permits. They take me 1 hour per cable so I do them in batches. 
 While you wait, you can safely downgrade to the [v1 firmware](https://github.com/O-MG/O.MG-Firmware/releases/tag/v1.5.5). Just make sure to upgrade again before applying the new calibrations when you receive them.
 
 If you have multiple devices, just make a separate submission for each device. 

@@ -34,7 +34,7 @@ Please note that upgrades for early OMG Cables is a best effort exercise, are no
 IMPORTANT: 
 - A **desktop Chrome browser** will be required.
 - You will need to be using [the latest firmware](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-cable).
-- If any information is lacking or inaccurate, the upgrade may not be possible!
+- If any information in the submission is lacking or inaccurate, the upgrade may not be possible!
 
 You need to gather 5 pieces of info for each device:
 1. **Device Model** (What connectors are on both ends, whether it has added keylogger or not, etc).

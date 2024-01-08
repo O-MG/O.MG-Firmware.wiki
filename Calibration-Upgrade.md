@@ -19,7 +19,7 @@ If you purchased an O.MG Cable **in 2020 or earlier**, please continue to [Legac
 
 If you purchased an O.MG Cable **in 2020 or earlier AND you are receiving this error**, your device has a v1 calibration. These devices will only work with v1 firmware. However, they can be upgraded with new calibration! (keep reading)
 
-The upgraded calibration improves USB timing, extends the payload size capability significantly, increases keystroke speed, removes numerous keystroke errors, and keeping the wifi on during payload transmission. Overall, it is a huge performance boost. 
+The upgraded calibration improves USB timing, extends the payload size capability significantly, increases keystroke speed, removes numerous keystroke errors, and allows the wifi to stay on during payload transmission. Overall, it is a huge performance and usability boost. 
 
 However, applying a new calibration usually requires that I physically connect multiple tools to your cable to measure various properties of it. This was not a fun idea, but we wanted to thank our early supporters. So, we spent several months building out a remote upgrade system. This remote mechanism takes me about 1 hour per cable to process. So I do them in batch when time permits. 
 

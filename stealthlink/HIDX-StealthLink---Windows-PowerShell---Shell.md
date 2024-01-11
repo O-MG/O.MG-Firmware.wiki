@@ -127,13 +127,13 @@ You should now see the following:
 ```
 [+]O.MG Device connected from: 192.168.1.151:9134
 HIDX StealthLink Universal Client (type '%quit' to exit)
-
+>
 ```
 
-You can now enter a command within this Terminal window, and it will execute on the Windows host.
+You can now enter a command within this Terminal window, and it will execute on the Windows host, if the POC got executed successfully.
 
 ```
-$ ls
+> ls
     Directory: C:\Users\user\Documents
 
 

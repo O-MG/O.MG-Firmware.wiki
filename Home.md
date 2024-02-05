@@ -54,7 +54,7 @@ After flashing firmware, unplug the O.MG Device from the programmer and plug the
 
 Then connect your controlling device (ex: your phone, or a laptop) to the O.MG's wireless network (Default SSID: O.MG, PASS: 12345678), wait for your device to get an IP, and then browse to the O.MG's IP address: http://192.168.4.1 
 
-Note: You can change the SSID, Password, and toggle between AP Mode & Station Mode (AP vs WiFi Client) using the settings menu in the Web UI, and during flashing if you use the [python flasher](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher). 
+Note: You can change the SSID, Password, and toggle between AP Mode & Station Mode (AP vs WiFi Client) using the settings menu in the Web UI. If you would like to configure this during flashing, you can use the [python flasher](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher). 
 
 ***
 ***

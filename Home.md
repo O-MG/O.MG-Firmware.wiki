@@ -1,7 +1,9 @@
 # Intro
-All versions of the O.MG Cable, O.MG Adapter, and the O.MG Plug are supported with our new universal v2 firmware flasher. 
-
 O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
+
+All versions of the O.MG Cable, O.MG Adapter, O.MG UnBlocker, and the O.MG Plug are supported with our new universal firmware flasher. 
+
+O.MG Devices are shipped "deactivated" to comply with regulations. An O.MG Programmer is used to activate them. 
 
 # Specs:
 *  Interface: USB
@@ -16,40 +18,31 @@ O.MG Cable is available at [https://hak5.org/omg](https://hak5.org/omg)
    * The active end must be connected to a 5v (max) charge source source for passthrough charging to work.
    * USB hosts are intended to be the charge source. However, advanced scenarios can utilize battery/wall charge sources as long as they output a fixed 5v. USB-PD is the only variable voltage charge protocol supported (USB-PD negotiation will be limited to 5v). 
    * Failure to follow the above requirements will risk damage to the O.MG Device and any connected devices.
-*  Capacity: ~650,000 keystrokes of storage (for models with Keylogger)
-*  Keylogging Support: USB Full Speed keyboards. (Full Speed USB = 12 Mbps) Details & tested keyboards are listed [here](https://github.com/O-MG/O.MG-Firmware/wiki/Keylogger)
+*  Capacity: 8 payload slots of Basic, Customizable up to 200 payloads for Plus & Elite models. ~650,000 keystrokes of storage (for models with Keylogger). 
+*  Keylogging Support: Full Speed USB keyboards. (Full Speed USB = 12 Mbps) Details & tested keyboards are listed [here](https://github.com/O-MG/O.MG-Firmware/wiki/Keylogger)
 
 
 
 
 # Initial Setup & Using your O.MG Device 
-O.MG Devices requires an initial firmware installation. After that, all controls happen inside the Web UI, which includes payload syntax documentation and example payloads. 
-
-The process is simple: 
-1. Insert your O.MG Device to an O.MG Programmer, and flash the latest firmware ([see detail instructions below](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-device))
-1. Connect over WiFi to the Web UI using a web browser ([see detail instructions below](https://github.com/O-MG/O.MG-Firmware/wiki#connect-to-the-omg-web-ui))
-1. Once in the Web UI, the Help Menu contains a complete list of payload syntax and links to example payloads.
-1. Read the Troubleshooting & Support section below if you run into issues. 
-
-
-
-***
-***
+O.MG Devices requires an initial firmware installation. After that, all controls happen inside the Web UI. The Web UI also includes documentation for payload syntax.
 
 
 # Flash the O.MG Device
 
 ## Flashing - Easy Way
-Just go to the [O.MG Web Flasher](https://o-mg.github.io/WebFlasher/) and follow the directions. 
+Just go to the [O.MG Web Flasher](https://o-mg.github.io/WebFlasher/) and follow the directions on screen. If you get stuck on any step, click the help buttons.
 
 The final page will remind you that the default network is SSID: O.MG Pass: 12345678
 
-Note: The Web Flasher only works with browsers that [support web-serial](https://caniuse.com/web-serial), such as Chrome. You may need to install the [CP2102 driver](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads#software) for the programmer on some Operating Systems.
+Browser Support: The Web Flasher only works with browsers that [support web-serial](https://caniuse.com/web-serial) such as Chrome.
 
-If the O.MG Web Flasher is not working for you, or you would like more control, please use the [python flasher](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher).
+Drivers: Some operating systems (especially Windows) may require you to install [CP2102 divers](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) to be able to find the O.MG Programmer.
+
+If the O.MG Web Flasher is not working for you, or you would like more control, please use the [Python Flasher in our Advanced Setup Page](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher).
 
 ## Flashing - Advanced
-If the Web Flasher does not work for your needs, or you would like more control than the Web Flasher allows, you can utilize our python flasher. This allows fully offline flashing of firmware, ability to customize the wifi settings while flashing, bulk flashing, creating backups, and factory resets.
+This advanced method is meant to be for more experienced users who want to have more control over their devices during firmware flashing. The Python Flasher allows fully offline flashing of firmware, ability to customize the wifi settings while flashing, bulk flashing, creating backups, and factory resets.
 
 [Advanced Flashing Instructions](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher) 
 

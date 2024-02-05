@@ -24,13 +24,9 @@ O.MG Devices are shipped "deactivated" to comply with regulations. An O.MG Progr
 
 
 
-# Initial Setup & Using your O.MG Device 
+# Setup - Easy Method
 O.MG Devices requires an initial firmware installation. After that, all controls happen inside the Web UI. The Web UI also includes documentation for payload syntax.
 
-
-# Flash the O.MG Device
-
-## Flashing - Easy Way
 Just go to the [O.MG Web Flasher](https://o-mg.github.io/WebFlasher/) and follow the directions on screen. If you get stuck on any step, click the help buttons.
 
 The final page will remind you that the default network is SSID: O.MG Pass: 12345678
@@ -41,10 +37,13 @@ Drivers: Some operating systems (especially Windows) may require you to install 
 
 If the O.MG Web Flasher is not working for you, or you would like more control, please use the [Python Flasher in our Advanced Setup Page](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher).
 
-## Flashing - Advanced
+# Setup - Advanced Method
 This advanced method is meant to be for more experienced users who want to have more control over their devices during firmware flashing. The Python Flasher allows fully offline flashing of firmware, ability to customize the wifi settings while flashing, bulk flashing, creating backups, and factory resets.
 
 [Advanced Flashing Instructions](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher) 
+
+#Setup Troubleshooting
+[Setup Troubleshooting](https://github.com/O-MG/O.MG-Firmware/wiki/Setup-Troubleshooting)
 
 ***
 ***

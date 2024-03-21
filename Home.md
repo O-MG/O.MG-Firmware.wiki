@@ -15,7 +15,7 @@ O.MG Devices are shipped "deactivated" to comply with regulations. An O.MG Progr
 *  Payload Syntax: DuckyScript, with enhancements to support extra O.MG capabilities.
 *  Passthrough data speed (for O.MG Cable & O.MG Adapter): USB 2.0 (480mbps) when active end is connected to a USB host.
 *  Passthrough charging (for O.MG Cable & O.MG Adapter): 
-   * The active end must be connected to a 5v (max) charge source source for passthrough charging to work.
+   * The active end must be connected to a 5v (max) charge source for passthrough charging to work.
    * USB hosts are intended to be the charge source. However, advanced scenarios can utilize battery/wall charge sources as long as they output a fixed 5v. USB-PD is the only variable voltage charge protocol supported (USB-PD negotiation will be limited to 5v). 
    * Failure to follow the above requirements will risk damage to the O.MG Device and any connected devices.
 *  Capacity: 8 payload slots of Basic, Customizable up to 200 payloads for Plus & Elite models. ~650,000 keystrokes of storage (for models with Keylogger). 

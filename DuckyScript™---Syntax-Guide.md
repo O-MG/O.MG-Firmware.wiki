@@ -1019,14 +1019,6 @@ Use the `OPER` key.
 OPER
 ```
 
-### CLEAR
-
-Use the `CLEAR` key.
-
-```
-CLEAR
-```
-
 ### CRSEL
 
 Use the `CRSEL` key.

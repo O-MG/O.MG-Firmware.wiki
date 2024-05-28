@@ -179,7 +179,7 @@ _Disclaimer: This payload uses an outdated version of the POC and will be update
 REM       HIDX_Stealth_Link_Remote_Access_PoC_Airgapped
 REM       Version 2.1
 REM       OS: Windows
-REM       Author: 0iphor13
+REM       Author: 0i41E
 REM       Requirements: Firmware Version 3.0 minimum, Universal Python Listener, Activated HIDX
 
 REM       HID based remote shell, saved into a file on disk and executed via Powershell.
@@ -222,7 +222,7 @@ HIDXShell usage with defined device:
 HIDXShell -VendorID D3C0 -ProductID D34D
 
 .LINK
-https://github.com/0iphor13
+https://github.com/0i41E
 https://github.com/spiceywasabi
 https://github.com/rogandawes
 

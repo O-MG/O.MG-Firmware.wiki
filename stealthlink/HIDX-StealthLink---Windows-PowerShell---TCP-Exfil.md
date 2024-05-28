@@ -159,7 +159,7 @@ Lets improve the Stage 1 Payload to execute on a Target that does not have inter
 REM       HIDX_Stealth_Link_Exfiltration_PoC_Airgapped
 REM       Version 1.1
 REM       OS: Windows
-REM       Author: 01ph0r13
+REM       Author: 0i41E
 REM       Requirements: Firmware Version 3.0 minimum, waiting listener Activated HIDX
 
 REM       HID based exfiltration via Powershell.
@@ -180,7 +180,7 @@ FUNCTION Description()
 STRINGLN_BLOCK
 <#
 HIDXExfil.ps1
-Author: 01phor13 (@01p8or13)
+Author: 0i41E (@01p8or13)
 Acknowledgements: spiceywasabi, rogandawes
 Required Dependencies: Activated HIDX on OMG Elite device
 #>

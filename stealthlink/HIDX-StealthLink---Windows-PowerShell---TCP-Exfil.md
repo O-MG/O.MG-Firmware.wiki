@@ -133,7 +133,7 @@ First, you will need to host the .ps1 file on a publicly accessible URL. Update 
 REM       HIDX_Stealth_Link_TCP_Exfil_IEX
 REM       Version 1.0
 REM       OS: Windows
-REM       Author: 01ph0r13
+REM       Author: 0i41E
 REM       Requirements: Firmware Version 3.0 minimum, Activated HIDX
 
 REM       HID based exfiltration payload, executed in powershell via Invoke-Expression.
@@ -218,7 +218,7 @@ Exfiltrating systeminfo with proper formatting:
 systeminfo | Out-String | HIDXExfil
 
 .LINK
-https://github.com/0iphor13
+https://github.com/0i41E
 https://github.com/spiceywasabi
 https://github.com/rogandawes
 

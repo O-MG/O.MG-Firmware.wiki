@@ -5,7 +5,7 @@ HIDX StealthLink allows remote access & exfiltration of loot even on Air Gapped 
 The code supplied in these examples is meant to be used as a reference. You should implement your own versions for production & operational needs. 
 
 Select which mode you would like to explore:
-- Usage
+- Usage Examples
     - [Windows PowerShell Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Windows-PowerShell---Shell)
     - [Linux Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---Linux---Shell)
     - [macOS Python Remote Shell](https://github.com/O-MG/O.MG-Firmware/wiki/HIDX-StealthLink---macOS-Python---Shell)

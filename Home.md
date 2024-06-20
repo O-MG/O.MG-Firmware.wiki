@@ -42,10 +42,6 @@ This advanced method is meant to be for more experienced users who want to have 
 
 [Advanced Flashing Instructions](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher) 
 
-# Setup Troubleshooting
-[Setup Troubleshooting](https://github.com/O-MG/O.MG-Firmware/wiki/Setup-Troubleshooting)
-
-***
 ***
 
 # Connect to the O.MG Web UI

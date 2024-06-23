@@ -1,6 +1,7 @@
 # Keylogger #
 
-If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, the O.MG needs to physically connect a target keyboard to an USB Host, with the O.MG's active end connected to the USB Host. `[USB Host]---[O.MG Active End --- O.MG Passive End]---[Keyboard]` 
+If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, the O.MG needs to physically connect a target keyboard to an USB Host, with the O.MG's active end connected to the USB Host. 
+`[USB Host] --- [O.MG Active End --- O.MG Passive End] --- [Keyboard]` 
 
 Keylogging with O.MG Cables was designed specifically for keyboards with detachable cables. The O.MG Adapter is designed for keyboards with permanent or detachable cables. The addition of adapters to the connection path can sometimes work, but you will need to verify your specific configuration. 
 

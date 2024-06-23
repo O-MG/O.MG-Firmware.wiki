@@ -10,7 +10,7 @@ In all conditions, a [Full Speed USB](https://en.wikipedia.org/wiki/USB#USB_1.x)
 
 #### Verified Keyboards
 Keyboards that have been tested as working by the customer community include: 
-* Apple Magic Keyboard (note: versions with TouchID are currently producing mixed results depending on the Host hardware & deployment configuration)
+* Apple Magic Keyboard (note: versions with TouchID may produce mixed results depending on the Host hardware, OS version, & deployment configuration)
 * Razer Blackwidow Lite (RZ03-0264)
 * Microsoft Sculpt Ergo
 * Corsair K93 Wireless Entertainment Keyboard

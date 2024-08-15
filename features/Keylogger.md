@@ -1,6 +1,6 @@
 # Keylogger #
 
-If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, the O.MG needs to physically connect a target keyboard to an USB Host, with the O.MG's active end connected to the USB Host. 
+If you have an O.MG Device with added keylogger functionality, the Web UI will display an additional tab for keylogging. To successfully keylog, the O.MG needs to physically connect the target keyboard to a USB Host. The O.MG's active end must be connected to the USB Host, and the passive end must be connected to the Keyboard. 
 
 `[USB Host] --- [O.MG Active End --- O.MG Passive End] --- [Keyboard]` 
 

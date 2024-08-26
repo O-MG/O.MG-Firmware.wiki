@@ -9,7 +9,7 @@ If you would like more control than the Web Flasher allows, you can utilize our 
 5. Run the flasher and follow the menu to build a new firmware with your chosen wifi settings
 - - Using a terminal, run: `python3 ./flash.py` or `sudo python3 ./flash.py`
 - - - make sure you have Python 3.7 or higher installed and that you have the pyserial module installed (`python3 -m pip install pyserial`)
-6. When flashing has finished, unplug the cable from the programmer and plug the cable directly into a USB port.
+6. When flashing has finished, unplug the cable from the programmer and plug the active end of the O.MG cable directly into an USB port.
 7. Wait a bit for all of the services to start up and then connect to the Web UI. 
 - - If running the cable in AP mode, make sure your device has received an IP address before trying to connect to the Web UI. 
 - - The first time you connect after flashing can require a few minutes. After the first boot and successful connect to the Web UI, it should only be a couple seconds. 

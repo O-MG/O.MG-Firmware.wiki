@@ -16,7 +16,7 @@ If you would like more control than the Web Flasher allows, you can utilize our 
 
 # Advanced Flasher Troubleshooting
 - If you have issues with the python flasher, make sure you are running a current OS and have followed any of the dialog presented by the flasher. 
-- If you are on a Linux based system (Such as popOS) and have confirmed the serial device is visible but cannot access the serial device from your user you may need to run the following command `sudo usermod -aG dialout $(whoami)` to give your current user access to the `dialout` group which is used by Linux systems to control access to serial devices.  
+- If you are on a Linux based system (Such as popOS) and have confirmed the serial device is visible but cannot access the serial device from your user you may need to run the following command `sudo usermod -aG dialout $USER` to give your current user access to the `dialout` group which is used by Linux systems to control access to serial devices.  
 - The programmer is a CP2102 USB to Serial adapter. Your OS should detect this device when plugged in. If the programmer is not detected, you may need to install the drivers for CP210X USB bridge: https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 - The flasher script requires that you have python 3.7 or higher & with the pyserial module installed. To install pyserial use `python3 -m pip install pyserial`
 - On Windows, if you see an error similar to `Error could not open port 'COM3': PermissionError(13, 'Access is denied.', None, 5)` try these workarounds:

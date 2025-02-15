@@ -4,7 +4,7 @@ For anyone getting a Device Calibration Error message when you first load the OM
 
 # If you purchased the O.MG device after 2020
 If you purchased the O.MG device **after 2020**, please do the following: 
- - First, reinstall [the latest firmware](https://github.com/O-MG/O.MG-Firmware/wiki#flash-the-omg-cable) and reload your browser. 
+ - First, reinstall [the latest firmware](https://github.com/O-MG/O.MG-Firmware/wiki/Advanced-Flasher) and reload your browser. 
  - If the problem persists, please jump in our [Support Channel](https://github.com/O-MG/O.MG-Firmware/wiki#support) and start a Hardware Warranty request. 
 
 # If you purchased an O.MG Cable in 2020 or earlier

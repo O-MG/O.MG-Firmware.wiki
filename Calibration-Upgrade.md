@@ -48,8 +48,8 @@ You need to gather 5 pieces of info for each device:
 ## Submit Info
 Please visit https://o.mg.lol/calibration.html to submit the information. Do this once per cable. Note: There is no auto-reply. If you have provided all required info, the next response you receive will be your upgrade instructions. Be patient, as they are done in batches! 
 
-### !!! Free upgrades are done once every 3-4 months !!!
-They take me 1 hour per cable, so I do them in batches as time permits. So please be patient.
+### !!! Starting 2025, Free upgrades will only be processed 2x per year !!!
+They take me 1 hour per cable, so I do them in batches as time permits. So please be patient. 
 
 While you wait, you can safely downgrade to the [v1 firmware](https://github.com/O-MG/O.MG-Firmware/releases/tag/v1.5.5). Just make sure to upgrade again before applying the new calibrations when you receive them.
 

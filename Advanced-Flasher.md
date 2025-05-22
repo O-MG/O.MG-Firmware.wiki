@@ -2,7 +2,7 @@
 If you would like more control than the Web Flasher allows, you can utilize our python flasher. This allows fully offline flashing of firmware, ability to customize the wifi settings while flashing, bulk flashing, creating backups, and factory resets. 
 
 # Advanced Flasher Use
-1. Download the [latest stable firmware zip file](https://github.com/O-MG/O.MG-Firmware/releases/latest) 
+1. Download the [latest stable firmware zip file](https://github.com/O-MG/O.MG-Firmware/releases) 
 2. Many computers have a CP2102 driver preinstalled that the O.MG Programmer requires. If your computer doesn't, you will need to manually install it from [here](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers). 
 3. Plug the programmer into computer
 4. Plug the O.MG Cable into programmer (For the C to C Directional cable, plug in the end with the USB logo on it)

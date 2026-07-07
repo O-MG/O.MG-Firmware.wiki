@@ -14,7 +14,8 @@ Keyboards that have been tested as working by the customer community include:
 * Razer Blackwidow Lite (RZ03-0264)
 * Microsoft Sculpt Ergo
 * Corsair K93 Wireless Entertainment Keyboard
-* Dierya DK63, Reddragon K588
+* Dierya DK63
+* Reddragon K588
 * Keychron K1
 * Keychron K6
 * E-YOOSA Super Scholar/Z-88

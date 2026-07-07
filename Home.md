@@ -83,18 +83,14 @@ Your O.MG Device has many features. Click the relevant documentation to explore.
 # Understanding the Hardware
 
 ## Active End vs Passthrough End
-The active end transmits payloads to the device it is plugged into. The active end is also the end you connect to the O.MG Programmer when flashing your O.MG Device.
+Connect this end to your target device. Payloads deliver from this end to the device it is connected to. You will also connect this end to the O.MG Programmer when loading firmware. 
 
-You will select the active end while adding the cable to your cart during purchase. For USB-A to * cables, the active end is the USB-A connector. For USB-C to * cables the active end is the USB-C connector. The Directional C to C cable has the active end of the cable marked with a USB logo. For O.MG Adapter, the active side is the USB-C connector.
+Charging Passthrough: Devices connected to the Passthrough End will charge when the Active End is connected to a USB Host. The Active End is what "pulls" power from a power source and passes it to the Passthrough End. By design, USB hosts are intended to be the power source. Advanced use-cases can utilize battery/wall charge sources ONLY if ALL [power requirements](https://github.com/O-MG/O.MG-Firmware/wiki/#specs) are satisfied. Failure to follow the above will risk damage to the O.MG Cable and devices that are attached.
 
-Charging Passthrough: The active end is what "pulls" power from a power source and passes it to the passthrough end. By design, USB hosts are intended to be the power source. Advanced use-cases can utilize battery/wall charge sources ONLY if ALL [power requirements](https://github.com/O-MG/O.MG-Firmware/wiki/#specs) are satisfied. Failure to follow the above will risk damage to the O.MG Cable and devices that are attached.
+Data Passthrough: USB 2.0 (480mps) data transfer is active when payloads are not being transmitted. The Active End should be connected to a USB Host for data passthrough functionality. In this configuration, the USB Host will be able to communicate with a USB Device that is attached to the Passthrough End.
 
-Data Passthrough: USB 2.0 (480mps) data transfer is active when payloads are not being transmitted. The active end should connect to the USB Host.
-
-## Directional Cable
-The Directional O.MG Cable is different than the other O.MG Cables. Instead of being built for covert field deployments, the Directional O.MG Cable is designed for demos, training, and attacker deployed scenarios. Officially, there are 8 types of USB-C to USB-C cables a consumer can have. The O.MG C to C Directional cable is none of them! We exploit the Type C design specifications in a way that allows the cable's behavior to change depending on what direction you plug it in, unlike a "normal" C to C cable.
-
-Example: Connect the active end to a host computer and the passive end to phone. Payloads will deliver to the host computer while the phone has a charge and data connection with the host. Now, unplug the O.MG Cable and plug just the active end into the phone, and now you can [deliver payloads to the phone](https://github.com/O-MG/O.MG-Firmware/wiki/Payloads#mobile-payloads) instead. 
+## C to C Cables
+USB-C to USB-C O.MG Cables are directional, like all the other O.MG Cables. This means one end is the Active End and the other end is the Passive End. Depending on the specific model you selected, the active end of C to C cables will either be marked with a logo, or it will be identified with a removable clip. An O.MG Programmer's "OMG" light can also be used to identify the active end.
 
 As with all O.MG Cables, please follow the [guidelines and requirements for how to use the active end, power passthrough, and data passthrough.](https://github.com/O-MG/O.MG-Firmware/wiki#active-end-vs-passthrough-end)
 
